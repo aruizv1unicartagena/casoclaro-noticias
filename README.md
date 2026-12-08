@@ -19,3 +19,8 @@ Se actualiza a diario. Es información general, no asesoría legal.
   opcionales en inglés terminados en `En`.
 - `detention`: `updated`, `policyStatus` (`vacated`, `blocked`, `in_effect`, `stayed`),
   `headline`, `explanation`, `otherGrounds[]`, `releaseNote`, `helpEmail`, `sources[]`.
+- `stats`: estadísticas trimestrales de USCIS del I-485 por categoría. `updated`, `period`,
+  `categories[]` (`id`: `refugee`, `asylum`, `family`, `employment`, `cuban`, `other`; `name`,
+  `received`, `approved`, `denied`, `pending`, `medianMonths`, `prevMedianMonths`,
+  `prevApprovalPct`, `prevPeriod`), `offices[]` (`name`, `pending`, `approved`, `denied`,
+  `prevPending`), `reinterview[]`, `notes[]`, `sources[]`.

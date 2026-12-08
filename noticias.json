@@ -177,5 +177,118 @@
         "url": "https://support.iraplegalinfo.org/hc/en-us/articles/46207494340628-What-does-the-refugee-detention-court-decision-mean-for-me"
       }
     ]
+  },
+  "stats": {
+    "updated": "2026-12-08",
+    "period": "Abril a junio de 2026 (año fiscal 2026, trimestre 3)",
+    "periodEn": "April–June 2026 (fiscal year 2026, quarter 3)",
+    "categories": [
+      {
+        "id": "refugee",
+        "name": "I-485 por admisión como refugiado",
+        "nameEn": "I-485 based on refugee admission",
+        "received": 16819,
+        "approved": 103,
+        "denied": 45,
+        "pending": 149470,
+        "medianMonths": 17.6,
+        "prevMedianMonths": 14.6,
+        "prevApprovalPct": 97.4,
+        "prevPeriod": "enero a marzo de 2025"
+      },
+      {
+        "id": "asylum",
+        "name": "I-485 por asilo",
+        "nameEn": "I-485 based on asylum",
+        "received": 15141,
+        "approved": 2350,
+        "denied": 292,
+        "pending": 126267,
+        "medianMonths": 25.6,
+        "prevMedianMonths": 22.0
+      },
+      {
+        "id": "family",
+        "name": "I-485 por familia",
+        "nameEn": "Family-based I-485",
+        "received": 95175,
+        "approved": 54678,
+        "denied": 12240,
+        "pending": 611067,
+        "medianMonths": 7.0,
+        "prevMedianMonths": 5.9
+      },
+      {
+        "id": "employment",
+        "name": "I-485 por empleo",
+        "nameEn": "Employment-based I-485",
+        "received": 97501,
+        "approved": 42076,
+        "denied": 3160,
+        "pending": 268408,
+        "medianMonths": 6.0,
+        "prevMedianMonths": 4.9
+      },
+      {
+        "id": "cuban",
+        "name": "I-485 por Ley de Ajuste Cubano",
+        "nameEn": "Cuban Adjustment Act I-485",
+        "received": 6279,
+        "approved": 139,
+        "denied": 447,
+        "pending": 342360,
+        "medianMonths": 16.3,
+        "prevMedianMonths": 19.5
+      },
+      {
+        "id": "other",
+        "name": "I-485 otros (VAWA, T, U y más)",
+        "nameEn": "Other I-485 (VAWA, T, U and more)",
+        "received": 12074,
+        "approved": 2222,
+        "denied": 614,
+        "pending": 62718,
+        "medianMonths": 21.0,
+        "prevMedianMonths": 20.7
+      }
+    ],
+    "offices": [
+      {
+        "name": "Houston, TX (oficina local, todas las categorías)",
+        "pending": 57601,
+        "approved": 2148,
+        "denied": 421,
+        "prevPending": 53202
+      }
+    ],
+    "reinterview": [
+      "USCIS no publica cuántos refugiados vuelve a entrevistar ni qué porcentaje termina bien o mal.",
+      "El memorando de USCIS del 21 de noviembre de 2025 ordenó revisar, y posiblemente volver a entrevistar, a los refugiados admitidos entre enero de 2021 y febrero de 2025: cerca de 200,000 casos según AILA.",
+      "La primera operación (PARRIS, Minnesota, enero de 2026) se enfocó en unos 5,600 refugiados sin green card.",
+      "Si te citan a una re-entrevista, ve, lleva tus documentos y, si puedes, un abogado. Faltar puede llevar a que nieguen tu green card."
+    ],
+    "notes": [
+      "Para refugiados, USCIS decidió muy pocos casos en el trimestre por la pausa de noviembre de 2025. Por eso el porcentaje de aprobados sale de pocas decisiones y puede cambiar mucho de un trimestre a otro.",
+      "Que haya negaciones no quiere decir que a ti te la nieguen: cada caso depende de sus propios hechos.",
+      "USCIS publica estos números unos meses después de que termina cada trimestre."
+    ],
+    "sources": [
+      {
+        "name": "USCIS: datos de inmigración y ciudadanía (trimestrales)",
+        "url": "https://www.uscis.gov/tools/reports-and-studies/immigration-and-citizenship-data"
+      },
+      {
+        "name": "Resumen de los datos de USCIS por categoría y oficina (Mandamus Lawyers)",
+        "url": "https://mandamuslawyers.com/i-485-backlog-2026-field-office-data/"
+      },
+      {
+        "name": "American Immigration Council: caída de aprobaciones",
+        "url": "https://www.americanimmigrationcouncil.org/blog/uscis-backlog-grows-less-immigration-filings/"
+      },
+      {
+        "name": "AILA: revisión de refugiados y PARRIS",
+        "url": "https://www.aila.org/library/practice-alert-uscis-to-review-approvals-and-immediately-pause-lpr-applications-for-refugees-admitted-1-21-21-2-20-25"
+      }
+    ]
   }
 }
