@@ -1,0 +1,181 @@
+{
+  "updated": "2026-12-08",
+  "items": [
+    {
+      "id": "2026-12-04-jean-a-v-mullin",
+      "date": "2026-12-04",
+      "level": "good",
+      "category": "court",
+      "title": "Un juez anuló la política que permitía detener a refugiados sin green card",
+      "summary": "El 4 de diciembre de 2026, el juez federal Richard G. Stearns (Massachusetts) anuló la política de ICE y USCIS de febrero de 2026 que permitía arrestar y detener a refugiados que llevaban más de un año en el país sin residencia permanente. El caso se llama Jean A. v. Mullin (3:26-cv-30031). El juez también lo convirtió en demanda colectiva, así que la protección es para todo el país.",
+      "whatItMeans": "No tener todavía la green card, por sí solo, ya no es una razón válida para que te detengan bajo esa política. El juez dijo que la Ley de Refugiados de 1980 nunca se había entendido como permiso para detener a un refugiado mientras espera su residencia. Según la organización IRAP, más de 180,000 refugiados podrían beneficiarse.",
+      "whoIsAffected": [
+        "Refugiados admitidos legalmente por el programa de refugiados (principales o derivados).",
+        "Que llevan más de un año en Estados Unidos sin green card.",
+        "Incluye a quienes tienen un I-485 pendiente o esperan entrevista o decisión."
+      ],
+      "whatDoesNotChange": [
+        "No aprueba tu green card automáticamente ni pone fechas límite a USCIS.",
+        "Sigues teniendo la obligación de pedir la residencia (I-485) después de un año.",
+        "ICE puede detener a alguien por otras razones legales distintas a esta política.",
+        "USCIS puede seguir citando a entrevistas y haciendo revisiones.",
+        "El gobierno puede apelar ante el Tribunal de Apelaciones del Primer Circuito."
+      ],
+      "whatToDo": [
+        "Ve a todas tus citas de USCIS e ICE.",
+        "Si aún no has presentado el I-485 y ya pasó un año, habla con un abogado o una organización de ayuda legal.",
+        "Si tú o un familiar refugiado es detenido por no tener green card, escribe a refugeedetentioncase@refugeerights.org (IRAP).",
+        "Lleva contigo copia de tu I-94 y del recibo de tu I-485."
+      ],
+      "sources": [
+        {
+          "name": "Sentencia del tribunal (PDF)",
+          "url": "https://cases.justia.com/federal/district-courts/massachusetts/madce/3%3A2026cv30031/296756/102/0.pdf"
+        },
+        {
+          "name": "IRAP",
+          "url": "https://refugeerights.org"
+        },
+        {
+          "name": "WBUR / AP",
+          "url": "https://www.wbur.org/news/2026/12/06/judge-strikes-down-trump-administration-policy-that-allows-detention-of-refugees-in-country-legally"
+        }
+      ],
+      "titleEn": "Judge strikes down policy that allowed detaining refugees without a green card",
+      "summaryEn": "On December 4, 2026, U.S. District Judge Richard G. Stearns (Massachusetts) vacated the February 2026 ICE/USCIS policy that allowed arresting and detaining refugees who had been in the U.S. over a year without permanent residence. The case is Jean A. v. Mullin (3:26-cv-30031) and was certified as a nationwide class action.",
+      "whatItMeansEn": "Not having a green card yet is no longer, by itself, a valid reason to detain you under that policy. IRAP estimates more than 180,000 refugees could benefit.",
+      "whatDoesNotChangeEn": [
+        "It does not approve green cards or set deadlines for USCIS.",
+        "Refugees must still apply for permanent residence after one year.",
+        "ICE can still detain people on other legal grounds.",
+        "The government can appeal to the First Circuit."
+      ],
+      "whatToDoEn": [
+        "Attend every USCIS and ICE appointment.",
+        "If detained only for lacking a green card, contact IRAP at refugeedetentioncase@refugeerights.org.",
+        "Carry copies of your I-94 and your I-485 receipt."
+      ]
+    },
+    {
+      "id": "2026-10-26-pana-v-edlow",
+      "date": "2026-10-26",
+      "level": "info",
+      "category": "court",
+      "title": "Demanda colectiva contra la pausa de green cards para refugiados (PANA v. Edlow)",
+      "summary": "El 26 de octubre de 2026, cuatro refugiados y seis organizaciones demandaron a USCIS en un tribunal federal de Massachusetts. Piden frenar tres políticas: la pausa en las decisiones de green card de refugiados, la nueva revisión de sus casos y el plazo más corto para defenderse si USCIS quiere quitarles el estatus de refugiado.",
+      "whatItMeans": "Todavía no hay decisión. Mientras el caso sigue, esas políticas siguen vigentes. Si el juez da la razón a los demandantes, USCIS tendría que volver a decidir los casos de green card de refugiados.",
+      "whoIsAffected": [
+        "Refugiados con I-485 pendiente, sobre todo los que llegaron entre enero de 2021 y febrero de 2025.",
+        "Refugiados citados a una nueva entrevista de revisión."
+      ],
+      "whatDoesNotChange": [
+        "Es un caso distinto e independiente de Jean A. v. Mullin.",
+        "Presentar la demanda no cambia nada por sí solo; hay que esperar lo que decida el juez."
+      ],
+      "whatToDo": [
+        "Sigue presentando y respondiendo todo lo que USCIS te pida, dentro de los plazos.",
+        "Si recibes un aviso para quitarte el estatus de refugiado, busca ayuda legal de inmediato: el plazo para responder es corto."
+      ],
+      "sources": [
+        {
+          "name": "Resumen del caso (Clearinghouse)",
+          "url": "https://clearinghouse.net/case/48598/"
+        },
+        {
+          "name": "VisaVerge",
+          "url": "https://www.visaverge.com/greencard/refugee-green-card-freeze-faces-class-action-lawsuit-in-pana-v-edlow/"
+        }
+      ],
+      "titleEn": "Class action challenges the refugee green card pause (PANA v. Edlow)",
+      "summaryEn": "On October 26, 2026, four refugees and six organizations sued USCIS in federal court in Massachusetts over the pause on refugee green card decisions, renewed screening, and a shorter window to contest termination of refugee status. No decision yet."
+    },
+    {
+      "id": "2026-05-21-pm-602-0199",
+      "date": "2026-05-21",
+      "level": "info",
+      "category": "uscis",
+      "title": "USCIS endureció quién puede recibir la green card dentro del país",
+      "summary": "El 21 de mayo de 2026, USCIS publicó el memorando PM-602-0199. Dice que dará el ajuste de estatus (green card dentro de EE. UU.) solo como un acto \"extraordinario\" de discreción, en casos excepcionales.",
+      "whatItMeans": "Según organizaciones de ayuda a refugiados, este memorando no quita a refugiados ni asilados el derecho de pedir la residencia. Los más afectados son las personas con parole y otros no inmigrantes.",
+      "whoIsAffected": [
+        "Sobre todo personas con parole humanitario y otros no inmigrantes que piden la green card dentro del país."
+      ],
+      "whatDoesNotChange": [
+        "Los refugiados y asilados siguen pudiendo solicitar el ajuste de estatus."
+      ],
+      "whatToDo": [
+        "Si entraste con parole y piensas pedir la green card, consulta con un abogado antes de presentar."
+      ],
+      "sources": [
+        {
+          "name": "IRIS (Connecticut)",
+          "url": "https://irisct.org/uscis-narrows-who-may-and-may-not-obtain-a-green-card-in-the-u-s/"
+        }
+      ],
+      "titleEn": "USCIS narrows who can get a green card inside the U.S.",
+      "summaryEn": "On May 21, 2026, USCIS issued PM-602-0199, saying it will grant adjustment of status only as an extraordinary act of discretion. Refugee groups say it does not remove refugees' and asylees' eligibility to apply; parolees are most affected."
+    },
+    {
+      "id": "2025-11-21-refugee-review-pause",
+      "date": "2025-11-21",
+      "level": "alert",
+      "category": "uscis",
+      "title": "USCIS revisa de nuevo a refugiados y pausó decisiones de green card",
+      "summary": "Un memorando de USCIS del 21 de noviembre de 2025 ordenó revisar otra vez los casos de los refugiados que llegaron entre el 20 de enero de 2021 y el 20 de febrero de 2025, y poner en pausa las decisiones finales de green card de refugiados.",
+      "whatItMeans": "USCIS sigue recibiendo solicitudes I-485, pero puede tardar más en decidirlas. Algunos refugiados son citados a una nueva entrevista para confirmar que cumplían los requisitos al entrar. Solo pueden quitarte el estatus por razones específicas de la ley.",
+      "whoIsAffected": [
+        "Refugiados admitidos entre el 20 de enero de 2021 y el 20 de febrero de 2025.",
+        "USCIS también puede revisar a refugiados que llegaron en otras fechas."
+      ],
+      "whatDoesNotChange": [
+        "Puedes y debes seguir presentando tu I-485 después de un año.",
+        "Una pausa no es una negación de tu caso."
+      ],
+      "whatToDo": [
+        "Si te citan a re-entrevista, ve y lleva tus documentos de llegada. Es buena idea ir con un abogado o representante.",
+        "Mantén tu dirección actualizada con USCIS (formulario AR-11)."
+      ],
+      "sources": [
+        {
+          "name": "IRC – Preguntas frecuentes (PDF)",
+          "url": "https://welcome.rescue.org/sites/default/files/2025-12/Refugee-Review-and-Green-Card-Pause-FAQ-ENG-Dec-2025.pdf"
+        },
+        {
+          "name": "IRAP",
+          "url": "https://refugeerights.org"
+        }
+      ],
+      "titleEn": "USCIS re-reviewing refugees and pausing green card decisions",
+      "summaryEn": "A November 21, 2025 USCIS memo ordered a new review of refugees admitted between January 20, 2021 and February 20, 2025, and paused final decisions on refugee green card applications. Applications are still accepted."
+    }
+  ],
+  "detention": {
+    "updated": "2026-12-08",
+    "policyStatus": "vacated",
+    "headline": "Hoy no te pueden detener solo por no tener green card",
+    "explanation": "El 4 de diciembre de 2026 un juez federal anuló en todo el país la política de ICE y USCIS (del 18 de febrero de 2026) que mandaba detener a los refugiados con más de un año en EE. UU. sin residencia permanente (caso Jean A. v. Mullin). Ya desde el 23 de marzo de 2026 la misma corte la tenía suspendida. El gobierno puede apelar; si una corte de apelaciones suspende la decisión, esta pantalla lo dirá.",
+    "otherGrounds": [
+      "Un arresto, cargo o condena por un delito (en EE. UU. o en otro país).",
+      "Estar en corte de inmigración (proceso de deportación) o tener una orden de deportación.",
+      "Que USCIS te haya quitado (terminado) el estatus de refugiado.",
+      "No ir a citas obligatorias de USCIS, ICE o la corte, o no presentar el I-485 después de un año.",
+      "Que el gobierno diga que mentiste o escondiste información para entrar como refugiado."
+    ],
+    "releaseNote": "Si te detienen SOLO por no tener green card, esa detención va en contra de la decisión del juez y hay abogados ayudando a sacar a esas personas. Aun así, nadie puede garantizar que salgas el mismo día: en otros casos la liberación tomó días, y a veces ICE pone condiciones (presentarse, entrevistas, audiencias).",
+    "helpEmail": "refugeedetentioncase@refugeerights.org",
+    "sources": [
+      {
+        "name": "Sentencia Jean A. v. Mullin (PDF)",
+        "url": "https://cases.justia.com/federal/district-courts/massachusetts/madce/3%3A2026cv30031/296756/102/0.pdf"
+      },
+      {
+        "name": "IRAP: qué hacer si te detiene ICE (inglés)",
+        "url": "https://support.iraplegalinfo.org/hc/en-us/articles/45526659285908-I-have-refugee-status-in-the-United-States-What-should-I-do-if-I-am-detained-by-ICE"
+      },
+      {
+        "name": "IRAP: qué significa la decisión (inglés)",
+        "url": "https://support.iraplegalinfo.org/hc/en-us/articles/46207494340628-What-does-the-refugee-detention-court-decision-mean-for-me"
+      }
+    ]
+  }
+}
