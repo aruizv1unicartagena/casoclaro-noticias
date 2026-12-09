@@ -24,3 +24,4 @@ Se actualiza a diario. Es información general, no asesoría legal.
   `received`, `approved`, `denied`, `pending`, `medianMonths`, `prevMedianMonths`,
   `prevApprovalPct`, `prevPeriod`), `offices[]` (`name`, `pending`, `approved`, `denied`,
   `prevPending`), `reinterview[]`, `notes[]`, `sources[]`.
+- `noitDays`: días que tiene hoy un refugiado para responder un aviso de intención de terminar su estatus (NOIT), según la regla vigente (30 mientras la corte frene la regla de 10 días).

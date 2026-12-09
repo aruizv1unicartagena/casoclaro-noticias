@@ -57,6 +57,42 @@
       ]
     },
     {
+      "id": "2026-11-30-noit-10-day-rule-paused",
+      "date": "2026-11-30",
+      "level": "good",
+      "category": "court",
+      "title": "Sigue frenada la regla de 10 días para defender el estatus de refugiado",
+      "summary": "El 14 de octubre de 2026, DHS bajó de 30 a 10 días el plazo para responder a un aviso de intención de terminar el estatus de refugiado (NOIT). El 27 de octubre, una jueza federal de Boston frenó esa regla en el caso PANA v. Edlow, y la corte extendió la pausa el 2 y el 30 de noviembre. Hoy sigue frenada hasta el 4 de enero de 2027.",
+      "whatItMeans": "Mientras dure la pausa, si recibes un NOIT tienes 30 días para responder, no 10. Los avisos de 10 días enviados entre el 14 y el 27 de octubre tampoco se pueden hacer cumplir. Es una pausa temporal: la corte todavía no decide si la regla es legal.",
+      "whoIsAffected": [
+        "Refugiados que reciben un aviso de intención de terminar su estatus (NOIT)."
+      ],
+      "whatDoesNotChange": [
+        "USCIS todavía puede enviar avisos para terminar el estatus; solo cambia el plazo.",
+        "La pausa puede terminar o extenderse: la app te avisará."
+      ],
+      "whatToDo": [
+        "Si recibes un NOIT, regístralo en la app en \"Carta con plazo\" y busca un abogado ese mismo día.",
+        "Responde lo antes posible aunque tengas 30 días."
+      ],
+      "sources": [
+        {
+          "name": "Orden de la corte del 27 de octubre (PDF)",
+          "url": "https://democracyforward.org/wp-content/uploads/2026/10/Pana-Order.pdf"
+        },
+        {
+          "name": "IRAP",
+          "url": "https://refugeerights.org/news-resources/federal-court-blocks-trump-vance-administration-rule-stripping-refugees-of-due-process-protections"
+        },
+        {
+          "name": "Extensión hasta el 4 de enero de 2027 (Maki Law)",
+          "url": "https://makilawfirm.com/immigration-updates/refugee-status-termination-rule-pana-v-edlow/"
+        }
+      ],
+      "titleEn": "The 10-day rule to defend refugee status remains paused",
+      "summaryEn": "DHS cut the time to answer a refugee Notice of Intent to Terminate from 30 to 10 days on October 14, 2026. A Boston federal judge paused the rule on October 27 in PANA v. Edlow, and the court extended the pause on November 2 and November 30, through January 4, 2027. For now, 30 days applies."
+    },
+    {
       "id": "2026-10-26-pana-v-edlow",
       "date": "2026-10-26",
       "level": "info",
@@ -290,5 +326,6 @@
         "url": "https://www.aila.org/library/practice-alert-uscis-to-review-approvals-and-immediately-pause-lpr-applications-for-refugees-admitted-1-21-21-2-20-25"
       }
     ]
-  }
+  },
+  "noitDays": 30
 }
