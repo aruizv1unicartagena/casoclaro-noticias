@@ -1,6 +1,83 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-12",
   "items": [
+    {
+      "id": "2026-12-09-uscis-change-of-address",
+      "date": "2026-12-09",
+      "level": "alert",
+      "category": "uscis",
+      "title": "USCIS recuerda: si te mudas, avisa tu nueva dirección en 10 días",
+      "summary": "El 9 de diciembre de 2026, USCIS publicó una nueva guía sobre el cambio de dirección, que empieza a aplicarse el 8 de enero de 2027. Dice que casi todas las personas que no son ciudadanas y viven en EE. UU. deben avisar a USCIS su nueva dirección dentro de 10 días después de mudarse, tengan o no un trámite pendiente. USCIS no acepta como aviso el reenvío de correo del Servicio Postal (USPS).",
+      "whatItMeans": "Si te mudas y no avisas a USCIS, las cartas importantes (citas, re-entrevistas, avisos con plazo como un NOIT o decisiones de tu green card) pueden llegar a tu dirección vieja y podrías perder un plazo. USCIS dice que no avisar puede traer multas y, en algunos casos, afectar tu situación migratoria.",
+      "whoIsAffected": [
+        "Refugiados y casi todas las personas no ciudadanas que viven en EE. UU.",
+        "Personas con una solicitud pendiente, como el I-485 (green card)."
+      ],
+      "whatDoesNotChange": [
+        "La obligación de avisar el cambio de dirección ya existía en la ley; la guía la explica y la hace más estricta en la práctica.",
+        "La corte de inmigración (EOIR) lleva su propio registro: si tienes un caso en corte, también debes avisarle a ella por separado (formulario EOIR-33)."
+      ],
+      "whatToDo": [
+        "Cada vez que te mudes, cambia tu dirección con USCIS dentro de 10 días: en tu cuenta en línea de USCIS o con el formulario AR-11.",
+        "No confíes solo en el reenvío de correo del USPS.",
+        "Guarda la confirmación del cambio de dirección.",
+        "Si tienes un caso en corte de inmigración o dudas, pide ayuda a un abogado o a una organización de ayuda legal."
+      ],
+      "sources": [
+        {
+          "name": "USCIS: actualización del Manual de Políticas (PDF, inglés)",
+          "url": "https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20261209-ChangeOfAddress.pdf"
+        },
+        {
+          "name": "BAL (inglés)",
+          "url": "https://www.bal.com/immigration-news/united-states-uscis-clarifies-change-of-address-reporting-requirements/"
+        },
+        {
+          "name": "Immigration Analytics (inglés)",
+          "url": "https://immigration-analytics.com/2026/12/09/uscis-change-of-address-guidance/"
+        }
+      ],
+      "titleEn": "USCIS reminder: report your new address within 10 days of moving",
+      "summaryEn": "On December 9, 2026, USCIS published Policy Manual guidance on change of address, effective January 8, 2027. Nearly all noncitizens in the U.S. must report a new address to USCIS within 10 days of moving, whether or not they have a pending case. USCIS will not treat USPS mail forwarding as notice."
+    },
+    {
+      "id": "2026-12-09-executive-order-vetting",
+      "date": "2026-12-09",
+      "level": "info",
+      "category": "policy",
+      "title": "Nueva orden del presidente para revisar más a quienes piden visas",
+      "summary": "El 9 de diciembre de 2026, el presidente firmó una orden ejecutiva llamada \"Protecting Americans from Foreign Extremism\". Pide a los consulados revisar con más detalle la conducta y las opiniones de quienes piden visas. También pide a USCIS ajustar sus guías sobre la green card dentro del país (la sección 245(a) de la ley), sin dar una fecha.",
+      "whatItMeans": "La orden habla de visas y del ajuste de estatus bajo la sección 245(a). No menciona a los refugiados. Todavía no se sabe si USCIS cambiará algo que afecte a los casos de green card de refugiados ni cuándo.",
+      "whoIsAffected": [
+        "Personas que piden visas en el extranjero.",
+        "Personas que piden la green card dentro de EE. UU. bajo la sección 245(a); el efecto para refugiados aún no está claro."
+      ],
+      "whatDoesNotChange": [
+        "La orden no cambia por sí sola las reglas de la green card de refugiados.",
+        "Las decisiones de las cortes sobre refugiados (como Jean A. v. Mullin y la pausa en PANA v. Edlow) siguen igual."
+      ],
+      "whatToDo": [
+        "No hace falta hacer nada nuevo por ahora.",
+        "Di siempre la verdad en tus formularios y entrevistas.",
+        "Si tienes dudas sobre tu caso, consulta a un abogado o a una organización de ayuda legal."
+      ],
+      "sources": [
+        {
+          "name": "Casa Blanca: texto de la orden (inglés)",
+          "url": "https://whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism"
+        },
+        {
+          "name": "Casa Blanca: hoja informativa (inglés)",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-americans-from-foreign-extremism-entering-our-country/"
+        },
+        {
+          "name": "Boundless (inglés)",
+          "url": "https://www.boundless.com/blog/white-house-orders-broader-screening-us-visa-applicants"
+        }
+      ],
+      "titleEn": "New presidential order expands screening of visa applicants",
+      "summaryEn": "On December 9, 2026, the President signed the executive order \"Protecting Americans from Foreign Extremism.\" It tells consular officers to weigh more conduct and views of visa applicants and directs USCIS to adjust its guidance under INA section 245(a), with no deadline. The order does not mention refugees."
+    },
     {
       "id": "2026-12-04-jean-a-v-mullin",
       "date": "2026-12-04",
@@ -62,7 +139,7 @@
       "level": "good",
       "category": "court",
       "title": "Sigue frenada la regla de 10 días para defender el estatus de refugiado",
-      "summary": "El 14 de octubre de 2026, DHS bajó de 30 a 10 días el plazo para responder a un aviso de intención de terminar el estatus de refugiado (NOIT). El 27 de octubre, una jueza federal de Boston frenó esa regla en el caso PANA v. Edlow, y la corte extendió la pausa el 2 y el 30 de noviembre. Hoy sigue frenada hasta el 4 de enero de 2027.",
+      "summary": "El 14 de octubre de 2026, DHS bajó de 30 a 10 días el plazo para responder a un aviso de intención de terminar el estatus de refugiado (NOIT). El 27 de octubre, un juez federal de Boston (Myong J. Joun) frenó esa regla en el caso PANA v. Edlow, y la corte extendió la pausa el 2 y el 30 de noviembre. Hoy sigue frenada hasta el 4 de enero de 2027.",
       "whatItMeans": "Mientras dure la pausa, si recibes un NOIT tienes 30 días para responder, no 10. Los avisos de 10 días enviados entre el 14 y el 27 de octubre tampoco se pueden hacer cumplir. Es una pausa temporal: la corte todavía no decide si la regla es legal.",
       "whoIsAffected": [
         "Refugiados que reciben un aviso de intención de terminar su estatus (NOIT)."
@@ -186,10 +263,10 @@
     }
   ],
   "detention": {
-    "updated": "2026-12-08",
+    "updated": "2026-12-12",
     "policyStatus": "vacated",
-    "headline": "Hoy no te pueden detener solo por no tener green card",
-    "explanation": "El 4 de diciembre de 2026 un juez federal anuló en todo el país la política de ICE y USCIS (del 18 de febrero de 2026) que mandaba detener a los refugiados con más de un año en EE. UU. sin residencia permanente (caso Jean A. v. Mullin). Ya desde el 23 de marzo de 2026 la misma corte la tenía suspendida. El gobierno puede apelar; si una corte de apelaciones suspende la decisión, esta pantalla lo dirá.",
+    "headline": "Hoy una corte frena la detención de refugiados solo por no tener green card",
+    "explanation": "El 4 de diciembre de 2026 un juez federal anuló en todo el país la política de ICE y USCIS (del 18 de febrero de 2026) que mandaba detener a los refugiados con más de un año en EE. UU. sin residencia permanente (caso Jean A. v. Mullin). Ya desde el 23 de marzo de 2026 la misma corte la tenía suspendida. Hasta el 12 de diciembre de 2026 no se ha informado de una apelación. El gobierno puede apelar; si una corte de apelaciones suspende la decisión, esta pantalla lo dirá. ICE todavía puede detener a una persona por otras razones.",
     "otherGrounds": [
       "Un arresto, cargo o condena por un delito (en EE. UU. o en otro país).",
       "Estar en corte de inmigración (proceso de deportación) o tener una orden de deportación.",
