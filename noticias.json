@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "items": [
+    {
+      "id": "2026-12-11-matter-of-v-i",
+      "date": "2026-12-11",
+      "level": "alert",
+      "category": "court",
+      "title": "Decisión del Fiscal General: refugiados sin green card pueden enfrentar más motivos de deportación",
+      "summary": "El Fiscal General de EE. UU. publicó una decisión llamada Matter of V-I- (30 I&N Dec. 305), que el Departamento de Justicia agregó a su lista de precedentes el 11 de diciembre de 2026. Dice que la admisión como refugiado es temporal y condicional. Por eso, si a un refugiado le niegan la admisión (la green card) después de su primer año, en la corte de inmigración se le pueden aplicar los motivos de 'inadmisibilidad', que son más amplios. La decisión cambia en parte una decisión anterior de 2012 (Matter of D-K-).",
+      "whatItMeans": "Las cortes de inmigración deben seguir esta decisión. Si un refugiado sin green card termina en un caso de deportación, el gobierno puede usar una lista más larga de razones para pedir que lo deporten, y según los reportes el refugiado tendría que demostrar que sí puede ser admitido. Esta decisión no ordena detener a nadie y no quita por sí sola el estatus de refugiado. Puede ser impugnada en cortes federales.",
+      "whoIsAffected": [
+        "Refugiados con más de un año en EE. UU. que todavía no tienen green card.",
+        "Refugiados a quienes USCIS les negó el I-485 o que ya están en corte de inmigración."
+      ],
+      "whatDoesNotChange": [
+        "La decisión del juez en Jean A. v. Mullin (4 de diciembre de 2026) que anuló la política de detener refugiados solo por no tener green card sigue vigente; no se ha informado de una apelación.",
+        "Tener estatus de refugiado sin green card no te pone automáticamente en corte de inmigración.",
+        "Sigues pudiendo pedir la green card con el formulario I-485, y tienes derecho a un abogado (pagado por ti o gratuito) en la corte."
+      ],
+      "whatToDo": [
+        "Si llevas más de un año en EE. UU. y no has presentado el I-485, habla pronto con un abogado o una organización de ayuda legal sobre cómo presentarlo.",
+        "Si USCIS te negó la green card o recibiste un aviso para ir a la corte de inmigración (Notice to Appear), busca ayuda legal de inmediato.",
+        "No faltes a ninguna cita de USCIS, ICE o la corte, y mantén tu dirección actualizada.",
+        "Guarda copias de todos tus documentos de refugiado y de tus solicitudes."
+      ],
+      "sources": [
+        {
+          "name": "Departamento de Justicia (EOIR): decisiones del volumen 30 (inglés)",
+          "url": "https://www.justice.gov/eoir/volume-30"
+        },
+        {
+          "name": "Alaska News (inglés)",
+          "url": "https://alaskanews.com/c/alaska-news/attorney-general-rules-refugees-denied-green-cards-face-broader-removal-grounds"
+        }
+      ],
+      "titleEn": "Attorney General decision: refugees without green cards may face broader removal grounds",
+      "summaryEn": "The U.S. Attorney General issued Matter of V-I-, 30 I&N Dec. 305 (A.G. 2026), added to the Justice Department's precedent list on December 11, 2026. It holds that refugee admission is temporary and conditional, so a refugee denied admission after one year can be charged in immigration court under the broader inadmissibility grounds. It overrules Matter of D-K- (BIA 2012) to that extent."
+    },
     {
       "id": "2026-12-09-uscis-change-of-address",
       "date": "2026-12-09",
@@ -263,10 +299,10 @@
     }
   ],
   "detention": {
-    "updated": "2026-12-12",
+    "updated": "2026-12-13",
     "policyStatus": "vacated",
     "headline": "Hoy una corte frena la detención de refugiados solo por no tener green card",
-    "explanation": "El 4 de diciembre de 2026 un juez federal anuló en todo el país la política de ICE y USCIS (del 18 de febrero de 2026) que mandaba detener a los refugiados con más de un año en EE. UU. sin residencia permanente (caso Jean A. v. Mullin). Ya desde el 23 de marzo de 2026 la misma corte la tenía suspendida. Hasta el 12 de diciembre de 2026 no se ha informado de una apelación. El gobierno puede apelar; si una corte de apelaciones suspende la decisión, esta pantalla lo dirá. ICE todavía puede detener a una persona por otras razones.",
+    "explanation": "El 4 de diciembre de 2026 un juez federal anuló en todo el país la política de ICE y USCIS (del 18 de febrero de 2026) que mandaba detener a los refugiados con más de un año en EE. UU. sin residencia permanente (caso Jean A. v. Mullin). Ya desde el 23 de marzo de 2026 la misma corte la tenía suspendida. Hasta el 13 de diciembre de 2026 no se ha informado de una apelación. El gobierno puede apelar; si una corte de apelaciones suspende la decisión, esta pantalla lo dirá. ICE todavía puede detener a una persona por otras razones. Aparte, el 11 de diciembre de 2026 el Fiscal General decidió (caso Matter of V-I-) que a un refugiado sin green card que termine en corte de inmigración se le pueden aplicar más motivos de deportación; esa decisión no trata sobre esta política de detención.",
     "otherGrounds": [
       "Un arresto, cargo o condena por un delito (en EE. UU. o en otro país).",
       "Estar en corte de inmigración (proceso de deportación) o tener una orden de deportación.",
