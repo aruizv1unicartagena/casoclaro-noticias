@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "items": [
     {
       "id": "2026-12-11-matter-of-v-i",
@@ -237,6 +237,46 @@
       ],
       "titleEn": "Class action challenges the refugee green card pause (PANA v. Edlow)",
       "summaryEn": "On October 26, 2026, four refugees and six organizations sued USCIS in federal court in Massachusetts over the pause on refugee green card decisions, renewed screening, and a shorter window to contest termination of refugee status. No decision yet."
+    },
+    {
+      "id": "2026-08-05-uscis-deny-without-rfe",
+      "date": "2026-08-05",
+      "level": "alert",
+      "category": "uscis",
+      "title": "USCIS puede negar una solicitud incompleta sin pedirte antes más pruebas",
+      "summary": "El 5 de agosto de 2026, USCIS cambió su Manual de Políticas con el aviso PA-2026-05. Desde ese día, si a una solicitud le faltan documentos o pruebas obligatorias, el oficial puede negarla directamente, sin mandar antes una carta pidiendo más pruebas (RFE) o un aviso de intención de negar (NOID). El cambio aplica también a solicitudes que ya estaban pendientes.",
+      "whatItMeans": "Antes, lo normal era que USCIS te diera una oportunidad para completar lo que faltaba. Ahora un I-485 (green card) enviado sin documentos importantes puede ser negado sin aviso previo. Si sí te llega un RFE o un NOID, el plazo para responder es fijo (hasta 12 semanas para un RFE y hasta 30 días para un NOID), no se dan extensiones, y si respondes solo una parte USCIS puede decidir con lo que tenga.",
+      "whoIsAffected": [
+        "Personas que envían o ya tienen pendiente una solicitud ante USCIS, como el I-485 (green card), incluidos refugiados.",
+        "Según el aviso, las solicitudes de refugio y de asilo en sí mismas siguen sus propias reglas."
+      ],
+      "whatDoesNotChange": [
+        "Los requisitos para obtener la green card como refugiado son los mismos.",
+        "USCIS todavía puede mandar un RFE o un NOID si lo decide; ahora no está obligado a hacerlo.",
+        "Una negación no es lo mismo que una orden de deportación."
+      ],
+      "whatToDo": [
+        "Antes de enviar una solicitud, revisa con cuidado la lista de documentos de las instrucciones del formulario y envía todo lo que piden.",
+        "Si te llega un RFE o un NOID, mira la fecha límite el mismo día y responde completo y a tiempo.",
+        "Guarda copia de todo lo que envías.",
+        "Pide ayuda a un abogado o a una organización de ayuda legal, sobre todo antes de enviar el I-485 o si recibes una negación."
+      ],
+      "sources": [
+        {
+          "name": "USCIS: alerta sobre normas de pruebas (inglés)",
+          "url": "https://www.uscis.gov/newsroom/alerts/uscis-to-reduce-frivolous-immigration-benefits-requests-by-reinforcing-evidence-standards"
+        },
+        {
+          "name": "AILA: aviso de USCIS sobre pruebas, RFE y NOID (inglés)",
+          "url": "https://www.aila.org/library/uscis-issues-policy-alert-on-evidence-rfes-and-noids"
+        },
+        {
+          "name": "National Law Review (inglés)",
+          "url": "https://natlawreview.com/article/uscis-updates-policy-manual-expanding-authority-deny-incomplete-filings-without"
+        }
+      ],
+      "titleEn": "USCIS can deny an incomplete application without first asking for more evidence",
+      "summaryEn": "On August 5, 2026, USCIS issued Policy Alert PA-2026-05. Officers may now deny a benefit request that lacks required initial evidence without first issuing a Request for Evidence (RFE) or Notice of Intent to Deny (NOID). It applies to pending and new filings; RFE and NOID response periods are fixed, with no extensions."
     },
     {
       "id": "2026-05-21-pm-602-0199",
