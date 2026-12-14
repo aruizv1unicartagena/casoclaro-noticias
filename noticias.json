@@ -35,7 +35,62 @@
         }
       ],
       "titleEn": "Attorney General decision: refugees without green cards may face broader removal grounds",
-      "summaryEn": "The U.S. Attorney General issued Matter of V-I-, 30 I&N Dec. 305 (A.G. 2026), added to the Justice Department's precedent list on December 11, 2026. It holds that refugee admission is temporary and conditional, so a refugee denied admission after one year can be charged in immigration court under the broader inadmissibility grounds. It overrules Matter of D-K- (BIA 2012) to that extent."
+      "summaryEn": "The U.S. Attorney General issued Matter of V-I-, 30 I&N Dec. 305 (A.G. 2026), added to the Justice Department's precedent list on December 11, 2026. It holds that refugee admission is temporary and conditional, so a refugee denied admission after one year can be charged in immigration court under the broader inadmissibility grounds. It overrules Matter of D-K- (BIA 2012) to that extent.",
+      "impact": [
+        {
+          "whenAny": [
+            "noit_open"
+          ],
+          "action": "urgent",
+          "text": "Tienes abierto un aviso para quitarte el estatus de refugiado. Lo primero es responderlo a tiempo con ayuda de un abogado: búscalo hoy.",
+          "textEn": "You have an open notice to end your refugee status. Answering it on time with a lawyer comes first: get help today."
+        },
+        {
+          "whenAny": [
+            "in_court",
+            "i485_denied"
+          ],
+          "action": "urgent",
+          "text": "Estás en corte de inmigración o te negaron el I-485: esta decisión le da al gobierno más razones para pedir tu deportación. Llama hoy a tu abogado para que la tenga en cuenta.",
+          "textEn": "You are in immigration court or your I-485 was denied: this decision gives the government more grounds against you. Call your lawyer today."
+        },
+        {
+          "whenAll": [
+            "green_card"
+          ],
+          "action": "calm",
+          "text": "Ya tienes green card: esta decisión es para refugiados que todavía no la tienen. No necesitas hacer nada.",
+          "textEn": "You already have a green card; this decision is about refugees who don't. Nothing to do."
+        },
+        {
+          "whenAll": [
+            "crime"
+          ],
+          "action": "lawyer",
+          "text": "Con antecedentes (arrestos, cargos o condenas), la lista más amplia de razones puede pesar si un día te ponen en corte. Pregúntale a tu abogado cómo te afecta.",
+          "textEn": "With a record, the wider list of grounds could matter if you're ever placed in court. Ask your lawyer."
+        },
+        {
+          "whenAll": [
+            "refugee",
+            "over_one_year"
+          ],
+          "whenNone": [
+            "i485_filed"
+          ],
+          "action": "lawyer",
+          "text": "Pasó más de un año y no tienes marcado un I-485. Esta decisión hace más riesgoso no tener la green card: habla con un abogado para presentarlo pronto.",
+          "textEn": "Over a year and no I-485 marked. This decision makes not having a green card riskier: talk to a lawyer about filing."
+        },
+        {
+          "whenAll": [
+            "i485_pending"
+          ],
+          "action": "calm",
+          "text": "Tu I-485 está pendiente en USCIS y no estás en corte. Esta decisión se aplica en la corte de inmigración a refugiados a quienes les negaron la green card, así que hoy no cambia nada en tu proceso. Puedes estar tranquilo: sigue esperando la decisión de USCIS y ve a todas tus citas.",
+          "textEn": "Your I-485 is pending and you are not in court. This decision applies in immigration court to refugees whose green card was denied, so nothing changes in your process today."
+        }
+      ]
     },
     {
       "id": "2026-12-09-uscis-change-of-address",
@@ -74,7 +129,27 @@
         }
       ],
       "titleEn": "USCIS reminder: report your new address within 10 days of moving",
-      "summaryEn": "On December 9, 2026, USCIS published Policy Manual guidance on change of address, effective January 8, 2027. Nearly all noncitizens in the U.S. must report a new address to USCIS within 10 days of moving, whether or not they have a pending case. USCIS will not treat USPS mail forwarding as notice."
+      "summaryEn": "On December 9, 2026, USCIS published Policy Manual guidance on change of address, effective January 8, 2027. Nearly all noncitizens in the U.S. must report a new address to USCIS within 10 days of moving, whether or not they have a pending case. USCIS will not treat USPS mail forwarding as notice.",
+      "impact": [
+        {
+          "whenAny": [
+            "noit_open",
+            "rfe_open",
+            "noid_open"
+          ],
+          "action": "check",
+          "text": "Tienes una carta con plazo abierta: si te mudas, avisa a USCIS dentro de 10 días para no perder ninguna carta.",
+          "textEn": "You have an open letter with a deadline: if you move, tell USCIS within 10 days."
+        },
+        {
+          "whenAll": [
+            "i485_pending"
+          ],
+          "action": "check",
+          "text": "Si sigues viviendo en la misma dirección que pusiste en tu I-485, no tienes que hacer nada. Si te mudaste o te vas a mudar, cambia la dirección en tu cuenta de USCIS o con el AR-11 dentro de 10 días: así te llegan las cartas de tu green card y de cualquier re-entrevista.",
+          "textEn": "If you still live at the address on your I-485, nothing to do. If you moved, update it within 10 days so your green card letters reach you."
+        }
+      ]
     },
     {
       "id": "2026-12-09-executive-order-vetting",
@@ -112,7 +187,18 @@
         }
       ],
       "titleEn": "New presidential order expands screening of visa applicants",
-      "summaryEn": "On December 9, 2026, the President signed the executive order \"Protecting Americans from Foreign Extremism.\" It tells consular officers to weigh more conduct and views of visa applicants and directs USCIS to adjust its guidance under INA section 245(a), with no deadline. The order does not mention refugees."
+      "summaryEn": "On December 9, 2026, the President signed the executive order \"Protecting Americans from Foreign Extremism.\" It tells consular officers to weigh more conduct and views of visa applicants and directs USCIS to adjust its guidance under INA section 245(a), with no deadline. The order does not mention refugees.",
+      "impact": [
+        {
+          "whenNone": [
+            "noit_open",
+            "in_court"
+          ],
+          "action": "calm",
+          "text": "La orden no menciona a los refugiados ni cambia hoy tu I-485. Puedes estar tranquilo; la app te avisará si USCIS cambia sus guías.",
+          "textEn": "The order doesn't mention refugees and doesn't change your I-485 today. The app will tell you if USCIS changes its guidance."
+        }
+      ]
     },
     {
       "id": "2026-12-04-jean-a-v-mullin",
@@ -167,6 +253,45 @@
         "Attend every USCIS and ICE appointment.",
         "If detained only for lacking a green card, contact IRAP at refugeedetentioncase@refugeerights.org.",
         "Carry copies of your I-94 and your I-485 receipt."
+      ],
+      "impact": [
+        {
+          "whenAny": [
+            "noit_open"
+          ],
+          "action": "urgent",
+          "text": "Tienes abierto un aviso para quitarte el estatus de refugiado. Lo primero es responderlo a tiempo con ayuda de un abogado: búscalo hoy.",
+          "textEn": "You have an open notice to end your refugee status. Answering it on time with a lawyer comes first: get help today."
+        },
+        {
+          "whenAny": [
+            "in_court",
+            "crime"
+          ],
+          "action": "lawyer",
+          "text": "Esta decisión no te protege si estás en corte de inmigración o tienes antecedentes: ICE puede usar esas otras razones. Habla con tu abogado.",
+          "textEn": "This ruling doesn't cover court cases or criminal records. Talk to your lawyer."
+        },
+        {
+          "whenAll": [
+            "refugee",
+            "i485_filed"
+          ],
+          "whenNone": [
+            "green_card"
+          ],
+          "action": "calm",
+          "text": "Es una buena noticia para ti: eres refugiado sin green card y con el I-485 presentado, que es justo el grupo que protege esta decisión. Hoy no te pueden detener solo por no tener green card. Lleva tu I-94 y el recibo de tu I-485 y sigue esperando.",
+          "textEn": "Good news for you: as a refugee without a green card and with the I-485 filed, you are in the group this ruling protects."
+        },
+        {
+          "whenAll": [
+            "green_card"
+          ],
+          "action": "calm",
+          "text": "Ya tienes green card: esta decisión es para refugiados sin green card.",
+          "textEn": "You already have a green card."
+        }
       ]
     },
     {
@@ -203,7 +328,25 @@
         }
       ],
       "titleEn": "The 10-day rule to defend refugee status remains paused",
-      "summaryEn": "DHS cut the time to answer a refugee Notice of Intent to Terminate from 30 to 10 days on October 14, 2026. A Boston federal judge paused the rule on October 27 in PANA v. Edlow, and the court extended the pause on November 2 and November 30, through January 4, 2027. For now, 30 days applies."
+      "summaryEn": "DHS cut the time to answer a refugee Notice of Intent to Terminate from 30 to 10 days on October 14, 2026. A Boston federal judge paused the rule on October 27 in PANA v. Edlow, and the court extended the pause on November 2 and November 30, through January 4, 2027. For now, 30 days applies.",
+      "impact": [
+        {
+          "whenAny": [
+            "noit_open"
+          ],
+          "action": "urgent",
+          "text": "Tienes un aviso de terminación abierto: por ahora tienes 30 días, no 10. Revisa la fecha en 'Carta con plazo' y responde con un abogado lo antes posible.",
+          "textEn": "You have an open termination notice: for now you have 30 days, not 10. Answer with a lawyer as soon as possible."
+        },
+        {
+          "whenNone": [
+            "noit_open"
+          ],
+          "action": "calm",
+          "text": "No tienes un aviso de terminación, así que no tienes que hacer nada. Si algún día te llega uno, regístralo en 'Carta con plazo' y la app calculará el plazo vigente.",
+          "textEn": "You have no termination notice, so there's nothing to do. If one arrives, register it in 'Letter with a deadline'."
+        }
+      ]
     },
     {
       "id": "2026-10-26-pana-v-edlow",
@@ -236,7 +379,25 @@
         }
       ],
       "titleEn": "Class action challenges the refugee green card pause (PANA v. Edlow)",
-      "summaryEn": "On October 26, 2026, four refugees and six organizations sued USCIS in federal court in Massachusetts over the pause on refugee green card decisions, renewed screening, and a shorter window to contest termination of refugee status. No decision yet."
+      "summaryEn": "On October 26, 2026, four refugees and six organizations sued USCIS in federal court in Massachusetts over the pause on refugee green card decisions, renewed screening, and a shorter window to contest termination of refugee status. No decision yet.",
+      "impact": [
+        {
+          "whenAny": [
+            "noit_open"
+          ],
+          "action": "urgent",
+          "text": "Tienes abierto un aviso para quitarte el estatus de refugiado. Lo primero es responderlo a tiempo con ayuda de un abogado: búscalo hoy.",
+          "textEn": "You have an open notice to end your refugee status. Answering it on time with a lawyer comes first: get help today."
+        },
+        {
+          "whenAll": [
+            "i485_pending"
+          ],
+          "action": "calm",
+          "text": "Es una demanda que podría ayudar a que se muevan los casos de green card de refugiados como el tuyo. Todavía no hay decisión, así que no cambia nada hoy: espera y ve a tus citas.",
+          "textEn": "A lawsuit that could get refugee green card cases like yours moving again. No decision yet; nothing changes today."
+        }
+      ]
     },
     {
       "id": "2026-08-05-uscis-deny-without-rfe",
@@ -276,7 +437,35 @@
         }
       ],
       "titleEn": "USCIS can deny an incomplete application without first asking for more evidence",
-      "summaryEn": "On August 5, 2026, USCIS issued Policy Alert PA-2026-05. Officers may now deny a benefit request that lacks required initial evidence without first issuing a Request for Evidence (RFE) or Notice of Intent to Deny (NOID). It applies to pending and new filings; RFE and NOID response periods are fixed, with no extensions."
+      "summaryEn": "On August 5, 2026, USCIS issued Policy Alert PA-2026-05. Officers may now deny a benefit request that lacks required initial evidence without first issuing a Request for Evidence (RFE) or Notice of Intent to Deny (NOID). It applies to pending and new filings; RFE and NOID response periods are fixed, with no extensions.",
+      "impact": [
+        {
+          "whenAny": [
+            "rfe_open",
+            "noid_open"
+          ],
+          "action": "lawyer",
+          "text": "Tienes una carta de evidencia (RFE) o de intención de negar (NOID) abierta: los plazos ahora son fijos y sin extensiones. Responde completo y a tiempo, idealmente con tu abogado.",
+          "textEn": "You have an open RFE or NOID: deadlines are now fixed with no extensions. Answer fully and on time, ideally with your lawyer."
+        },
+        {
+          "whenAll": [
+            "i485_pending",
+            "biometrics_done"
+          ],
+          "action": "check",
+          "text": "Tu I-485 ya está presentado y USCIS ya tomó tus huellas. Este cambio importa sobre todo al enviar una solicitud. Revisa que tengas copia de lo que mandaste y, si te llega cualquier carta de USCIS, léela el mismo día.",
+          "textEn": "Your I-485 is filed and biometrics are done. Keep a copy of what you sent and read any USCIS letter the same day."
+        },
+        {
+          "whenAll": [
+            "i485_pending"
+          ],
+          "action": "check",
+          "text": "Tu I-485 está pendiente. Asegúrate de tener copia de lo que enviaste; si USCIS te pide algo, responde completo y a tiempo.",
+          "textEn": "Your I-485 is pending. Keep a copy of what you sent; if USCIS asks for anything, answer fully and on time."
+        }
+      ]
     },
     {
       "id": "2026-05-21-pm-602-0199",
@@ -302,7 +491,17 @@
         }
       ],
       "titleEn": "USCIS narrows who can get a green card inside the U.S.",
-      "summaryEn": "On May 21, 2026, USCIS issued PM-602-0199, saying it will grant adjustment of status only as an extraordinary act of discretion. Refugee groups say it does not remove refugees' and asylees' eligibility to apply; parolees are most affected."
+      "summaryEn": "On May 21, 2026, USCIS issued PM-602-0199, saying it will grant adjustment of status only as an extraordinary act of discretion. Refugee groups say it does not remove refugees' and asylees' eligibility to apply; parolees are most affected.",
+      "impact": [
+        {
+          "whenAll": [
+            "refugee"
+          ],
+          "action": "calm",
+          "text": "Este memorando no quita a los refugiados el derecho a pedir la green card. Para tu caso no cambia nada: puedes esperar tranquilo.",
+          "textEn": "This memo doesn't remove refugees' right to apply. Nothing changes for your case."
+        }
+      ]
     },
     {
       "id": "2025-11-21-refugee-review-pause",
@@ -335,7 +534,34 @@
         }
       ],
       "titleEn": "USCIS re-reviewing refugees and pausing green card decisions",
-      "summaryEn": "A November 21, 2025 USCIS memo ordered a new review of refugees admitted between January 20, 2021 and February 20, 2025, and paused final decisions on refugee green card applications. Applications are still accepted."
+      "summaryEn": "A November 21, 2025 USCIS memo ordered a new review of refugees admitted between January 20, 2021 and February 20, 2025, and paused final decisions on refugee green card applications. Applications are still accepted.",
+      "impact": [
+        {
+          "whenAny": [
+            "noit_open"
+          ],
+          "action": "urgent",
+          "text": "Tienes abierto un aviso para quitarte el estatus de refugiado. Lo primero es responderlo a tiempo con ayuda de un abogado: búscalo hoy.",
+          "textEn": "You have an open notice to end your refugee status. Answering it on time with a lawyer comes first: get help today."
+        },
+        {
+          "whenAll": [
+            "reinterview"
+          ],
+          "action": "lawyer",
+          "text": "Te citaron a una re-entrevista: ve a la cita con tus documentos de llegada y, si puedes, con un abogado. Faltar puede hacer que nieguen tu caso.",
+          "textEn": "You were called to a re-interview: go with your arrival papers and, if possible, a lawyer."
+        },
+        {
+          "whenAll": [
+            "refugee",
+            "i485_pending"
+          ],
+          "action": "check",
+          "text": "Esta pausa es la razón principal de que tu I-485 esté tardando. No es una negación: tu caso sigue vivo. No necesitas llamar a nadie por esto; mantén tu dirección al día y revisa tu correo por si te citan a una re-entrevista.",
+          "textEn": "This pause is the main reason your I-485 is taking long. It's not a denial. Keep your address updated and watch your mail for a re-interview notice."
+        }
+      ]
     }
   ],
   "detention": {

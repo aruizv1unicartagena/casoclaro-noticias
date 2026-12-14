@@ -25,3 +25,10 @@ Se actualiza a diario. Es información general, no asesoría legal.
   `prevApprovalPct`, `prevPeriod`), `offices[]` (`name`, `pending`, `approved`, `denied`,
   `prevPending`), `reinterview[]`, `notes[]`, `sources[]`.
 - `noitDays`: días que tiene hoy un refugiado para responder un aviso de intención de terminar su estatus (NOIT), según la regla vigente (30 mientras la corte frene la regla de 10 días).
+- `items[].impact[]` (opcional): reglas de "Cómo afecta tu situación actual". Cada regla tiene
+  `whenAll[]`, `whenAny[]`, `whenNone[]` (marcas de la situación del usuario), `action`
+  (`calm`, `check`, `lawyer`, `urgent`), `text` y `textEn`. La app usa la primera que coincide.
+  Marcas: `refugee`, `asylee`, `green_card`, `over_one_year`, `i485_filed`, `i485_pending`,
+  `i485_denied`, `i485_approved`, `biometrics_done`, `interview_scheduled`, `rfe_open`,
+  `noid_open`, `noit_open`, `in_court`, `crime`, `missed`, `reinterview`, `unsure`,
+  `answers_missing`. Pon primero las reglas más graves.
