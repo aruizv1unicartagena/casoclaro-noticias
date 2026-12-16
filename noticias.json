@@ -1,6 +1,102 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "items": [
+    {
+      "id": "2026-12-11-federal-closure-dec-24",
+      "date": "2026-12-11",
+      "level": "info",
+      "category": "policy",
+      "title": "El 24 de diciembre las oficinas federales, incluido USCIS, estarán cerradas",
+      "summary": "El 11 de diciembre de 2026 el presidente firmó una orden ejecutiva que cierra las agencias del gobierno federal el jueves 24 de diciembre de 2026. Esto incluye a USCIS y, según los reportes, también a las cortes de inmigración y los consulados. Algunas oficinas pueden abrir si el jefe de la agencia lo decide. Hasta hoy USCIS no ha publicado un aviso sobre qué pasará con las citas de ese día.",
+      "whatItMeans": "Si tienes una cita de USCIS (huellas, entrevista o re-entrevista) o una audiencia el 24 de diciembre, es probable que la cambien de fecha. En cierres parecidos de años anteriores, USCIS reprogramó las citas y envió nuevas cartas. Todavía no está claro si un plazo que vence ese día (por ejemplo, para responder una carta o apelar) se corre al siguiente día hábil.",
+      "whoIsAffected": [
+        "Personas con citas de USCIS o audiencias en corte de inmigración el 24 de diciembre de 2026.",
+        "Personas con un plazo para responder o apelar que vence alrededor del 24 de diciembre."
+      ],
+      "whatDoesNotChange": [
+        "Los plazos de tus cartas (NOIT, RFE, NOID) no se pausan por este cierre; cuenta los días como siempre.",
+        "Puedes seguir usando tu cuenta en línea de USCIS y revisar tu caso por internet.",
+        "El cierre es solo por un día; no cambia ninguna regla de tu caso."
+      ],
+      "whatToDo": [
+        "Si tienes una cita el 24 de diciembre, revisa tu cuenta de USCIS y tu correo: si la cambian, te enviarán una nueva fecha.",
+        "Si tienes un plazo que vence cerca del 24, no esperes al último día: entrega tu respuesta antes.",
+        "Si tienes una audiencia en corte o un plazo de apelación ese día, pregúntale hoy a tu abogado qué hacer.",
+        "Mantén tu dirección actualizada con USCIS para recibir la nueva cita."
+      ],
+      "sources": [
+        {
+          "name": "Casa Blanca: orden ejecutiva del 11 de diciembre de 2026 (inglés)",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/"
+        },
+        {
+          "name": "FedSmith (inglés)",
+          "url": "https://www.fedsmith.com/2026/12/11/trump-gives-federal-employees-a-four-day-christmas-weekend-in-2026/"
+        },
+        {
+          "name": "Latin Times (inglés)",
+          "url": "https://www.latintimes.com/uscis-december-24-appointments-court-deadlines-602804"
+        },
+        {
+          "name": "Immigration Analytics (inglés)",
+          "url": "https://immigration-analytics.com/2026/12/12/christmas-eve-closure-uscis-immigration-courts/"
+        }
+      ],
+      "titleEn": "Federal offices, including USCIS, will be closed on December 24",
+      "summaryEn": "On December 11, 2026, the President signed an executive order closing federal executive agencies on Thursday, December 24, 2026. This includes USCIS and, per reports, immigration courts and consulates. Agency heads may keep some offices open. USCIS has not yet said how appointments that day will be handled.",
+      "impact": [
+        {
+          "whenAny": [
+            "noit_open"
+          ],
+          "action": "urgent",
+          "text": "Tienes abierto un aviso para quitarte el estatus de refugiado. El cierre del 24 de diciembre no pausa tu plazo: responde antes de esa fecha y con ayuda de un abogado. Búscalo hoy.",
+          "textEn": "You have an open notice to end your refugee status. The Dec. 24 closure does not pause your deadline: answer early, with a lawyer. Get help today."
+        },
+        {
+          "whenAny": [
+            "in_court"
+          ],
+          "action": "lawyer",
+          "text": "Estás en corte de inmigración. Si tienes una audiencia o un plazo de apelación el 24 de diciembre, no está claro cómo se manejará: llama a tu abogado para que lo revise.",
+          "textEn": "You are in immigration court. If a hearing or appeal deadline falls on Dec. 24, it's unclear how it will be handled: call your lawyer."
+        },
+        {
+          "whenAny": [
+            "rfe_open",
+            "noid_open"
+          ],
+          "action": "check",
+          "text": "Tienes una carta de USCIS con plazo. Si vence cerca del 24 de diciembre, envía tu respuesta antes; no cuentes con que el cierre te dé más días.",
+          "textEn": "You have a USCIS letter with a deadline. If it falls near Dec. 24, send your answer early; don't count on extra days."
+        },
+        {
+          "whenAny": [
+            "interview_scheduled",
+            "reinterview"
+          ],
+          "action": "check",
+          "text": "Tienes una entrevista o re-entrevista. Si es el 24 de diciembre, es probable que USCIS la cambie: revisa tu cuenta y tu correo para ver la nueva fecha. Si es otro día, ve como siempre.",
+          "textEn": "You have an interview or re-interview. If it's on Dec. 24, USCIS will likely reschedule: watch your account and mail."
+        },
+        {
+          "whenAll": [
+            "i485_pending"
+          ],
+          "action": "calm",
+          "text": "Tu I-485 está pendiente. Este cierre es de un solo día y no cambia tu caso. Solo revisa si tenías una cita ese día.",
+          "textEn": "Your I-485 is pending. This one-day closure does not change your case. Just check whether you had an appointment that day."
+        },
+        {
+          "whenNone": [
+            "noit_open"
+          ],
+          "action": "calm",
+          "text": "Es un cierre de un solo día. Si no tienes cita ni plazo el 24 de diciembre, no necesitas hacer nada.",
+          "textEn": "It's a one-day closure. If you have no appointment or deadline on Dec. 24, nothing to do."
+        }
+      ]
+    },
     {
       "id": "2026-12-11-matter-of-v-i",
       "date": "2026-12-11",
@@ -349,6 +445,84 @@
       ]
     },
     {
+      "id": "2026-11-19-form-i131-new-edition",
+      "date": "2026-11-19",
+      "level": "alert",
+      "category": "uscis",
+      "title": "Desde el 21 de diciembre, USCIS solo acepta la nueva versión del formulario I-131",
+      "summary": "El 19 de noviembre de 2026, USCIS avisó que a partir del 21 de diciembre de 2026 solo aceptará la edición del 22 de abril de 2026 (04/22/26) del formulario I-131. Este formulario se usa para pedir documentos de viaje, incluido el documento de viaje para refugiados. Las solicitudes que lleguen con una edición anterior serán rechazadas.",
+      "whatItMeans": "Si mandas el I-131 en una versión vieja a partir del 21 de diciembre, USCIS te lo devolverá sin revisarlo y perderás tiempo. La fecha de la edición aparece abajo en cada página del formulario.",
+      "whoIsAffected": [
+        "Refugiados que quieren pedir un documento de viaje para refugiados.",
+        "Cualquier persona que pida un permiso de viaje (advance parole) o permiso de reingreso con el I-131."
+      ],
+      "whatDoesNotChange": [
+        "Las reglas para recibir el documento de viaje siguen iguales; solo cambia la versión del formulario.",
+        "Un I-131 que USCIS ya recibió no se ve afectado por este cambio."
+      ],
+      "whatToDo": [
+        "Descarga el formulario I-131 directamente de uscis.gov y revisa que abajo diga 04/22/26.",
+        "Si ya llenaste una versión vieja y no la enviaste, vuelve a llenarla en la nueva versión.",
+        "Antes de viajar fuera de EE. UU. sin green card, habla con un abogado: salir del país puede traer riesgos para tu caso."
+      ],
+      "sources": [
+        {
+          "name": "USCIS: actualizaciones de formularios (inglés)",
+          "url": "https://www.uscis.gov/forms/forms-updates"
+        },
+        {
+          "name": "USCIS: Formulario I-131 (inglés)",
+          "url": "https://www.uscis.gov/i-131"
+        },
+        {
+          "name": "VisaPro (inglés)",
+          "url": "https://www.visapro.com/2026/new-form-i131-edition/"
+        },
+        {
+          "name": "Immigration Analytics (inglés)",
+          "url": "https://immigration-analytics.com/2026/11/21/form-i-131-new-edition-dec-21/"
+        }
+      ],
+      "titleEn": "From December 21, USCIS accepts only the new edition of Form I-131",
+      "summaryEn": "On November 19, 2026, USCIS announced that starting December 21, 2026 it will accept only the 04/22/26 edition of Form I-131, which is used to request travel documents, including the refugee travel document. Filings on older editions will be rejected.",
+      "impact": [
+        {
+          "whenAny": [
+            "noit_open"
+          ],
+          "action": "urgent",
+          "text": "Tienes abierto un aviso para quitarte el estatus de refugiado. Eso es lo primero: respóndelo a tiempo con un abogado y no planees viajes fuera del país sin su consejo.",
+          "textEn": "You have an open notice to end your refugee status. That comes first: answer it on time with a lawyer and don't plan travel abroad without advice."
+        },
+        {
+          "whenAny": [
+            "in_court",
+            "i485_denied",
+            "crime"
+          ],
+          "action": "lawyer",
+          "text": "Por tu situación (corte, I-485 negado o antecedentes), salir de EE. UU. puede ser muy riesgoso. Antes de pedir un documento de viaje, habla con tu abogado.",
+          "textEn": "Given your situation (court, denied I-485 or a record), leaving the U.S. can be very risky. Talk to your lawyer before applying for a travel document."
+        },
+        {
+          "whenAll": [
+            "i485_pending"
+          ],
+          "action": "check",
+          "text": "Tu I-485 está pendiente. Si piensas pedir un documento de viaje, usa solo la edición 04/22/26 del I-131 desde el 21 de diciembre, o te lo rechazarán. Si no piensas viajar, no necesitas hacer nada.",
+          "textEn": "Your I-485 is pending. If you plan to request a travel document, use only the 04/22/26 edition of Form I-131 from Dec. 21. If you aren't traveling, nothing to do."
+        },
+        {
+          "whenNone": [
+            "noit_open"
+          ],
+          "action": "calm",
+          "text": "Este cambio solo importa si vas a pedir un documento de viaje. Si lo haces, descarga el I-131 de uscis.gov y revisa la fecha 04/22/26.",
+          "textEn": "This only matters if you'll request a travel document. If so, download Form I-131 from uscis.gov and check the 04/22/26 date."
+        }
+      ]
+    },
+    {
       "id": "2026-10-26-pana-v-edlow",
       "date": "2026-10-26",
       "level": "info",
@@ -565,10 +739,10 @@
     }
   ],
   "detention": {
-    "updated": "2026-12-13",
+    "updated": "2026-12-16",
     "policyStatus": "vacated",
     "headline": "Hoy una corte frena la detención de refugiados solo por no tener green card",
-    "explanation": "El 4 de diciembre de 2026 un juez federal anuló en todo el país la política de ICE y USCIS (del 18 de febrero de 2026) que mandaba detener a los refugiados con más de un año en EE. UU. sin residencia permanente (caso Jean A. v. Mullin). Ya desde el 23 de marzo de 2026 la misma corte la tenía suspendida. Hasta el 13 de diciembre de 2026 no se ha informado de una apelación. El gobierno puede apelar; si una corte de apelaciones suspende la decisión, esta pantalla lo dirá. ICE todavía puede detener a una persona por otras razones. Aparte, el 11 de diciembre de 2026 el Fiscal General decidió (caso Matter of V-I-) que a un refugiado sin green card que termine en corte de inmigración se le pueden aplicar más motivos de deportación; esa decisión no trata sobre esta política de detención.",
+    "explanation": "El 4 de diciembre de 2026 un juez federal anuló en todo el país la política de ICE y USCIS (del 18 de febrero de 2026) que mandaba detener a los refugiados con más de un año en EE. UU. sin residencia permanente (caso Jean A. v. Mullin). Ya desde el 23 de marzo de 2026 la misma corte la tenía suspendida. Hasta el 16 de diciembre de 2026 no se ha informado de una apelación. El gobierno puede apelar; si una corte de apelaciones suspende la decisión, esta pantalla lo dirá. ICE todavía puede detener a una persona por otras razones. Aparte, el 11 de diciembre de 2026 el Fiscal General decidió (caso Matter of V-I-) que a un refugiado sin green card que termine en corte de inmigración se le pueden aplicar más motivos de deportación; esa decisión no trata sobre esta política de detención.",
     "otherGrounds": [
       "Un arresto, cargo o condena por un delito (en EE. UU. o en otro país).",
       "Estar en corte de inmigración (proceso de deportación) o tener una orden de deportación.",
