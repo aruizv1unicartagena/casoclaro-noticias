@@ -1,6 +1,186 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "items": [
+    {
+      "id": "2026-12-17-bia-appeal-10-days",
+      "date": "2026-12-17",
+      "level": "alert",
+      "category": "law",
+      "title": "Corte de inmigración: el plazo para apelar puede bajar de 30 a 10 días desde el 17 de diciembre",
+      "summary": "El Departamento de Justicia publicó el 17 de noviembre de 2026 una regla final (91 FR 73876) que fija en 10 días el plazo para apelar ante la Junta de Apelaciones de Inmigración (BIA) la decisión de un juez de inmigración, en vez de 30. La regla dice que empieza el 17 de diciembre de 2026 para decisiones de ese día en adelante. Varias organizaciones pidieron a un juez federal de Washington (caso Amica Center v. EOIR) que la frene; hubo audiencia el 14 de diciembre, y hasta ahora no pudimos confirmar si el juez la frenó.",
+      "whatItMeans": "Si un juez de inmigración decide en tu contra, podrías tener muy pocos días para apelar. Si no apelas a tiempo, la decisión del juez puede quedar firme. La regla también cambia otras partes de la apelación, por ejemplo que hay que explicar todos los argumentos desde el principio. Mientras no se sepa si una corte la frena, lo más seguro es actuar como si tuvieras solo 10 días.",
+      "whoIsAffected": [
+        "Personas, incluidos refugiados, que tienen un caso en la corte de inmigración (proceso de deportación).",
+        "Refugiados sin green card a quienes pongan en corte después de que USCIS les niegue el I-485."
+      ],
+      "whatDoesNotChange": [
+        "No cambia nada para quien no está en corte de inmigración: tu I-485 en USCIS sigue su propio camino.",
+        "Las decisiones de las cortes federales sobre refugiados (Jean A. v. Mullin y la pausa en PANA v. Edlow) siguen igual.",
+        "Sigues teniendo derecho a un abogado en la corte (pagado por ti o gratuito)."
+      ],
+      "whatToDo": [
+        "Si estás en corte de inmigración, habla hoy con tu abogado sobre este nuevo plazo y qué harían si el juez decide en tu contra.",
+        "Si el juez decide en tu contra, no esperes: busca ayuda legal el mismo día.",
+        "Si no tienes abogado, busca una organización de ayuda legal gratuita o de bajo costo cuanto antes.",
+        "Ve a todas tus audiencias y mantén tu dirección actualizada con la corte."
+      ],
+      "sources": [
+        {
+          "name": "Federal Register: regla final del 17 de noviembre de 2026 (inglés)",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-17/html/2026-23320.htm"
+        },
+        {
+          "name": "American Immigration Council: la demanda contra la regla (inglés)",
+          "url": "https://www.americanimmigrationcouncil.org/litigation/board-immigration-appeals/"
+        },
+        {
+          "name": "CLINIC: alerta sobre los cambios en las apelaciones (inglés)",
+          "url": "https://www.cliniclegal.org/resources/field-alert-high-impact-significant-changes-appellate-procedures-bia-111726"
+        }
+      ],
+      "titleEn": "Immigration court: the appeal deadline may drop from 30 to 10 days starting December 17",
+      "summaryEn": "A Justice Department final rule published November 17, 2026 (91 FR 73876) sets a 10-day deadline, instead of 30, to appeal an immigration judge's decision to the Board of Immigration Appeals, for decisions issued on or after December 17, 2026. Legal groups asked a federal judge in Washington, D.C. (Amica Center v. EOIR) to postpone it; a hearing was held December 14, and we could not yet confirm whether the judge blocked it.",
+      "impact": [
+        {
+          "whenAny": [
+            "noit_open"
+          ],
+          "action": "urgent",
+          "text": "Tienes abierto un aviso para quitarte el estatus de refugiado. Lo primero es responderlo a tiempo con ayuda de un abogado: búscalo hoy.",
+          "textEn": "You have an open notice to end your refugee status. Answering it on time with a lawyer comes first: get help today."
+        },
+        {
+          "whenAny": [
+            "in_court"
+          ],
+          "action": "urgent",
+          "text": "Estás en corte de inmigración. Si el juez decide en tu contra, podrías tener solo 10 días para apelar. Habla hoy con tu abogado para estar listos y no perder el plazo.",
+          "textEn": "You are in immigration court. If the judge rules against you, you may have only 10 days to appeal. Talk to your lawyer today so you don't miss it."
+        },
+        {
+          "whenAll": [
+            "i485_denied"
+          ],
+          "action": "lawyer",
+          "text": "Te negaron el I-485. Si te ponen en corte de inmigración, los plazos allí ahora pueden ser muy cortos. Llama a tu abogado para preparar tu caso desde ya.",
+          "textEn": "Your I-485 was denied. If you're placed in immigration court, deadlines there may now be very short. Call your lawyer to prepare."
+        },
+        {
+          "whenAll": [
+            "crime"
+          ],
+          "action": "lawyer",
+          "text": "Con antecedentes, es más probable terminar en corte de inmigración algún día. Pregunta a tu abogado qué harían con estos plazos más cortos.",
+          "textEn": "With a record, ending up in immigration court is more likely. Ask your lawyer how the shorter deadlines would affect you."
+        },
+        {
+          "whenAll": [
+            "i485_pending"
+          ],
+          "action": "calm",
+          "text": "Tu I-485 está pendiente en USCIS y no estás en corte. Esta regla es para apelaciones en la corte de inmigración, así que hoy no cambia tu proceso. Puedes estar tranquilo y seguir yendo a tus citas.",
+          "textEn": "Your I-485 is pending and you're not in court. This rule is about immigration court appeals, so it doesn't change your process today."
+        },
+        {
+          "whenNone": [
+            "in_court"
+          ],
+          "action": "calm",
+          "text": "No estás en corte de inmigración, así que esta regla no te afecta hoy. Si algún día recibes un aviso para ir a la corte, busca ayuda legal enseguida.",
+          "textEn": "You're not in immigration court, so this rule doesn't affect you today. If you ever get a notice to appear, get legal help right away."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-closure-f-b-hernandez-fuentes",
+      "date": "2026-12-15",
+      "level": "alert",
+      "category": "court",
+      "title": "Jueces de inmigración ya casi no pueden pausar o cerrar casos mientras USCIS decide",
+      "summary": "El 11 de diciembre de 2026, el Fiscal General decidió en Matter of F-B- (30 I&N Dec. 324) que los jueces de inmigración no pueden cerrar en forma administrativa ni terminar un caso de deportación solo con su poder general; necesitan una regla específica que lo permita. El 15 de diciembre, la Junta de Apelaciones de Inmigración (BIA) decidió en Matter of Hernandez-Fuentes (30 I&N Dec. 332) que un caso solo se puede pausar con fecha fija de regreso y si el gobierno (DHS) está de acuerdo.",
+      "whatItMeans": "Antes, muchas personas en corte podían pedir que el juez pausara o cerrara su caso mientras USCIS decidía otra solicitud, como una green card. Ahora eso será mucho más difícil: el caso de deportación puede seguir avanzando aunque tu solicitud en USCIS no esté decidida. Estas decisiones pueden ser impugnadas en cortes federales.",
+      "whoIsAffected": [
+        "Personas en corte de inmigración que esperan una decisión de USCIS (por ejemplo, un I-485).",
+        "Refugiados sin green card que terminen en corte de inmigración."
+      ],
+      "whatDoesNotChange": [
+        "Si no estás en corte de inmigración, tu I-485 en USCIS sigue igual.",
+        "Siguen existiendo algunas formas específicas de terminar un caso que da la ley; tu abogado puede revisar si aplican a ti.",
+        "Las decisiones de las cortes federales sobre refugiados (Jean A. v. Mullin y la pausa en PANA v. Edlow) siguen igual."
+      ],
+      "whatToDo": [
+        "Si estás en corte y tu caso estaba pausado o pensabas pedir que lo pausen, habla con tu abogado sobre estas decisiones.",
+        "Ve a todas tus audiencias aunque tengas una solicitud pendiente en USCIS.",
+        "Si no tienes abogado, busca ayuda legal gratuita o de bajo costo cuanto antes.",
+        "Mantén tu dirección actualizada con la corte y con USCIS."
+      ],
+      "sources": [
+        {
+          "name": "Departamento de Justicia: Matter of F-B- (PDF, inglés)",
+          "url": "https://www.justice.gov/eoir/media/1477186/dl?inline"
+        },
+        {
+          "name": "Departamento de Justicia: Matter of Hernandez-Fuentes (PDF, inglés)",
+          "url": "https://www.justice.gov/eoir/media/1477701/dl?inline="
+        },
+        {
+          "name": "Departamento de Justicia (EOIR): decisiones del volumen 30 (inglés)",
+          "url": "https://www.justice.gov/eoir/volume-30"
+        }
+      ],
+      "titleEn": "Immigration judges can now rarely pause or close cases while USCIS decides",
+      "summaryEn": "On December 11, 2026, the Attorney General held in Matter of F-B-, 30 I&N Dec. 324, that immigration judges cannot administratively close or terminate removal cases under their general authority. On December 15, the BIA held in Matter of Hernandez-Fuentes, 30 I&N Dec. 332, that any closure needs a fixed end date and DHS agreement, overruling Matter of Avetisyan.",
+      "impact": [
+        {
+          "whenAny": [
+            "noit_open"
+          ],
+          "action": "urgent",
+          "text": "Tienes abierto un aviso para quitarte el estatus de refugiado. Lo primero es responderlo a tiempo con ayuda de un abogado: búscalo hoy.",
+          "textEn": "You have an open notice to end your refugee status. Answering it on time with a lawyer comes first: get help today."
+        },
+        {
+          "whenAny": [
+            "in_court"
+          ],
+          "action": "urgent",
+          "text": "Estás en corte de inmigración: ahora es mucho más difícil que el juez pause o cierre tu caso mientras USCIS decide tu green card. Habla hoy con tu abogado y no faltes a ninguna audiencia.",
+          "textEn": "You're in immigration court: it's now much harder for the judge to pause or close your case while USCIS decides. Talk to your lawyer today and attend every hearing."
+        },
+        {
+          "whenAll": [
+            "i485_denied"
+          ],
+          "action": "lawyer",
+          "text": "Te negaron el I-485. Si te ponen en corte, el caso podría avanzar más rápido que antes. Llama a tu abogado para ver tus opciones.",
+          "textEn": "Your I-485 was denied. If you're placed in court, the case could move faster than before. Call your lawyer."
+        },
+        {
+          "whenAll": [
+            "crime"
+          ],
+          "action": "lawyer",
+          "text": "Con antecedentes, es más probable terminar en corte algún día, y ahora pausar el caso es más difícil. Pregunta a tu abogado.",
+          "textEn": "With a record, court is more likely, and pausing a case is now harder. Ask your lawyer."
+        },
+        {
+          "whenAll": [
+            "i485_pending"
+          ],
+          "action": "calm",
+          "text": "Tu I-485 está pendiente en USCIS y no estás en corte. Estas decisiones son para casos en la corte de inmigración, así que hoy no cambian tu proceso. Puedes estar tranquilo.",
+          "textEn": "Your I-485 is pending and you're not in court. These decisions are about immigration court cases, so nothing changes for you today."
+        },
+        {
+          "whenNone": [
+            "in_court"
+          ],
+          "action": "calm",
+          "text": "No estás en corte de inmigración, así que esto no te afecta hoy.",
+          "textEn": "You're not in immigration court, so this doesn't affect you today."
+        }
+      ]
+    },
     {
       "id": "2026-12-11-federal-closure-dec-24",
       "date": "2026-12-11",
