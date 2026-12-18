@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "items": [
     {
       "id": "2026-12-17-bia-appeal-10-days",
@@ -473,6 +473,74 @@
           "action": "calm",
           "text": "La orden no menciona a los refugiados ni cambia hoy tu I-485. Puedes estar tranquilo; la app te avisará si USCIS cambia sus guías.",
           "textEn": "The order doesn't mention refugees and doesn't change your I-485 today. The app will tell you if USCIS changes its guidance."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-uscis-replace-secure-documents",
+      "date": "2026-12-09",
+      "level": "info",
+      "category": "uscis",
+      "title": "Nuevas reglas de USCIS para reemplazar una green card, permiso de trabajo o documento de viaje perdido",
+      "summary": "El 9 de diciembre de 2026, USCIS publicó una guía nueva (alerta PA-2026-20) sobre cómo pedir otra vez un documento perdido, que nunca llegó o que salió con un error. Cubre la green card, el permiso de trabajo, los documentos de viaje (como el documento de viaje de refugiado) y los certificados de ciudadanía. Se aplica desde ese mismo día, también a las solicitudes que ya estaban pendientes.",
+      "whatItMeans": "Si tu documento se pierde en el correo o tiene un error, en general tienes que llenar un formulario nuevo para pedir el reemplazo (por ejemplo, el I-90 para la green card). USCIS puede no cobrar la tarifa si el problema fue culpa de USCIS o del correo, pero lo decide caso por caso y puede pedir pruebas, como una búsqueda del correo perdido con USPS. Si el error fue por una dirección vieja o mal escrita, normalmente sí se cobra. Si el documento salió con un dato equivocado, en general debes devolverlo para recibir uno nuevo, y las oficinas de USCIS suelen quedarse con los documentos vencidos que les muestres.",
+      "whoIsAffected": [
+        "Refugiados que esperan que les llegue la green card por correo.",
+        "Personas con permiso de trabajo o documento de viaje de refugiado que se perdió, no llegó o tiene un error."
+      ],
+      "whatDoesNotChange": [
+        "Tu estatus no cambia porque se pierda un documento en el correo.",
+        "Sigue siendo obligatorio avisar a USCIS tu nueva dirección dentro de 10 días si te mudas.",
+        "Un documento vencido que tenga una extensión automática, o que se use junto con un recibo válido de USCIS, puede seguir sirviendo como prueba."
+      ],
+      "whatToDo": [
+        "Mantén tu dirección al día en tu cuenta de USCIS o con el formulario AR-11; así evitas pagar por un reemplazo.",
+        "Revisa tu caso en línea: si dice que el documento fue enviado y no te llegó, guarda el número de rastreo y pide una búsqueda en USPS.",
+        "Cuando recibas un documento, revisa enseguida que tu nombre, fecha de nacimiento y demás datos estén bien.",
+        "No entregues ni mandes por correo un documento original sin guardar una copia.",
+        "Si no sabes qué formulario usar o si te deben cobrar, pide ayuda a un abogado o a una organización de ayuda legal."
+      ],
+      "sources": [
+        {
+          "name": "USCIS: actualización del Manual de Políticas (PDF, inglés)",
+          "url": "https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20261209-SecureDocs.pdf"
+        },
+        {
+          "name": "VisaVerge (inglés)",
+          "url": "https://www.visaverge.com/greencard/uscis-requires-new-forms-undelivered-green-cards-other/"
+        },
+        {
+          "name": "Biz Legal Services (inglés)",
+          "url": "https://bizlegalservices.com/2026/12/10/uscis-to-replace-certain-lost-secure-documents-without-charging-an-additional-fee/"
+        }
+      ],
+      "titleEn": "New USCIS rules for replacing a lost green card, work permit or travel document",
+      "summaryEn": "On December 9, 2026, USCIS issued Policy Alert PA-2026-20 on replacing secure documents that were lost, never delivered or issued with an error, including green cards, work permits, travel documents such as the refugee travel document, and citizenship certificates. It took effect the same day, including for pending requests.",
+      "impact": [
+        {
+          "whenAll": [
+            "i485_approved"
+          ],
+          "action": "check",
+          "text": "Tu I-485 fue aprobado: revisa en tu cuenta de USCIS si la green card ya se envió. Si dice que se envió y no te llegó, guarda el número de rastreo, pide una búsqueda en USPS y consulta cómo pedir el reemplazo; si fue culpa del correo o de USCIS, podrían no cobrarte.",
+          "textEn": "Your I-485 was approved: check whether your card was mailed. If it was mailed and never arrived, keep the tracking number, request a USPS search and ask about a replacement; it may be free if the mail or USCIS was at fault."
+        },
+        {
+          "whenAll": [
+            "i485_pending"
+          ],
+          "action": "calm",
+          "text": "Tu I-485 sigue pendiente, así que esta regla todavía no cambia nada para ti. Asegúrate de que USCIS tenga tu dirección correcta: si un día aprueban tu green card y se pierde por una dirección vieja, el reemplazo normalmente se paga.",
+          "textEn": "Your I-485 is still pending, so this changes nothing for now. Make sure USCIS has your correct address; a card lost because of an old address usually means paying for a replacement."
+        },
+        {
+          "whenAny": [
+            "green_card",
+            "refugee"
+          ],
+          "action": "calm",
+          "text": "Solo te afecta si un documento tuyo se pierde, no llega o tiene un error. Revisa tus documentos cuando lleguen y mantén tu dirección al día con USCIS.",
+          "textEn": "This only matters if one of your documents is lost, not delivered or has an error. Check documents when they arrive and keep your address updated."
         }
       ]
     },
