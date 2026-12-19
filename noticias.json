@@ -1,6 +1,200 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "items": [
+    {
+      "id": "2026-12-18-somali-refugees-rubio-determination",
+      "date": "2026-12-18",
+      "level": "alert",
+      "category": "policy",
+      "title": "El gobierno abre la puerta a deportar a refugiados de Somalia que no tienen green card",
+      "summary": "El 18 de diciembre de 2026 el Departamento de Estado anunció que el secretario Marco Rubio decidió que los refugiados de Somalia que llevan más de un año en EE. UU. sin green card causan 'graves consecuencias' para la política exterior del país. Según el gobierno son unas 4,400 personas. Con esa decisión, el Departamento de Seguridad Nacional (DHS) dice que puede empezar casos de deportación contra ellas. No se ha anunciado una fecha.",
+      "whatItMeans": "La ley de inmigración permite deportar a una persona si el secretario de Estado cree que su presencia tiene consecuencias graves para la política exterior. El gobierno usó esa razón para todo un grupo de refugiados por su país, sin acusar a cada persona de algo concreto. Todavía no se sabe si incluye a quienes tienen un I-485 pendiente. Según organizaciones como IRAP, un refugiado no puede ser deportado sin una audiencia ante un juez de inmigración, y es probable que la medida sea llevada a las cortes.",
+      "whoIsAffected": [
+        "Refugiados de Somalia con más de un año en EE. UU. que no tienen green card (unas 4,400 personas, según el gobierno).",
+        "Puede afectar también a refugiados somalíes con un I-485 pendiente; el gobierno no lo ha aclarado."
+      ],
+      "whatDoesNotChange": [
+        "La medida es solo para personas de Somalia. No cambia nada para refugiados de otros países.",
+        "Según los reportes, no incluye a somalíes que ya tienen green card ni a ciudadanos.",
+        "Antes de una deportación debe haber un caso en la corte de inmigración, donde tienes derecho a un abogado (pagado por ti o gratuito) y a defenderte.",
+        "La decisión de la corte en Jean A. v. Mullin, que anuló la política de detener a refugiados solo por no tener green card, sigue vigente."
+      ],
+      "whatToDo": [
+        "Si eres de Somalia y no tienes green card, habla pronto con un abogado o una organización de ayuda legal sobre tu caso, aunque tu I-485 esté pendiente.",
+        "Si recibes un aviso para ir a la corte de inmigración (Notice to Appear) o te detiene ICE, busca ayuda legal de inmediato. Puedes escribir a refugeedetentioncase@refugeerights.org.",
+        "No firmes documentos que no entiendas, sobre todo si dicen que aceptas salir del país.",
+        "Ten a mano copias de tus papeles de refugiado y de tu I-485, y no faltes a ninguna cita de USCIS, ICE o la corte."
+      ],
+      "sources": [
+        {
+          "name": "Reuters vía WTAQ (inglés)",
+          "url": "https://wtaq.com/2026/12/18/rubio-lays-groundwork-to-deport-somali-refugees-from-us/"
+        },
+        {
+          "name": "Fox News (inglés)",
+          "url": "https://www.foxnews.com/politics/thousands-somalis-accused-failing-integrate-american-society-face-removal-under-rubio-order"
+        },
+        {
+          "name": "Newsweek vía Yahoo News (inglés)",
+          "url": "https://www.yahoo.com/news/us/articles/thousands-somali-refugees-face-deportation-010012246.html"
+        }
+      ],
+      "titleEn": "Government opens the door to deporting Somali refugees who lack green cards",
+      "summaryEn": "On December 18, 2026, the State Department announced that Secretary Marco Rubio determined that Somali refugees who have been in the U.S. more than a year without a green card pose serious adverse foreign policy consequences. The government puts the group at about 4,400 people. DHS says this allows it to begin removal proceedings; no timeline has been announced.",
+      "impact": [
+        {
+          "whenAny": [
+            "noit_open"
+          ],
+          "action": "urgent",
+          "text": "Tienes abierto un aviso para quitarte el estatus de refugiado (NOIT). Lo primero es responderlo a tiempo con ayuda de un abogado: búscalo hoy.",
+          "textEn": "You have an open notice to end your refugee status (NOIT). Answering it on time with a lawyer comes first: get help today."
+        },
+        {
+          "whenAny": [
+            "in_court",
+            "i485_denied"
+          ],
+          "action": "urgent",
+          "text": "Estás en corte de inmigración o te negaron el I-485. Si eres de Somalia, esta decisión le da al gobierno otra razón para pedir tu deportación: llama hoy a tu abogado. Si eres de otro país, esta medida no te toca, pero sigue con tu abogado en tu caso.",
+          "textEn": "You are in court or your I-485 was denied. If you are from Somalia, this gives the government another removal ground: call your lawyer today. If not, this measure doesn't apply to you."
+        },
+        {
+          "whenAll": [
+            "green_card"
+          ],
+          "action": "calm",
+          "text": "Ya tienes green card. Según los reportes, esta medida es solo para refugiados de Somalia sin green card, así que no te incluye.",
+          "textEn": "You already have a green card. Reports say this measure only covers Somali refugees without one."
+        },
+        {
+          "whenAll": [
+            "crime"
+          ],
+          "action": "lawyer",
+          "text": "Tienes antecedentes (arrestos, cargos o condenas). Si eres de Somalia y no tienes green card, tu riesgo de terminar en corte es mayor: habla con tu abogado pronto.",
+          "textEn": "You have a record. If you are from Somalia without a green card, your risk is higher: talk to your lawyer soon."
+        },
+        {
+          "whenAll": [
+            "refugee",
+            "over_one_year"
+          ],
+          "whenNone": [
+            "i485_filed"
+          ],
+          "action": "lawyer",
+          "text": "Pasó más de un año y no tienes marcado un I-485. Si eres de Somalia, esta medida te puede incluir directamente; si eres de otro país, no te toca, pero igual necesitas presentar el I-485. Habla con un abogado pronto.",
+          "textEn": "Over a year with no I-485 marked. If you are from Somalia this may cover you directly; either way, talk to a lawyer about filing soon."
+        },
+        {
+          "whenAll": [
+            "i485_pending"
+          ],
+          "action": "check",
+          "text": "Tu I-485 está pendiente y no estás en corte. Si NO eres de Somalia, esta medida no cambia nada para ti: sigue esperando tranquilo. Si eres de Somalia, un I-485 pendiente todavía no es una green card y el gobierno no ha aclarado si te incluye: busca orientación legal pronto y guarda copia de tus papeles.",
+          "textEn": "Your I-485 is pending and you are not in court. If you are not from Somalia, nothing changes. If you are from Somalia, a pending I-485 is not a green card and it's unclear whether you're covered: get legal advice soon."
+        },
+        {
+          "whenAny": [
+            "refugee"
+          ],
+          "action": "check",
+          "text": "Esta medida es solo para refugiados de Somalia sin green card. Si eres de otro país, no te toca. Si eres de Somalia, habla con una organización de ayuda legal sobre tu caso.",
+          "textEn": "This only covers Somali refugees without a green card. If you are from Somalia, talk to a legal aid group."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-uscis-unlawful-presence-pa-2026-21",
+      "date": "2026-12-18",
+      "level": "info",
+      "category": "uscis",
+      "title": "USCIS cambió sus reglas sobre 'presencia ilegal' y viajes fuera del país",
+      "summary": "El 18 de diciembre de 2026 USCIS publicó una nueva guía (alerta PA-2026-21) sobre cómo cuenta el tiempo que una persona estuvo en EE. UU. sin permiso legal ('presencia ilegal'). Se aplica desde ese mismo día, también a solicitudes que ya estaban pendientes. Entre otras cosas, dice que salir del país con un permiso de viaje (advance parole o el permiso de viaje de TPS) cuenta como una salida. La guía también menciona los viajes de refugiados y asilados con documento de viaje de refugiado.",
+      "whatItMeans": "Si una persona acumuló más de 180 días de presencia ilegal y luego sale del país, aunque sea con permiso de viaje, puede quedar castigada sin poder volver por 3 o 10 años. Esto afecta sobre todo a quienes estuvieron sin papeles antes de recibir un estatus. Un refugiado que entró con su estatus de refugiado normalmente no acumula presencia ilegal, pero cada caso es distinto.",
+      "whoIsAffected": [
+        "Personas que en algún momento estuvieron en EE. UU. sin permiso legal por más de 180 días y piensan viajar fuera del país.",
+        "Asilados y personas con TPS o advance parole que tuvieron tiempo sin papeles antes de su estatus."
+      ],
+      "whatDoesNotChange": [
+        "No cambia el estatus de refugiado ni de asilado de nadie.",
+        "No cambia los requisitos básicos para pedir la green card como refugiado.",
+        "Viajar sigue siendo posible con los documentos correctos, pero conviene revisarlo antes."
+      ],
+      "whatToDo": [
+        "Antes de salir de EE. UU., aunque tengas documento de viaje, habla con un abogado, sobre todo si alguna vez estuviste sin papeles o tienes un caso pendiente.",
+        "Si no es necesario, evita viajes al extranjero mientras tu I-485 esté pendiente.",
+        "Guarda pruebas de tus fechas de entrada y de tu estatus en EE. UU."
+      ],
+      "sources": [
+        {
+          "name": "USCIS: alerta de política PA-2026-21 (PDF, inglés)",
+          "url": "https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20261218-UnlawfulPresence.pdf"
+        },
+        {
+          "name": "AILA (inglés)",
+          "url": "https://www.aila.org/library/uscis-issues-policy-alert-on-unlawful-presence-grounds-of-inadmissibility"
+        },
+        {
+          "name": "Murthy Law Firm (inglés)",
+          "url": "https://www.murthy.com/2026/12/18/newsflash-uscis-issues-policy-manual-guidance-on-unlawful-presence-inadmissibility/"
+        }
+      ],
+      "titleEn": "USCIS changes its guidance on unlawful presence and travel abroad",
+      "summaryEn": "On December 18, 2026, USCIS issued Policy Alert PA-2026-21, effective immediately, updating how it determines unlawful-presence inadmissibility. It treats departures on advance parole or TPS travel authorization as departures, which can trigger the 3- or 10-year bars for people with over 180 days of unlawful presence, and addresses departures by refugees and asylees on refugee travel documents.",
+      "impact": [
+        {
+          "whenAny": [
+            "noit_open"
+          ],
+          "action": "urgent",
+          "text": "Tienes abierto un aviso para quitarte el estatus de refugiado (NOIT). Lo primero es responderlo a tiempo con ayuda de un abogado: búscalo hoy.",
+          "textEn": "You have an open notice to end your refugee status (NOIT). Answering it on time with a lawyer comes first: get help today."
+        },
+        {
+          "whenAny": [
+            "in_court",
+            "i485_denied"
+          ],
+          "action": "lawyer",
+          "text": "Estás en corte o te negaron el I-485. No salgas del país sin hablar antes con tu abogado: un viaje ahora podría traerte problemas graves para volver.",
+          "textEn": "You are in court or your I-485 was denied. Don't leave the U.S. without talking to your lawyer first."
+        },
+        {
+          "whenAll": [
+            "green_card"
+          ],
+          "action": "calm",
+          "text": "Ya tienes green card. Esta guía trata sobre todo de personas sin estatus que viajan. Si planeas un viaje largo o tuviste problemas de papeles en el pasado, consulta antes.",
+          "textEn": "You already have a green card. This guidance mostly concerns people without status who travel."
+        },
+        {
+          "whenAll": [
+            "asylee"
+          ],
+          "action": "check",
+          "text": "Eres asilado. Si estuviste sin papeles más de 180 días antes de pedir asilo, revisa con un abogado antes de viajar con tu documento de viaje, porque la salida puede contar en tu contra.",
+          "textEn": "You are an asylee. If you had over 180 days without status before applying, check with a lawyer before traveling."
+        },
+        {
+          "whenAll": [
+            "i485_pending"
+          ],
+          "action": "calm",
+          "text": "Tu I-485 está pendiente. Si entraste como refugiado, esta guía normalmente no cambia tu caso. Aun así, no viajes fuera de EE. UU. sin hablar antes con un abogado mientras esperas la decisión.",
+          "textEn": "Your I-485 is pending. If you entered as a refugee this usually doesn't change your case, but don't travel abroad without a lawyer's advice."
+        },
+        {
+          "whenAny": [
+            "refugee"
+          ],
+          "action": "calm",
+          "text": "Si entraste como refugiado, normalmente no acumulas presencia ilegal. Antes de cualquier viaje al extranjero, consulta con un abogado.",
+          "textEn": "Refugees admitted in status usually don't accrue unlawful presence. Check with a lawyer before any trip abroad."
+        }
+      ]
+    },
     {
       "id": "2026-12-17-bia-appeal-10-days",
       "date": "2026-12-17",
@@ -987,16 +1181,17 @@
     }
   ],
   "detention": {
-    "updated": "2026-12-16",
+    "updated": "2026-12-19",
     "policyStatus": "vacated",
     "headline": "Hoy una corte frena la detención de refugiados solo por no tener green card",
-    "explanation": "El 4 de diciembre de 2026 un juez federal anuló en todo el país la política de ICE y USCIS (del 18 de febrero de 2026) que mandaba detener a los refugiados con más de un año en EE. UU. sin residencia permanente (caso Jean A. v. Mullin). Ya desde el 23 de marzo de 2026 la misma corte la tenía suspendida. Hasta el 16 de diciembre de 2026 no se ha informado de una apelación. El gobierno puede apelar; si una corte de apelaciones suspende la decisión, esta pantalla lo dirá. ICE todavía puede detener a una persona por otras razones. Aparte, el 11 de diciembre de 2026 el Fiscal General decidió (caso Matter of V-I-) que a un refugiado sin green card que termine en corte de inmigración se le pueden aplicar más motivos de deportación; esa decisión no trata sobre esta política de detención.",
+    "explanation": "El 4 de diciembre de 2026 un juez federal anuló en todo el país la política de ICE y USCIS (del 18 de febrero de 2026) que mandaba detener a los refugiados con más de un año en EE. UU. sin residencia permanente (caso Jean A. v. Mullin). Ya desde el 23 de marzo de 2026 la misma corte la tenía suspendida. Hasta el 19 de diciembre de 2026 no se ha informado de una apelación. El gobierno puede apelar; si una corte de apelaciones suspende la decisión, esta pantalla lo dirá. ICE todavía puede detener a una persona por otras razones. Aparte, el 11 de diciembre de 2026 el Fiscal General decidió (caso Matter of V-I-) que a un refugiado sin green card que termine en corte de inmigración se le pueden aplicar más motivos de deportación; esa decisión no trata sobre esta política de detención. Además, el 18 de diciembre de 2026 el Departamento de Estado decidió que los refugiados de Somalia con más de un año sin green card pueden ser puestos en proceso de deportación por razones de política exterior; eso es un motivo distinto y no cambia la decisión del juez sobre esta política.",
     "otherGrounds": [
       "Un arresto, cargo o condena por un delito (en EE. UU. o en otro país).",
       "Estar en corte de inmigración (proceso de deportación) o tener una orden de deportación.",
       "Que USCIS te haya quitado (terminado) el estatus de refugiado.",
       "No ir a citas obligatorias de USCIS, ICE o la corte, o no presentar el I-485 después de un año.",
-      "Que el gobierno diga que mentiste o escondiste información para entrar como refugiado."
+      "Que el gobierno diga que mentiste o escondiste información para entrar como refugiado.",
+      "Ser refugiado de Somalia sin green card: desde el 18 de diciembre de 2026 el gobierno dice que puede iniciar casos de deportación contra ese grupo."
     ],
     "releaseNote": "Si te detienen SOLO por no tener green card, esa detención va en contra de la decisión del juez y hay abogados ayudando a sacar a esas personas. Aun así, nadie puede garantizar que salgas el mismo día: en otros casos la liberación tomó días, y a veces ICE pone condiciones (presentarse, entrevistas, audiencias).",
     "helpEmail": "refugeedetentioncase@refugeerights.org",
