@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "items": [
     {
       "id": "2026-12-18-somali-refugees-rubio-determination",
@@ -7,11 +7,12 @@
       "level": "alert",
       "category": "policy",
       "title": "El gobierno abre la puerta a deportar a refugiados de Somalia que no tienen green card",
-      "summary": "El 18 de diciembre de 2026 el Departamento de Estado anunció que el secretario Marco Rubio decidió que los refugiados de Somalia que llevan más de un año en EE. UU. sin green card causan 'graves consecuencias' para la política exterior del país. Según el gobierno son unas 4,400 personas. Con esa decisión, el Departamento de Seguridad Nacional (DHS) dice que puede empezar casos de deportación contra ellas. No se ha anunciado una fecha.",
+      "summary": "El 18 de diciembre de 2026 el Departamento de Estado anunció que el secretario Marco Rubio decidió que los refugiados de Somalia que llevan más de un año en EE. UU. sin green card causan 'graves consecuencias' para la política exterior del país. Según el gobierno son unas 4,400 personas. El 19 de diciembre el secretario de Seguridad Nacional, Markwayne Mullin, dijo que empezarán a actuar para deportarlas, y CBS News informó que ICE ya pidió a USCIS listas de personas y se prepara para hacer arrestos. No se ha anunciado una fecha.",
       "whatItMeans": "La ley de inmigración permite deportar a una persona si el secretario de Estado cree que su presencia tiene consecuencias graves para la política exterior. El gobierno usó esa razón para todo un grupo de refugiados por su país, sin acusar a cada persona de algo concreto. Todavía no se sabe si incluye a quienes tienen un I-485 pendiente. Según organizaciones como IRAP, un refugiado no puede ser deportado sin una audiencia ante un juez de inmigración, y es probable que la medida sea llevada a las cortes.",
       "whoIsAffected": [
         "Refugiados de Somalia con más de un año en EE. UU. que no tienen green card (unas 4,400 personas, según el gobierno).",
-        "Puede afectar también a refugiados somalíes con un I-485 pendiente; el gobierno no lo ha aclarado."
+        "Puede afectar también a refugiados somalíes con un I-485 pendiente; el gobierno no lo ha aclarado.",
+        "Según CBS News, ICE también busca a unos 1,000 somalíes que perdieron el TPS."
       ],
       "whatDoesNotChange": [
         "La medida es solo para personas de Somalia. No cambia nada para refugiados de otros países.",
@@ -27,6 +28,10 @@
       ],
       "sources": [
         {
+          "name": "CBS News: ICE se prepara para arrestos (inglés)",
+          "url": "https://www.cbsnews.com/news/ice-prepares-for-nationwide-arrests-somali-refugees-following-rubio-directive/"
+        },
+        {
           "name": "Reuters vía WTAQ (inglés)",
           "url": "https://wtaq.com/2026/12/18/rubio-lays-groundwork-to-deport-somali-refugees-from-us/"
         },
@@ -40,7 +45,7 @@
         }
       ],
       "titleEn": "Government opens the door to deporting Somali refugees who lack green cards",
-      "summaryEn": "On December 18, 2026, the State Department announced that Secretary Marco Rubio determined that Somali refugees who have been in the U.S. more than a year without a green card pose serious adverse foreign policy consequences. The government puts the group at about 4,400 people. DHS says this allows it to begin removal proceedings; no timeline has been announced.",
+      "summaryEn": "On December 18, 2026, the State Department announced that Secretary Marco Rubio determined that Somali refugees who have been in the U.S. more than a year without a green card pose serious adverse foreign policy consequences (about 4,400 people, per the government). On December 19, DHS Secretary Markwayne Mullin said the administration will move to begin removals, and CBS News reported that ICE asked USCIS for lists and is preparing arrests. No timeline has been announced.",
       "impact": [
         {
           "whenAny": [
@@ -91,8 +96,8 @@
           "whenAll": [
             "i485_pending"
           ],
-          "action": "check",
-          "text": "Tu I-485 está pendiente y no estás en corte. Si NO eres de Somalia, esta medida no cambia nada para ti: sigue esperando tranquilo. Si eres de Somalia, un I-485 pendiente todavía no es una green card y el gobierno no ha aclarado si te incluye: busca orientación legal pronto y guarda copia de tus papeles.",
+          "action": "lawyer",
+          "text": "Tu I-485 está pendiente y no estás en corte. Si NO eres de Somalia, esta medida no cambia nada para ti: sigue esperando tranquilo. Si eres de Somalia, un I-485 pendiente todavía no es una green card, el gobierno no ha aclarado si te incluye y se informa que ICE prepara arrestos: busca ayuda legal hoy y guarda copia de tus papeles.",
           "textEn": "Your I-485 is pending and you are not in court. If you are not from Somalia, nothing changes. If you are from Somalia, a pending I-485 is not a green card and it's unclear whether you're covered: get legal advice soon."
         },
         {
@@ -282,6 +287,71 @@
           "action": "calm",
           "text": "No estás en corte de inmigración, así que esta regla no te afecta hoy. Si algún día recibes un aviso para ir a la corte, busca ayuda legal enseguida.",
           "textEn": "You're not in immigration court, so this rule doesn't affect you today. If you ever get a notice to appear, get legal help right away."
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-noit-10-day-rule-paused",
+      "date": "2026-12-17",
+      "level": "good",
+      "category": "court",
+      "title": "La regla de 10 días para defender el estatus de refugiado sigue frenada hasta el 4 de febrero",
+      "summary": "El 14 de octubre de 2026, DHS bajó de 30 a 10 días el plazo para responder a un aviso de intención de terminar el estatus de refugiado (NOIT). El 27 de octubre, un juez federal de Boston (Myong J. Joun) frenó esa regla en el caso PANA v. Edlow. La corte volvió a extender la pausa el 17 de diciembre de 2026: ahora sigue frenada hasta el 4 de febrero de 2027.",
+      "whatItMeans": "Mientras dure la pausa, si recibes un NOIT tienes 30 días para responder, no 10. Los avisos de 10 días enviados entre el 14 y el 27 de octubre tampoco se pueden hacer cumplir. Es una pausa temporal: la corte todavía no ha decidido si la regla es legal ni si el caso será una demanda colectiva.",
+      "whoIsAffected": [
+        "Refugiados que reciben un aviso de intención de terminar su estatus (NOIT)."
+      ],
+      "whatDoesNotChange": [
+        "USCIS todavía puede enviar avisos para terminar el estatus; solo cambia el plazo.",
+        "La pausa puede terminar, extenderse otra vez o ser reemplazada por otra decisión de la corte: la app te avisará."
+      ],
+      "whatToDo": [
+        "Si recibes un NOIT, regístralo en la app en \"Carta con plazo\" y busca un abogado ese mismo día.",
+        "Responde lo antes posible aunque tengas 30 días."
+      ],
+      "sources": [
+        {
+          "name": "Orden de la corte del 27 de octubre (PDF)",
+          "url": "https://democracyforward.org/wp-content/uploads/2026/10/Pana-Order.pdf"
+        },
+        {
+          "name": "IRAP: página del caso PANA v. Edlow, con la extensión hasta el 4 de febrero de 2027 (inglés)",
+          "url": "https://refugeerights.org/news-resources/pana-v-edlow-challenging-trump-vance-administration-policies-stripping-refugees-of-legal-protections"
+        },
+        {
+          "name": "IRAP: la corte frena la regla",
+          "url": "https://refugeerights.org/news-resources/federal-court-blocks-trump-vance-administration-rule-stripping-refugees-of-due-process-protections"
+        }
+      ],
+      "titleEn": "The 10-day rule to defend refugee status stays paused until February 4, 2027",
+      "summaryEn": "DHS cut the time to answer a refugee Notice of Intent to Terminate from 30 to 10 days on October 14, 2026. A Boston federal judge paused the rule on October 27 in PANA v. Edlow, and on December 17, 2026 the court extended the pause again, through February 4, 2027. For now, 30 days applies.",
+      "impact": [
+        {
+          "whenAny": [
+            "noit_open"
+          ],
+          "action": "urgent",
+          "text": "Tienes un aviso de terminación abierto: por ahora tienes 30 días, no 10. Revisa la fecha en 'Carta con plazo' y responde con un abogado lo antes posible.",
+          "textEn": "You have an open termination notice: for now you have 30 days, not 10. Answer with a lawyer as soon as possible."
+        },
+        {
+          "whenAll": [
+            "i485_pending"
+          ],
+          "whenNone": [
+            "noit_open"
+          ],
+          "action": "calm",
+          "text": "Tu I-485 está pendiente y no tienes un aviso de terminación. Esta pausa no cambia tu trámite: solo protege el plazo de 30 días si algún día te llega un NOIT. Por ahora no tienes que hacer nada.",
+          "textEn": "Your I-485 is pending and you have no termination notice. This pause doesn't change your case; it only protects the 30-day deadline if a NOIT ever arrives. Nothing to do for now."
+        },
+        {
+          "whenNone": [
+            "noit_open"
+          ],
+          "action": "calm",
+          "text": "No tienes un aviso de terminación, así que no tienes que hacer nada. Si algún día te llega uno, regístralo en 'Carta con plazo' y la app calculará el plazo vigente.",
+          "textEn": "You have no termination notice, so there's nothing to do. If one arrives, register it in 'Letter with a deadline'."
         }
       ]
     },
@@ -833,60 +903,6 @@
       ]
     },
     {
-      "id": "2026-11-30-noit-10-day-rule-paused",
-      "date": "2026-11-30",
-      "level": "good",
-      "category": "court",
-      "title": "Sigue frenada la regla de 10 días para defender el estatus de refugiado",
-      "summary": "El 14 de octubre de 2026, DHS bajó de 30 a 10 días el plazo para responder a un aviso de intención de terminar el estatus de refugiado (NOIT). El 27 de octubre, un juez federal de Boston (Myong J. Joun) frenó esa regla en el caso PANA v. Edlow, y la corte extendió la pausa el 2 y el 30 de noviembre. Hoy sigue frenada hasta el 4 de enero de 2027.",
-      "whatItMeans": "Mientras dure la pausa, si recibes un NOIT tienes 30 días para responder, no 10. Los avisos de 10 días enviados entre el 14 y el 27 de octubre tampoco se pueden hacer cumplir. Es una pausa temporal: la corte todavía no decide si la regla es legal.",
-      "whoIsAffected": [
-        "Refugiados que reciben un aviso de intención de terminar su estatus (NOIT)."
-      ],
-      "whatDoesNotChange": [
-        "USCIS todavía puede enviar avisos para terminar el estatus; solo cambia el plazo.",
-        "La pausa puede terminar o extenderse: la app te avisará."
-      ],
-      "whatToDo": [
-        "Si recibes un NOIT, regístralo en la app en \"Carta con plazo\" y busca un abogado ese mismo día.",
-        "Responde lo antes posible aunque tengas 30 días."
-      ],
-      "sources": [
-        {
-          "name": "Orden de la corte del 27 de octubre (PDF)",
-          "url": "https://democracyforward.org/wp-content/uploads/2026/10/Pana-Order.pdf"
-        },
-        {
-          "name": "IRAP",
-          "url": "https://refugeerights.org/news-resources/federal-court-blocks-trump-vance-administration-rule-stripping-refugees-of-due-process-protections"
-        },
-        {
-          "name": "Extensión hasta el 4 de enero de 2027 (Maki Law)",
-          "url": "https://makilawfirm.com/immigration-updates/refugee-status-termination-rule-pana-v-edlow/"
-        }
-      ],
-      "titleEn": "The 10-day rule to defend refugee status remains paused",
-      "summaryEn": "DHS cut the time to answer a refugee Notice of Intent to Terminate from 30 to 10 days on October 14, 2026. A Boston federal judge paused the rule on October 27 in PANA v. Edlow, and the court extended the pause on November 2 and November 30, through January 4, 2027. For now, 30 days applies.",
-      "impact": [
-        {
-          "whenAny": [
-            "noit_open"
-          ],
-          "action": "urgent",
-          "text": "Tienes un aviso de terminación abierto: por ahora tienes 30 días, no 10. Revisa la fecha en 'Carta con plazo' y responde con un abogado lo antes posible.",
-          "textEn": "You have an open termination notice: for now you have 30 days, not 10. Answer with a lawyer as soon as possible."
-        },
-        {
-          "whenNone": [
-            "noit_open"
-          ],
-          "action": "calm",
-          "text": "No tienes un aviso de terminación, así que no tienes que hacer nada. Si algún día te llega uno, regístralo en 'Carta con plazo' y la app calculará el plazo vigente.",
-          "textEn": "You have no termination notice, so there's nothing to do. If one arrives, register it in 'Letter with a deadline'."
-        }
-      ]
-    },
-    {
       "id": "2026-11-19-form-i131-new-edition",
       "date": "2026-11-19",
       "level": "alert",
@@ -1181,10 +1197,10 @@
     }
   ],
   "detention": {
-    "updated": "2026-12-19",
+    "updated": "2026-12-20",
     "policyStatus": "vacated",
     "headline": "Hoy una corte frena la detención de refugiados solo por no tener green card",
-    "explanation": "El 4 de diciembre de 2026 un juez federal anuló en todo el país la política de ICE y USCIS (del 18 de febrero de 2026) que mandaba detener a los refugiados con más de un año en EE. UU. sin residencia permanente (caso Jean A. v. Mullin). Ya desde el 23 de marzo de 2026 la misma corte la tenía suspendida. Hasta el 19 de diciembre de 2026 no se ha informado de una apelación. El gobierno puede apelar; si una corte de apelaciones suspende la decisión, esta pantalla lo dirá. ICE todavía puede detener a una persona por otras razones. Aparte, el 11 de diciembre de 2026 el Fiscal General decidió (caso Matter of V-I-) que a un refugiado sin green card que termine en corte de inmigración se le pueden aplicar más motivos de deportación; esa decisión no trata sobre esta política de detención. Además, el 18 de diciembre de 2026 el Departamento de Estado decidió que los refugiados de Somalia con más de un año sin green card pueden ser puestos en proceso de deportación por razones de política exterior; eso es un motivo distinto y no cambia la decisión del juez sobre esta política.",
+    "explanation": "El 4 de diciembre de 2026 un juez federal anuló en todo el país la política de ICE y USCIS (del 18 de febrero de 2026) que mandaba detener a los refugiados con más de un año en EE. UU. sin residencia permanente (caso Jean A. v. Mullin). Ya desde el 23 de marzo de 2026 la misma corte la tenía suspendida. Hasta el 20 de diciembre de 2026 no se ha informado de una apelación. El gobierno puede apelar; si una corte de apelaciones suspende la decisión, esta pantalla lo dirá. ICE todavía puede detener a una persona por otras razones. Aparte, el 11 de diciembre de 2026 el Fiscal General decidió (caso Matter of V-I-) que a un refugiado sin green card que termine en corte de inmigración se le pueden aplicar más motivos de deportación; esa decisión no trata sobre esta política de detención. Además, el 18 de diciembre de 2026 el Departamento de Estado decidió que los refugiados de Somalia con más de un año sin green card pueden ser puestos en proceso de deportación por razones de política exterior; eso es un motivo distinto y no cambia la decisión del juez sobre esta política. El 19 de diciembre se informó que ICE se prepara para arrestar a refugiados somalíes sin green card con base en esa decisión.",
     "otherGrounds": [
       "Un arresto, cargo o condena por un delito (en EE. UU. o en otro país).",
       "Estar en corte de inmigración (proceso de deportación) o tener una orden de deportación.",
@@ -1207,6 +1223,10 @@
       {
         "name": "IRAP: qué significa la decisión (inglés)",
         "url": "https://support.iraplegalinfo.org/hc/en-us/articles/46207494340628-What-does-the-refugee-detention-court-decision-mean-for-me"
+      },
+      {
+        "name": "CBS News: arrestos de refugiados somalíes (inglés)",
+        "url": "https://www.cbsnews.com/news/ice-prepares-for-nationwide-arrests-somali-refugees-following-rubio-directive/"
       }
     ]
   },
