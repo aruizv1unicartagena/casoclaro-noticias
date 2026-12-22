@@ -32,3 +32,15 @@ Se actualiza a diario. Es información general, no asesoría legal.
   `i485_denied`, `i485_approved`, `biometrics_done`, `interview_scheduled`, `rfe_open`,
   `noid_open`, `noit_open`, `in_court`, `crime`, `missed`, `reinterview`, `unsure`,
   `answers_missing`. Pon primero las reglas más graves.
+- `items[].countries[]` (opcional): códigos ISO de país (por ejemplo `SO`, `VE`) si la noticia
+  es solo para personas de esos países. La app dice "no aplica" cuando nadie en la familia es de
+  esos países y usa las marcas `country_match` (la persona) y `family_country_match` (un familiar).
+- Marcas de país y familia: `nat_known`, `nat_unknown`, `nat:XX`, `family_nat:XX`,
+  `principal_nat:XX`, `principal`, `derivative`, `married`, `has_family`, `parris_window`,
+  `travel_ban_nat`, `family_travel_ban_nat`, `rereview_possible`, `family_rereview_possible`.
+  En los textos se pueden usar `{country}`, `{family}` (ej. "tu esposa") y `{family_country}`.
+- `countryNotes`: por código ISO, `updated`, `summary`, `points[]`, `summaryEn`, `pointsEn[]`,
+  `sources[]`: lo que pasa hoy para personas de ese país.
+- `travelBanCountries[]`: códigos ISO de los países de las proclamaciones 10949 y 10998.
+- `detention.countryRisks[]`: `countries[]`, `level` (`medium` o `high`), `text`, `textEn`,
+  `onlyWithoutGreenCard`: riesgos de detención solo para personas de ciertos países.

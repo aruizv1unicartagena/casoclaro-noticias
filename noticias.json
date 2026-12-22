@@ -52,62 +52,48 @@
             "noit_open"
           ],
           "action": "urgent",
-          "text": "Tienes abierto un aviso para quitarte el estatus de refugiado (NOIT). Lo primero es responderlo a tiempo con ayuda de un abogado: búscalo hoy.",
-          "textEn": "You have an open notice to end your refugee status (NOIT). Answering it on time with a lawyer comes first: get help today."
-        },
-        {
-          "whenAny": [
-            "in_court",
-            "i485_denied"
-          ],
-          "action": "urgent",
-          "text": "Estás en corte de inmigración o te negaron el I-485. Si eres de Somalia, esta decisión le da al gobierno otra razón para pedir tu deportación: llama hoy a tu abogado. Si eres de otro país, esta medida no te toca, pero sigue con tu abogado en tu caso.",
-          "textEn": "You are in court or your I-485 was denied. If you are from Somalia, this gives the government another removal ground: call your lawyer today. If not, this measure doesn't apply to you."
+          "text": "Tienes abierto un aviso para quitarte el estatus de refugiado. Lo primero es responderlo a tiempo con ayuda de un abogado: búscalo hoy.",
+          "textEn": "You have an open notice to end your refugee status. Answering it on time with a lawyer comes first: get help today."
         },
         {
           "whenAll": [
+            "country_match"
+          ],
+          "whenNone": [
+            "green_card"
+          ],
+          "action": "urgent",
+          "text": "Eres de Somalia y no tienes green card: estás en el grupo de esta medida, aunque tu I-485 esté pendiente. Busca ayuda legal hoy, ten a mano tus papeles de refugiado y el recibo de tu I-485, y no firmes nada sin un abogado.",
+          "textEn": "You are from Somalia and don't have a green card: you are in the group this measure targets, even with a pending I-485. Get legal help today and don't sign anything without a lawyer."
+        },
+        {
+          "whenAll": [
+            "country_match",
             "green_card"
           ],
           "action": "calm",
-          "text": "Ya tienes green card. Según los reportes, esta medida es solo para refugiados de Somalia sin green card, así que no te incluye.",
-          "textEn": "You already have a green card. Reports say this measure only covers Somali refugees without one."
+          "text": "Eres de Somalia, pero ya tienes green card: según lo informado, esta medida no incluye a quienes ya son residentes. Lleva tu green card contigo.",
+          "textEn": "You are from Somalia but already have a green card: as reported, this measure doesn't include permanent residents."
         },
         {
           "whenAll": [
-            "crime"
+            "family_country_match"
           ],
           "action": "lawyer",
-          "text": "Tienes antecedentes (arrestos, cargos o condenas). Si eres de Somalia y no tienes green card, tu riesgo de terminar en corte es mayor: habla con tu abogado pronto.",
-          "textEn": "You have a record. If you are from Somalia without a green card, your risk is higher: talk to your lawyer soon."
+          "text": "Tú no eres de Somalia, pero {family} sí. Si {family} no tiene green card, está en el grupo de esta medida: busquen ayuda legal pronto. Si tu estatus viene del caso de {family}, pregunta también cómo te afecta a ti.",
+          "textEn": "You are not from Somalia, but {family} is. If they don't have a green card, they are in the targeted group: get legal help soon."
         },
         {
           "whenAll": [
-            "refugee",
-            "over_one_year"
-          ],
-          "whenNone": [
-            "i485_filed"
-          ],
-          "action": "lawyer",
-          "text": "Pasó más de un año y no tienes marcado un I-485. Si eres de Somalia, esta medida te puede incluir directamente; si eres de otro país, no te toca, pero igual necesitas presentar el I-485. Habla con un abogado pronto.",
-          "textEn": "Over a year with no I-485 marked. If you are from Somalia this may cover you directly; either way, talk to a lawyer about filing soon."
-        },
-        {
-          "whenAll": [
-            "i485_pending"
-          ],
-          "action": "lawyer",
-          "text": "Tu I-485 está pendiente y no estás en corte. Si NO eres de Somalia, esta medida no cambia nada para ti: sigue esperando tranquilo. Si eres de Somalia, un I-485 pendiente todavía no es una green card, el gobierno no ha aclarado si te incluye y se informa que ICE prepara arrestos: busca ayuda legal hoy y guarda copia de tus papeles.",
-          "textEn": "Your I-485 is pending and you are not in court. If you are not from Somalia, nothing changes. If you are from Somalia, a pending I-485 is not a green card and it's unclear whether you're covered: get legal advice soon."
-        },
-        {
-          "whenAny": [
-            "refugee"
+            "nat_unknown"
           ],
           "action": "check",
-          "text": "Esta medida es solo para refugiados de Somalia sin green card. Si eres de otro país, no te toca. Si eres de Somalia, habla con una organización de ayuda legal sobre tu caso.",
-          "textEn": "This only covers Somali refugees without a green card. If you are from Somalia, talk to a legal aid group."
+          "text": "Esta medida es solo para refugiados de Somalia. Si no eres de Somalia, no te incluye. Agrega tu país en la app para una respuesta exacta.",
+          "textEn": "This measure is only for refugees from Somalia. Add your country in the app for an exact answer."
         }
+      ],
+      "countries": [
+        "SO"
       ]
     },
     {
@@ -1120,6 +1106,224 @@
       ]
     },
     {
+      "id": "2026-09-04-matter-of-a-e-v-m",
+      "date": "2026-09-04",
+      "level": "info",
+      "category": "court",
+      "countries": [
+        "VE"
+      ],
+      "title": "La salida de Maduro ya cuenta como 'cambio en Venezuela' en los casos de asilo",
+      "summary": "El 4 de septiembre de 2026, la Junta de Apelaciones de Inmigración (BIA) decidió en el caso Matter of A-E-V-M- que la captura de Maduro el 3 de enero de 2026 y el traspaso del poder son un cambio en las condiciones de Venezuela. Los jueces de inmigración deben tenerlo en cuenta al decidir si un venezolano todavía tiene un miedo fundado a ser perseguido. En ese caso, la BIA anuló el asilo que un juez había dado y devolvió el caso.",
+      "whatItMeans": "Afecta sobre todo a venezolanos que piden asilo en la corte de inmigración: ahora tienen que mostrar que el peligro sigue a pesar de la salida de Maduro. Para refugiados ya admitidos, la ley solo permite quitar el estatus si USCIS decide que la persona no era refugiada cuando entró; esta decisión, por sí sola, no les quita el estatus.",
+      "whoIsAffected": [
+        "Venezolanos con casos de asilo en la corte de inmigración.",
+        "Refugiados venezolanos, solo si algún día terminan en la corte de inmigración y necesitan pedir protección allí."
+      ],
+      "whatDoesNotChange": [
+        "No quita el estatus de refugiado a nadie.",
+        "No cambia tu I-485.",
+        "Cada caso se decide con sus propias pruebas: si el peligro sigue, por ejemplo por los colectivos, se puede demostrar."
+      ],
+      "whatToDo": [
+        "Guarda pruebas de las amenazas que tuviste y de que el peligro sigue hoy: mensajes, denuncias, fotos y noticias.",
+        "Si tienes un caso en la corte de inmigración, habla con tu abogado sobre esta decisión."
+      ],
+      "sources": [
+        {
+          "name": "Decisión Matter of A-E-V-M- (Departamento de Justicia, inglés)",
+          "url": "https://justice.gov/eoir/media/1460306/dl?inline="
+        },
+        {
+          "name": "Explicación de la decisión (Novo Legal, inglés)",
+          "url": "https://www.novo-legal.com/en/blog/bia-matter-a-e-v-m-venezuela-changed-country-conditions"
+        },
+        {
+          "name": "Venezuela después de Maduro (NPR, inglés)",
+          "url": "https://npr.org/2026/01/08/nx-s1-5671115/venezuela-opposition"
+        }
+      ],
+      "titleEn": "Maduro's removal now counts as 'changed conditions' in Venezuelan asylum cases",
+      "summaryEn": "On September 4, 2026, the BIA held in Matter of A-E-V-M- that Maduro's capture on January 3, 2026 and the transfer of power are a change in country conditions that immigration judges must weigh when deciding Venezuelan asylum claims. It does not by itself end anyone's refugee status.",
+      "impact": [
+        {
+          "whenAny": [
+            "noit_open"
+          ],
+          "action": "urgent",
+          "text": "Tienes abierto un aviso para quitarte el estatus de refugiado. Lo primero es responderlo a tiempo con ayuda de un abogado: búscalo hoy.",
+          "textEn": "You have an open notice to end your refugee status. Answering it on time with a lawyer comes first: get help today."
+        },
+        {
+          "whenAll": [
+            "in_court"
+          ],
+          "whenAny": [
+            "country_match",
+            "family_country_match"
+          ],
+          "action": "lawyer",
+          "text": "Tienes un caso en la corte de inmigración y en tu familia hay alguien de Venezuela: esta decisión puede pesar. Habla con tu abogado para preparar pruebas de que el peligro sigue.",
+          "textEn": "You have an immigration court case and someone in your family is from Venezuela: talk to your lawyer about evidence that the danger continues."
+        },
+        {
+          "whenAll": [
+            "family_country_match",
+            "derivative"
+          ],
+          "action": "calm",
+          "text": "{family} es de Venezuela y tu estatus viene de su caso. Como ya son refugiados admitidos, esta decisión no les quita el estatus ni cambia su I-485. Lo útil: guarden pruebas de las amenazas de antes y de que el peligro sigue, por si un día las necesitan en una re-entrevista o ante un juez.",
+          "textEn": "{family} is from Venezuela and your status comes from their case. As admitted refugees, this decision doesn't end your status. Keep evidence of past threats and current danger."
+        },
+        {
+          "whenAny": [
+            "country_match",
+            "family_country_match"
+          ],
+          "action": "calm",
+          "text": "Esta decisión es sobre casos de asilo en la corte. Como refugiados ya admitidos, no les quita el estatus ni cambia el I-485. Guarden pruebas de las amenazas y de que el peligro sigue, por si las necesitan algún día.",
+          "textEn": "This decision is about asylum cases in court. As admitted refugees, it doesn't end your status. Keep evidence, just in case."
+        }
+      ]
+    },
+    {
+      "id": "2026-08-14-high-risk-countries-rereview",
+      "date": "2026-08-14",
+      "level": "alert",
+      "category": "court",
+      "countries": [
+        "AF",
+        "MM",
+        "TD",
+        "CG",
+        "GQ",
+        "ER",
+        "HT",
+        "IR",
+        "LY",
+        "SO",
+        "SD",
+        "YE",
+        "BI",
+        "CU",
+        "LA",
+        "SL",
+        "TG",
+        "TM",
+        "VE",
+        "BF",
+        "ML",
+        "NE",
+        "SS",
+        "SY",
+        "PS",
+        "AO",
+        "AG",
+        "BJ",
+        "CI",
+        "DM",
+        "GA",
+        "GM",
+        "MW",
+        "MR",
+        "NG",
+        "SN",
+        "TZ",
+        "TO",
+        "ZM",
+        "ZW"
+      ],
+      "title": "Ya no se congelan solicitudes por nacionalidad, pero USCIS puede volver a revisar casos aprobados de 39 países",
+      "summary": "En diciembre de 2025 y enero de 2026 USCIS detuvo las solicitudes (green card, permisos y otras) de personas de los 39 países de la lista del 'travel ban', entre ellos Venezuela, Cuba, Haití y Somalia. Una corte de Rhode Island anuló esa congelación el 5 de junio de 2026 y una corte de California la bloqueó en todo el país el 24 de agosto de 2026. Pero el 14 de agosto de 2026 una corte de apelaciones permitió que USCIS siga con la 'revisión completa' de beneficios ya aprobados de personas de esos países que entraron desde el 20 de enero de 2021.",
+      "whatItMeans": "Si eres de uno de esos países, USCIS ya no puede detener tu solicitud solo por tu nacionalidad. Pero si ya te aprobaron algo (por ejemplo asilo o green card), USCIS lo puede volver a revisar, incluso con entrevista. Esto es aparte de la pausa de green cards para refugiados de noviembre de 2025, que sigue.",
+      "whoIsAffected": [
+        "Personas nacidas en uno de los 39 países de la lista o ciudadanas de ellos, como Venezuela, Cuba, Haití, Somalia o Afganistán.",
+        "La revisión de casos ya aprobados es para quienes entraron a EE. UU. desde el 20 de enero de 2021."
+      ],
+      "whatDoesNotChange": [
+        "La pausa de green cards para refugiados es otra medida y sigue vigente.",
+        "El gobierno apeló: la situación puede cambiar.",
+        "Una revisión no es una negación y no quita el estatus por sí sola."
+      ],
+      "whatToDo": [
+        "Si te citan a una entrevista de revisión, ve con tus documentos y, si puedes, con un abogado.",
+        "Guarda copias de todo lo que enviaste a USCIS y de tus papeles de entrada.",
+        "Si eres de uno de esos países y tu caso lleva mucho tiempo detenido, pregunta a un abogado si conviene pedir que lo decidan."
+      ],
+      "sources": [
+        {
+          "name": "Qué ordenaron las cortes (Path2Immigration, inglés)",
+          "url": "https://www.path2immigration.com/blog/court-lifts-uscis-adjudication-holds-2026/"
+        },
+        {
+          "name": "Corte de apelaciones, 14 de agosto (Manifest Law, inglés)",
+          "url": "https://manifestlaw.com/news/district-court-vacates-uscis-policies-06-08-2026"
+        },
+        {
+          "name": "Orden del Primer Circuito (CourtListener, inglés)",
+          "url": "https://www.courtlistener.com/opinion/10948750/dorcas-international-institute-of-rhode-island-v-united-states-citizenship/"
+        }
+      ],
+      "titleEn": "Nationality holds are off, but USCIS can re-review approved cases from 39 countries",
+      "summaryEn": "USCIS froze applications from nationals of the 39 travel-ban countries (including Venezuela) in December 2025 and January 2026. A Rhode Island court vacated the freeze on June 5, 2026 and a California court blocked it nationwide on August 24, 2026. On August 14, 2026 the First Circuit let USCIS resume re-reviewing already-approved benefits for people from those countries who entered on or after January 20, 2021.",
+      "impact": [
+        {
+          "whenAny": [
+            "noit_open"
+          ],
+          "action": "urgent",
+          "text": "Tienes abierto un aviso para quitarte el estatus de refugiado. Lo primero es responderlo a tiempo con ayuda de un abogado: búscalo hoy.",
+          "textEn": "You have an open notice to end your refugee status. Answering it on time with a lawyer comes first: get help today."
+        },
+        {
+          "whenAll": [
+            "country_match"
+          ],
+          "whenAny": [
+            "i485_approved",
+            "green_card"
+          ],
+          "action": "check",
+          "text": "Eres de {country}, un país de la lista, y ya tienes green card o un caso aprobado: si entraste desde el 20 de enero de 2021, USCIS lo puede volver a revisar. Ten tus papeles listos y, si te citan, ve con un abogado.",
+          "textEn": "You are from {country}, a listed country, and have an approved case: if you entered on or after Jan 20, 2021, USCIS may re-review it."
+        },
+        {
+          "whenAll": [
+            "country_match",
+            "i485_pending"
+          ],
+          "action": "check",
+          "text": "Eres de {country}, un país de la lista. Tu I-485 ya no debe estar detenido por tu nacionalidad, aunque sigue la pausa de green cards para refugiados. Si te lo aprueban, USCIS podría volver a revisarlo: guarda copias de todo.",
+          "textEn": "You are from {country}, a listed country. Your I-485 shouldn't be held for your nationality anymore, but the refugee green card pause continues."
+        },
+        {
+          "whenAll": [
+            "family_country_match",
+            "derivative"
+          ],
+          "action": "check",
+          "text": "Tú no eres de un país de la lista, pero {family} sí ({family_country}). Su caso ya no debe estar detenido por su nacionalidad, pero si le aprueban algo, USCIS lo puede volver a revisar. Como tu estatus viene de su caso, también te importa: guarden copias de todo y vayan juntos a cualquier cita.",
+          "textEn": "You aren't from a listed country, but {family} is ({family_country}). Their case can be re-reviewed after approval, and your status comes from it."
+        },
+        {
+          "whenAll": [
+            "family_country_match"
+          ],
+          "action": "check",
+          "text": "{family} es de {family_country}, un país de la lista: su caso ya no debe estar detenido por su nacionalidad, pero si le aprueban algo, USCIS lo puede volver a revisar. Guarden copias de todo.",
+          "textEn": "{family} is from {family_country}, a listed country: their case can be re-reviewed after approval."
+        },
+        {
+          "whenAll": [
+            "nat_unknown"
+          ],
+          "action": "check",
+          "text": "Esta medida depende del país. Agrega tu país y el de tu familia en la app para saber si te incluye.",
+          "textEn": "This depends on the country. Add yours and your family's in the app."
+        }
+      ]
+    },
+    {
       "id": "2026-08-05-uscis-deny-without-rfe",
       "date": "2026-08-05",
       "level": "alert",
@@ -1316,6 +1520,17 @@
         "name": "CBS News: arrestos de refugiados somalíes (inglés)",
         "url": "https://www.cbsnews.com/news/ice-prepares-for-nationwide-arrests-somali-refugees-following-rubio-directive/"
       }
+    ],
+    "countryRisks": [
+      {
+        "countries": [
+          "SO"
+        ],
+        "level": "high",
+        "onlyWithoutGreenCard": true,
+        "text": "Para refugiados de Somalia sin green card: desde el 18 de diciembre de 2026 el gobierno dice que puede abrir casos de deportación contra ese grupo por razones de política exterior, y se informó que ICE se prepara para hacer arrestos. Busca ayuda legal ya.",
+        "textEn": "Somali refugees without a green card: since December 18, 2026 the government says it can start removal cases against this group on foreign-policy grounds, and ICE was reported to be preparing arrests. Get legal help now."
+      }
     ]
   },
   "stats": {
@@ -1431,5 +1646,106 @@
       }
     ]
   },
-  "noitDays": 30
+  "noitDays": 30,
+  "travelBanCountries": [
+    "AF",
+    "MM",
+    "TD",
+    "CG",
+    "GQ",
+    "ER",
+    "HT",
+    "IR",
+    "LY",
+    "SO",
+    "SD",
+    "YE",
+    "BI",
+    "CU",
+    "LA",
+    "SL",
+    "TG",
+    "TM",
+    "VE",
+    "BF",
+    "ML",
+    "NE",
+    "SS",
+    "SY",
+    "PS",
+    "AO",
+    "AG",
+    "BJ",
+    "CI",
+    "DM",
+    "GA",
+    "GM",
+    "MW",
+    "MR",
+    "NG",
+    "SN",
+    "TZ",
+    "TO",
+    "ZM",
+    "ZW"
+  ],
+  "countryNotes": {
+    "VE": {
+      "updated": "2026-12-22",
+      "summary": "Para refugiados venezolanos ya admitidos, hoy lo más importante es: USCIS ya no puede detener solicitudes solo por ser de Venezuela, pero puede volver a revisar beneficios ya aprobados; y la salida de Maduro se está usando en los casos de asilo en la corte.",
+      "points": [
+        "Venezuela está en la lista de países del 'travel ban' de junio de 2025, con restricción parcial de visas.",
+        "En diciembre de 2025 USCIS congeló las solicitudes de personas de 19 países, entre ellos Venezuela, y en enero de 2026 de 20 más. Una corte anuló esa congelación el 5 de junio de 2026 y otra la bloqueó en todo el país el 24 de agosto de 2026, así que hoy no se aplica. El gobierno apeló.",
+        "El 14 de agosto de 2026 una corte de apelaciones permitió que USCIS siga con la 'revisión completa' de beneficios ya aprobados (como asilos o green cards) de personas de esos países que entraron desde el 20 de enero de 2021, mientras decide la apelación.",
+        "EE. UU. capturó a Maduro el 3 de enero de 2026. En enero, NPR informó que figuras del chavismo seguían al mando de las fuerzas de seguridad, los ministerios y la mayoría de las alcaldías.",
+        "El 4 de septiembre de 2026 la Junta de Apelaciones de Inmigración decidió (Matter of A-E-V-M-) que la salida de Maduro es un cambio en las condiciones del país que los jueces deben considerar en los casos de asilo de venezolanos.",
+        "Para refugiados ya admitidos, la ley solo permite quitar el estatus si USCIS decide que la persona no era refugiada cuando entró a EE. UU. La salida de Maduro, por sí sola, no es una razón para quitarlo.",
+        "Guarda pruebas de las amenazas de antes de venir y de que el peligro sigue hoy (mensajes, denuncias, noticias sobre colectivos). Sirven en una re-entrevista y si algún día tuvieras que pedir protección ante un juez."
+      ],
+      "summaryEn": "For admitted Venezuelan refugees: USCIS can no longer hold applications just for being Venezuelan, but it may re-review already-approved benefits, and Maduro's removal is being used in court asylum cases.",
+      "sources": [
+        {
+          "name": "Cortes y congelación de solicitudes (Path2Immigration, inglés)",
+          "url": "https://www.path2immigration.com/blog/court-lifts-uscis-adjudication-holds-2026/"
+        },
+        {
+          "name": "Corte de apelaciones, 14 de agosto (Manifest Law, inglés)",
+          "url": "https://manifestlaw.com/news/district-court-vacates-uscis-policies-06-08-2026"
+        },
+        {
+          "name": "Decisión Matter of A-E-V-M- (inglés)",
+          "url": "https://justice.gov/eoir/media/1460306/dl?inline="
+        },
+        {
+          "name": "Venezuela después de Maduro (NPR, inglés)",
+          "url": "https://npr.org/2026/01/08/nx-s1-5671115/venezuela-opposition"
+        },
+        {
+          "name": "Regla de terminación del estatus de refugiado (8 CFR 207.9, inglés)",
+          "url": "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-207"
+        }
+      ]
+    },
+    "CO": {
+      "updated": "2026-12-22",
+      "summary": "Hoy no hay medidas de EE. UU. dirigidas a refugiados colombianos por su nacionalidad. Lo que te afecta son las reglas generales para todos los refugiados y, si eres derivado, el caso de la persona principal.",
+      "points": [
+        "Colombia no está en las listas del 'travel ban' (proclamaciones 10949 y 10998) ni estuvo en la congelación de solicitudes de USCIS por nacionalidad.",
+        "En enero de 2025 EE. UU. anunció sanciones de visas por una disputa sobre vuelos de deportación, y Colombia terminó aceptando los vuelos. En octubre de 2026 restringió las visas de 21 personas señaladas en Colombia. Ninguna de esas medidas es contra refugiados.",
+        "Las reglas que sí te tocan son las de todos los refugiados: la pausa de green cards de noviembre de 2025, las re-entrevistas y la decisión de la corte que frena las detenciones solo por no tener green card.",
+        "Si eres derivado de una persona de otro país (por ejemplo Venezuela), las medidas para ese país pueden tocar el caso de ella, y tu estatus depende de ese caso."
+      ],
+      "summaryEn": "There are no U.S. measures aimed at Colombian refugees for their nationality today. General refugee rules apply, and derivatives depend on the principal applicant's case.",
+      "sources": [
+        {
+          "name": "Países del travel ban (Immigration Policy Tracking, inglés)",
+          "url": "https://immpolicytracking.org/policies/proclamation-restricting-and-limiting-the-entry-of-foreign-nationals-to-protect-the-security-of-the-united-states/"
+        },
+        {
+          "name": "Restricción de visas a 21 personas en Colombia (Rio Times, inglés)",
+          "url": "https://www.riotimesonline.com/us-restricts-visas-seven-named-colombians/"
+        }
+      ]
+    }
+  }
 }
