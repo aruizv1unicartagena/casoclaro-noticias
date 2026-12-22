@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-22",
   "items": [
     {
       "id": "2026-12-18-somali-refugees-rubio-determination",
@@ -352,6 +352,94 @@
           "action": "calm",
           "text": "No tienes un aviso de terminación, así que no tienes que hacer nada. Si algún día te llega uno, regístralo en 'Carta con plazo' y la app calculará el plazo vigente.",
           "textEn": "You have no termination notice, so there's nothing to do. If one arrives, register it in 'Letter with a deadline'."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-uscis-n400-new-edition",
+      "date": "2026-12-17",
+      "level": "alert",
+      "category": "uscis",
+      "title": "Ciudadanía: desde el 19 de enero de 2027 USCIS solo acepta el nuevo formulario N-400",
+      "summary": "El 17 de diciembre de 2026 USCIS anunció una nueva versión del formulario N-400, la solicitud para hacerse ciudadano. Desde el 19 de enero de 2027 solo aceptará la edición del 30/01/26; las versiones viejas enviadas o selladas por el correo desde esa fecha serán rechazadas. El nuevo formulario pide los nombres de usuario de redes sociales (como Facebook, X o Instagram) que usaste en los últimos cinco años.",
+      "whatItMeans": "Si vas a pedir la ciudadanía, tienes que usar la versión nueva del formulario a partir del 19 de enero. USCIS dice que no negará ni rechazará la solicitud solo porque falte un dato de redes sociales, pero que la falta de información puede retrasar el caso o causar más revisión.",
+      "whoIsAffected": [
+        "Personas con green card que van a pedir la ciudadanía (N-400), incluidos antiguos refugiados.",
+        "Quienes preparan un N-400 ahora y piensan enviarlo después del 19 de enero de 2027."
+      ],
+      "whatDoesNotChange": [
+        "No cambia quién puede hacerse ciudadano ni cuántos años de residencia necesitas.",
+        "No afecta tu I-485: si todavía esperas la green card, este formulario no es para ti por ahora.",
+        "Las solicitudes enviadas correctamente antes del 19 de enero de 2027 con la versión anterior no tienen que volver a enviarse por este cambio."
+      ],
+      "whatToDo": [
+        "Si vas a enviar tu N-400 el 19 de enero de 2027 o después, descarga la versión nueva desde uscis.gov y revisa la fecha de la edición al pie de la página.",
+        "Haz una lista de tus cuentas de redes sociales de los últimos cinco años y responde con la verdad.",
+        "Si tienes antecedentes penales, problemas pasados de inmigración o dudas sobre tus viajes, habla con un abogado antes de pedir la ciudadanía."
+      ],
+      "sources": [
+        {
+          "name": "USCIS: aviso del nuevo N-400 (inglés)",
+          "url": "https://content.govdelivery.com/accounts/USDHSCIS/bulletins/436ccc5"
+        },
+        {
+          "name": "Formulario N-400 en uscis.gov (inglés)",
+          "url": "https://www.uscis.gov/sites/default/files/document/forms/n-400.pdf"
+        },
+        {
+          "name": "Murthy Law: resumen del cambio (inglés)",
+          "url": "https://www.murthy.com/2026/12/18/newsflash-uscis-publishes-updated-form-n-400-collecting-social-media-information/"
+        }
+      ],
+      "titleEn": "Citizenship: starting January 19, 2027, USCIS only accepts the new Form N-400",
+      "summaryEn": "On December 17, 2026, USCIS announced a new edition of Form N-400, the application for naturalization. Starting January 19, 2027, it will only accept the 01/30/26 edition and will reject older editions filed or postmarked on or after that date. The new form asks for social media usernames used in the past five years.",
+      "impact": [
+        {
+          "whenAny": [
+            "noit_open"
+          ],
+          "action": "urgent",
+          "text": "Tienes abierto un aviso para quitarte el estatus de refugiado. Eso es mucho más importante que este formulario: responde a tiempo y busca un abogado hoy.",
+          "textEn": "You have an open notice to end your refugee status. That matters far more than this form: answer on time and get legal help today."
+        },
+        {
+          "whenAll": [
+            "green_card"
+          ],
+          "whenAny": [
+            "crime",
+            "in_court"
+          ],
+          "action": "lawyer",
+          "text": "Tienes green card y un antecedente penal o un caso en corte. Pedir la ciudadanía en tu situación puede traer riesgos. Habla con un abogado antes de enviar el N-400, con cualquier versión.",
+          "textEn": "You have a green card and a criminal record or a court case. Applying for citizenship may carry risks. Talk to a lawyer before filing any N-400."
+        },
+        {
+          "whenAll": [
+            "green_card"
+          ],
+          "action": "check",
+          "text": "Tienes green card. Si vas a pedir la ciudadanía el 19 de enero de 2027 o después, usa la nueva versión del N-400 (edición 01/30/26) o te la devolverán. Prepara la lista de tus redes sociales de los últimos cinco años.",
+          "textEn": "You have a green card. If you file for citizenship on or after January 19, 2027, use the new N-400 (01/30/26 edition) or it will be rejected. List your social media handles from the past five years."
+        },
+        {
+          "whenAll": [
+            "i485_pending"
+          ],
+          "whenNone": [
+            "noit_open"
+          ],
+          "action": "calm",
+          "text": "Tu I-485 está pendiente, así que todavía no puedes pedir la ciudadanía. Este cambio no afecta tu trámite actual. No tienes que hacer nada ahora.",
+          "textEn": "Your I-485 is pending, so you can't apply for citizenship yet. This change doesn't affect your current case. Nothing to do now."
+        },
+        {
+          "whenNone": [
+            "noit_open"
+          ],
+          "action": "calm",
+          "text": "Este cambio es solo para quien pide la ciudadanía con green card. Si aún no tienes green card, no tienes que hacer nada por ahora.",
+          "textEn": "This change only applies to green card holders applying for citizenship. If you don't have a green card yet, nothing to do for now."
         }
       ]
     },
@@ -1197,10 +1285,10 @@
     }
   ],
   "detention": {
-    "updated": "2026-12-20",
+    "updated": "2026-12-22",
     "policyStatus": "vacated",
     "headline": "Hoy una corte frena la detención de refugiados solo por no tener green card",
-    "explanation": "El 4 de diciembre de 2026 un juez federal anuló en todo el país la política de ICE y USCIS (del 18 de febrero de 2026) que mandaba detener a los refugiados con más de un año en EE. UU. sin residencia permanente (caso Jean A. v. Mullin). Ya desde el 23 de marzo de 2026 la misma corte la tenía suspendida. Hasta el 20 de diciembre de 2026 no se ha informado de una apelación. El gobierno puede apelar; si una corte de apelaciones suspende la decisión, esta pantalla lo dirá. ICE todavía puede detener a una persona por otras razones. Aparte, el 11 de diciembre de 2026 el Fiscal General decidió (caso Matter of V-I-) que a un refugiado sin green card que termine en corte de inmigración se le pueden aplicar más motivos de deportación; esa decisión no trata sobre esta política de detención. Además, el 18 de diciembre de 2026 el Departamento de Estado decidió que los refugiados de Somalia con más de un año sin green card pueden ser puestos en proceso de deportación por razones de política exterior; eso es un motivo distinto y no cambia la decisión del juez sobre esta política. El 19 de diciembre se informó que ICE se prepara para arrestar a refugiados somalíes sin green card con base en esa decisión.",
+    "explanation": "El 4 de diciembre de 2026 un juez federal anuló en todo el país la política de ICE y USCIS (del 18 de febrero de 2026) que mandaba detener a los refugiados con más de un año en EE. UU. sin residencia permanente (caso Jean A. v. Mullin). Ya desde el 23 de marzo de 2026 la misma corte la tenía suspendida. Hasta el 22 de diciembre de 2026 no se ha informado de una apelación. El gobierno puede apelar; si una corte de apelaciones suspende la decisión, esta pantalla lo dirá. ICE todavía puede detener a una persona por otras razones. Aparte, el 11 de diciembre de 2026 el Fiscal General decidió (caso Matter of V-I-) que a un refugiado sin green card que termine en corte de inmigración se le pueden aplicar más motivos de deportación; esa decisión no trata sobre esta política de detención. Además, el 18 de diciembre de 2026 el Departamento de Estado decidió que los refugiados de Somalia con más de un año sin green card pueden ser puestos en proceso de deportación por razones de política exterior; eso es un motivo distinto y no cambia la decisión del juez sobre esta política. El 19 de diciembre se informó que ICE se prepara para arrestar a refugiados somalíes sin green card con base en esa decisión.",
     "otherGrounds": [
       "Un arresto, cargo o condena por un delito (en EE. UU. o en otro país).",
       "Estar en corte de inmigración (proceso de deportación) o tener una orden de deportación.",
