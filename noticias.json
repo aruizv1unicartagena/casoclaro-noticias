@@ -1,51 +1,63 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "items": [
     {
       "id": "2026-12-18-somali-refugees-rubio-determination",
-      "date": "2026-12-18",
+      "date": "2026-12-22",
       "level": "alert",
       "category": "policy",
-      "title": "El gobierno abre la puerta a deportar a refugiados de Somalia que no tienen green card",
-      "summary": "El 18 de diciembre de 2026 el Departamento de Estado anunció que el secretario Marco Rubio decidió que los refugiados de Somalia que llevan más de un año en EE. UU. sin green card causan 'graves consecuencias' para la política exterior del país. Según el gobierno son unas 4,400 personas. El 19 de diciembre el secretario de Seguridad Nacional, Markwayne Mullin, dijo que empezarán a actuar para deportarlas, y CBS News informó que ICE ya pidió a USCIS listas de personas y se prepara para hacer arrestos. No se ha anunciado una fecha.",
-      "whatItMeans": "La ley de inmigración permite deportar a una persona si el secretario de Estado cree que su presencia tiene consecuencias graves para la política exterior. El gobierno usó esa razón para todo un grupo de refugiados por su país, sin acusar a cada persona de algo concreto. Todavía no se sabe si incluye a quienes tienen un I-485 pendiente. Según organizaciones como IRAP, un refugiado no puede ser deportado sin una audiencia ante un juez de inmigración, y es probable que la medida sea llevada a las cortes.",
+      "title": "Refugiados de Somalia sin green card: el gobierno pone fecha límite del 15 de febrero y grupos demandan",
+      "summary": "El 18 de diciembre de 2026 el secretario de Estado Marco Rubio decidió que los refugiados de Somalia sin green card (unas 4,400 personas, según el gobierno) causan 'graves consecuencias' para la política exterior, lo que permite al gobierno abrir casos de deportación contra ellos. El 22 de diciembre el secretario de Seguridad Nacional, Markwayne Mullin, escribió en X que tienen hasta el 15 de febrero de 2027 para irse por su cuenta con la app CBP Home (con un pago de 3,000 dólares y el pasaje) o enfrentar deportación. Ese mismo día tres organizaciones (African Communities Together, Church World Service e International Institute of New England), con IRAP y Democracy Forward como abogados, demandaron en la corte federal de Massachusetts para frenar la medida (caso ACT v. Rubio, 1:26-cv-15627). La corte todavía no ha decidido.",
+      "whatItMeans": "La ley permite deportar a una persona si el secretario de Estado cree que su presencia tiene consecuencias graves para la política exterior, pero esta vez se usó para todo un grupo por su país. La demanda dice que eso viola la Constitución y la ley de inmigración, y pide a la corte una orden rápida para pausarla. Mientras la corte no decida, la medida sigue en pie. La fecha del 15 de febrero viene de un mensaje en redes sociales; no está claro si incluye a quienes tienen un I-485 pendiente. Según IRAP, nadie con estatus de refugiado puede ser deportado sin pasar antes por un juez de inmigración.",
       "whoIsAffected": [
-        "Refugiados de Somalia con más de un año en EE. UU. que no tienen green card (unas 4,400 personas, según el gobierno).",
-        "Puede afectar también a refugiados somalíes con un I-485 pendiente; el gobierno no lo ha aclarado.",
+        "Refugiados de Somalia que no tienen green card (unas 4,400 personas, según la Casa Blanca).",
+        "Puede incluir a refugiados somalíes con un I-485 pendiente; el gobierno no lo ha aclarado.",
         "Según CBS News, ICE también busca a unos 1,000 somalíes que perdieron el TPS."
       ],
       "whatDoesNotChange": [
         "La medida es solo para personas de Somalia. No cambia nada para refugiados de otros países.",
         "Según los reportes, no incluye a somalíes que ya tienen green card ni a ciudadanos.",
-        "Antes de una deportación debe haber un caso en la corte de inmigración, donde tienes derecho a un abogado (pagado por ti o gratuito) y a defenderte.",
+        "Irse del país es una decisión voluntaria. Antes de una deportación debe haber un caso en la corte de inmigración, donde puedes tener abogado y defenderte.",
         "La decisión de la corte en Jean A. v. Mullin, que anuló la política de detener a refugiados solo por no tener green card, sigue vigente."
       ],
       "whatToDo": [
-        "Si eres de Somalia y no tienes green card, habla pronto con un abogado o una organización de ayuda legal sobre tu caso, aunque tu I-485 esté pendiente.",
+        "Si eres de Somalia y no tienes green card, habla con un abogado o una organización de ayuda legal antes de decidir nada, sobre todo antes de aceptar irte con CBP Home: salir del país puede hacerte perder tu caso de refugiado y tu I-485.",
         "Si recibes un aviso para ir a la corte de inmigración (Notice to Appear) o te detiene ICE, busca ayuda legal de inmediato. Puedes escribir a refugeedetentioncase@refugeerights.org.",
         "No firmes documentos que no entiendas, sobre todo si dicen que aceptas salir del país.",
-        "Ten a mano copias de tus papeles de refugiado y de tu I-485, y no faltes a ninguna cita de USCIS, ICE o la corte."
+        "Ten a mano copias de tus papeles de refugiado y de tu I-485, no faltes a ninguna cita y sigue las noticias de la demanda ACT v. Rubio."
       ],
       "sources": [
         {
+          "name": "IRAP: demanda ACT v. Rubio (inglés)",
+          "url": "https://refugeerights.org/news-resources/act-v-rubio-challenging-the-trump-administrations-policy-targeting-unadjusted-somali-refugees-for-detention-and-removal"
+        },
+        {
+          "name": "Demanda ACT v. Rubio (PDF, inglés)",
+          "url": "https://democracyforward.org/wp-content/uploads/2026/12/1-Complaint.pdf"
+        },
+        {
+          "name": "AP vía WSLS: la demanda (inglés)",
+          "url": "https://www.wsls.com/news/politics/2026/12/22/advocates-file-lawsuit-challenging-trump-administrations-plan-to-deport-somali-refugees/"
+        },
+        {
+          "name": "Fox News vía Yahoo: fecha límite del 15 de febrero (inglés)",
+          "url": "https://www.yahoo.com/news/us/articles/dhs-secretary-mullin-sets-self-204842622.html"
+        },
+        {
+          "name": "NewsNation: fecha límite (inglés)",
+          "url": "https://www.newsnationnow.com/us-news/immigration/somali-february-self-deport/"
+        },
+        {
+          "name": "Casa Blanca, 19 de diciembre (inglés)",
+          "url": "https://www.whitehouse.gov/releases/2026/12/trump-administration-ends-the-refugee-status-of-somali-nationals/"
+        },
+        {
           "name": "CBS News: ICE se prepara para arrestos (inglés)",
           "url": "https://www.cbsnews.com/news/ice-prepares-for-nationwide-arrests-somali-refugees-following-rubio-directive/"
-        },
-        {
-          "name": "Reuters vía WTAQ (inglés)",
-          "url": "https://wtaq.com/2026/12/18/rubio-lays-groundwork-to-deport-somali-refugees-from-us/"
-        },
-        {
-          "name": "Fox News (inglés)",
-          "url": "https://www.foxnews.com/politics/thousands-somalis-accused-failing-integrate-american-society-face-removal-under-rubio-order"
-        },
-        {
-          "name": "Newsweek vía Yahoo News (inglés)",
-          "url": "https://www.yahoo.com/news/us/articles/thousands-somali-refugees-face-deportation-010012246.html"
         }
       ],
-      "titleEn": "Government opens the door to deporting Somali refugees who lack green cards",
-      "summaryEn": "On December 18, 2026, the State Department announced that Secretary Marco Rubio determined that Somali refugees who have been in the U.S. more than a year without a green card pose serious adverse foreign policy consequences (about 4,400 people, per the government). On December 19, DHS Secretary Markwayne Mullin said the administration will move to begin removals, and CBS News reported that ICE asked USCIS for lists and is preparing arrests. No timeline has been announced.",
+      "titleEn": "Somali refugees without green cards: government sets February 15 deadline and groups sue",
+      "summaryEn": "On December 18, 2026, Secretary of State Marco Rubio determined that Somali refugees without green cards (about 4,400 people, per the government) pose serious adverse foreign-policy consequences, allowing removal cases against them. On December 22, DHS Secretary Markwayne Mullin posted on X that they have until February 15, 2027 to leave on their own through the CBP Home app (with $3,000 and a flight) or face removal. The same day, African Communities Together, Church World Service and the International Institute of New England, represented by IRAP and Democracy Forward, sued in federal court in Massachusetts to block the policy (ACT v. Rubio, 1:26-cv-15627). The court has not ruled yet.",
       "impact": [
         {
           "whenAny": [
@@ -63,8 +75,8 @@
             "green_card"
           ],
           "action": "urgent",
-          "text": "Eres de Somalia y no tienes green card: estás en el grupo de esta medida, aunque tu I-485 esté pendiente. Busca ayuda legal hoy, ten a mano tus papeles de refugiado y el recibo de tu I-485, y no firmes nada sin un abogado.",
-          "textEn": "You are from Somalia and don't have a green card: you are in the group this measure targets, even with a pending I-485. Get legal help today and don't sign anything without a lawyer."
+          "text": "Eres de Somalia y no tienes green card: estás en el grupo de esta medida, aunque tu I-485 esté pendiente. El gobierno habla de una fecha límite del 15 de febrero de 2027 y hay una demanda para frenarla. Busca ayuda legal hoy, antes de decidir si te vas o de firmar cualquier cosa; salir del país puede hacerte perder tu caso.",
+          "textEn": "You are from Somalia and don't have a green card: you are in the targeted group, even with a pending I-485. The government mentions a February 15, 2027 deadline and a lawsuit seeks to stop it. Get legal help today before deciding to leave or signing anything; leaving can end your case."
         },
         {
           "whenAll": [
@@ -77,11 +89,20 @@
         },
         {
           "whenAll": [
+            "family_country_match",
+            "derivative"
+          ],
+          "action": "urgent",
+          "text": "Tu estatus viene del caso de {family}, que es de Somalia. Si {family} no tiene green card, esta medida puede tocar también tu caso de derivado. Busquen ayuda legal hoy, juntos, antes de firmar nada o decidir salir del país.",
+          "textEn": "Your status comes from {family}'s case, and they are from Somalia. If they don't have a green card, this measure may also affect your derivative case. Get legal help today, together, before signing anything or deciding to leave."
+        },
+        {
+          "whenAll": [
             "family_country_match"
           ],
           "action": "lawyer",
-          "text": "Tú no eres de Somalia, pero {family} sí. Si {family} no tiene green card, está en el grupo de esta medida: busquen ayuda legal pronto. Si tu estatus viene del caso de {family}, pregunta también cómo te afecta a ti.",
-          "textEn": "You are not from Somalia, but {family} is. If they don't have a green card, they are in the targeted group: get legal help soon."
+          "text": "Tú no eres de Somalia, pero {family} sí. Si {family} no tiene green card, está en el grupo de esta medida (el gobierno habla de una fecha límite del 15 de febrero de 2027): busquen ayuda legal pronto y no decidan irse sin un abogado.",
+          "textEn": "You are not from Somalia, but {family} is. If they don't have a green card, they are in the targeted group (the government mentions a February 15, 2027 deadline): get legal help soon and don't decide to leave without a lawyer."
         },
         {
           "whenAll": [
@@ -1489,10 +1510,10 @@
     }
   ],
   "detention": {
-    "updated": "2026-12-22",
+    "updated": "2026-12-23",
     "policyStatus": "vacated",
     "headline": "Hoy una corte frena la detención de refugiados solo por no tener green card",
-    "explanation": "El 4 de diciembre de 2026 un juez federal anuló en todo el país la política de ICE y USCIS (del 18 de febrero de 2026) que mandaba detener a los refugiados con más de un año en EE. UU. sin residencia permanente (caso Jean A. v. Mullin). Ya desde el 23 de marzo de 2026 la misma corte la tenía suspendida. Hasta el 22 de diciembre de 2026 no se ha informado de una apelación. El gobierno puede apelar; si una corte de apelaciones suspende la decisión, esta pantalla lo dirá. ICE todavía puede detener a una persona por otras razones. Aparte, el 11 de diciembre de 2026 el Fiscal General decidió (caso Matter of V-I-) que a un refugiado sin green card que termine en corte de inmigración se le pueden aplicar más motivos de deportación; esa decisión no trata sobre esta política de detención. Además, el 18 de diciembre de 2026 el Departamento de Estado decidió que los refugiados de Somalia con más de un año sin green card pueden ser puestos en proceso de deportación por razones de política exterior; eso es un motivo distinto y no cambia la decisión del juez sobre esta política. El 19 de diciembre se informó que ICE se prepara para arrestar a refugiados somalíes sin green card con base en esa decisión.",
+    "explanation": "El 4 de diciembre de 2026 un juez federal anuló en todo el país la política de ICE y USCIS (del 18 de febrero de 2026) que mandaba detener a los refugiados con más de un año en EE. UU. sin residencia permanente (caso Jean A. v. Mullin). Ya desde el 23 de marzo de 2026 la misma corte la tenía suspendida. Hasta el 23 de diciembre de 2026 no se ha informado de una apelación. El gobierno puede apelar; si una corte de apelaciones suspende la decisión, esta pantalla lo dirá. ICE todavía puede detener a una persona por otras razones. Aparte, el 11 de diciembre de 2026 el Fiscal General decidió (caso Matter of V-I-) que a un refugiado sin green card que termine en corte de inmigración se le pueden aplicar más motivos de deportación; esa decisión no trata sobre esta política de detención. Además, el 18 de diciembre de 2026 el Departamento de Estado decidió que los refugiados de Somalia con más de un año sin green card pueden ser puestos en proceso de deportación por razones de política exterior; eso es un motivo distinto y no cambia la decisión del juez sobre esta política. El 19 de diciembre se informó que ICE se prepara para arrestar a refugiados somalíes sin green card; el 22 de diciembre el secretario de Seguridad Nacional les puso como fecha límite el 15 de febrero de 2027 para irse por su cuenta, y ese mismo día organizaciones demandaron en Massachusetts para frenar esa medida (ACT v. Rubio).",
     "otherGrounds": [
       "Un arresto, cargo o condena por un delito (en EE. UU. o en otro país).",
       "Estar en corte de inmigración (proceso de deportación) o tener una orden de deportación.",
@@ -1519,6 +1540,10 @@
       {
         "name": "CBS News: arrestos de refugiados somalíes (inglés)",
         "url": "https://www.cbsnews.com/news/ice-prepares-for-nationwide-arrests-somali-refugees-following-rubio-directive/"
+      },
+      {
+        "name": "IRAP: demanda ACT v. Rubio (inglés)",
+        "url": "https://refugeerights.org/news-resources/act-v-rubio-challenging-the-trump-administrations-policy-targeting-unadjusted-somali-refugees-for-detention-and-removal"
       }
     ],
     "countryRisks": [
@@ -1528,26 +1553,26 @@
         ],
         "level": "high",
         "onlyWithoutGreenCard": true,
-        "text": "Para refugiados de Somalia sin green card: desde el 18 de diciembre de 2026 el gobierno dice que puede abrir casos de deportación contra ese grupo por razones de política exterior, y se informó que ICE se prepara para hacer arrestos. Busca ayuda legal ya.",
-        "textEn": "Somali refugees without a green card: since December 18, 2026 the government says it can start removal cases against this group on foreign-policy grounds, and ICE was reported to be preparing arrests. Get legal help now."
+        "text": "Para refugiados de Somalia sin green card: desde el 18 de diciembre de 2026 el gobierno dice que puede abrir casos de deportación contra ese grupo, ICE se prepara para hacer arrestos y el secretario de Seguridad Nacional habló de una fecha límite del 15 de febrero de 2027 para irse. Hay una demanda para frenarlo (ACT v. Rubio). Busca ayuda legal ya y no firmes nada sin un abogado.",
+        "textEn": "Somali refugees without a green card: since December 18, 2026 the government says it can start removal cases against this group, ICE is preparing arrests, and the DHS Secretary mentioned a February 15, 2027 deadline to leave. A lawsuit seeks to stop it (ACT v. Rubio). Get legal help now and don't sign anything without a lawyer."
       }
     ]
   },
   "stats": {
-    "updated": "2026-12-08",
-    "period": "Abril a junio de 2026 (año fiscal 2026, trimestre 3)",
-    "periodEn": "April–June 2026 (fiscal year 2026, quarter 3)",
+    "updated": "2026-12-23",
+    "period": "Julio a septiembre de 2026 (año fiscal 2026, trimestre 4)",
+    "periodEn": "July–September 2026 (fiscal year 2026, quarter 4)",
     "categories": [
       {
         "id": "refugee",
         "name": "I-485 por admisión como refugiado",
         "nameEn": "I-485 based on refugee admission",
-        "received": 16819,
-        "approved": 103,
-        "denied": 45,
-        "pending": 149470,
-        "medianMonths": 17.6,
-        "prevMedianMonths": 14.6,
+        "received": 8384,
+        "approved": 189,
+        "denied": 69,
+        "pending": 157518,
+        "medianMonths": 16.1,
+        "prevMedianMonths": 17.6,
         "prevApprovalPct": 97.4,
         "prevPeriod": "enero a marzo de 2025"
       },
@@ -1555,61 +1580,61 @@
         "id": "asylum",
         "name": "I-485 por asilo",
         "nameEn": "I-485 based on asylum",
-        "received": 15141,
-        "approved": 2350,
-        "denied": 292,
-        "pending": 126267,
-        "medianMonths": 25.6,
-        "prevMedianMonths": 22.0
+        "received": 16823,
+        "approved": 2267,
+        "denied": 323,
+        "pending": 140097,
+        "medianMonths": 27.8,
+        "prevMedianMonths": 25.6
       },
       {
         "id": "family",
         "name": "I-485 por familia",
         "nameEn": "Family-based I-485",
-        "received": 95175,
-        "approved": 54678,
-        "denied": 12240,
-        "pending": 611067,
-        "medianMonths": 7.0,
-        "prevMedianMonths": 5.9
+        "received": 99121,
+        "approved": 79707,
+        "denied": 17468,
+        "pending": 607581,
+        "medianMonths": 8.3,
+        "prevMedianMonths": 7.0
       },
       {
         "id": "employment",
         "name": "I-485 por empleo",
         "nameEn": "Employment-based I-485",
-        "received": 97501,
-        "approved": 42076,
-        "denied": 3160,
-        "pending": 268408,
-        "medianMonths": 6.0,
-        "prevMedianMonths": 4.9
+        "received": 44961,
+        "approved": 32709,
+        "denied": 3909,
+        "pending": 274071,
+        "medianMonths": 7.2,
+        "prevMedianMonths": 6.0
       },
       {
         "id": "cuban",
         "name": "I-485 por Ley de Ajuste Cubano",
         "nameEn": "Cuban Adjustment Act I-485",
-        "received": 6279,
-        "approved": 139,
-        "denied": 447,
-        "pending": 342360,
-        "medianMonths": 16.3,
-        "prevMedianMonths": 19.5
+        "received": 3716,
+        "approved": 1335,
+        "denied": 1211,
+        "pending": 341171,
+        "medianMonths": 18.8,
+        "prevMedianMonths": 16.3
       },
       {
         "id": "other",
         "name": "I-485 otros (VAWA, T, U y más)",
         "nameEn": "Other I-485 (VAWA, T, U and more)",
-        "received": 12074,
-        "approved": 2222,
-        "denied": 614,
-        "pending": 62718,
-        "medianMonths": 21.0,
-        "prevMedianMonths": 20.7
+        "received": 14322,
+        "approved": 3584,
+        "denied": 847,
+        "pending": 77315,
+        "medianMonths": 11.5,
+        "prevMedianMonths": 21.0
       }
     ],
     "offices": [
       {
-        "name": "Houston, TX (oficina local, todas las categorías)",
+        "name": "Houston, TX (oficina local, todas las categorías; abril a junio de 2026)",
         "pending": 57601,
         "approved": 2148,
         "denied": 421,
@@ -1623,9 +1648,10 @@
       "Si te citan a una re-entrevista, ve, lleva tus documentos y, si puedes, un abogado. Faltar puede llevar a que nieguen tu green card."
     ],
     "notes": [
-      "Para refugiados, USCIS decidió muy pocos casos en el trimestre por la pausa de noviembre de 2025. Por eso el porcentaje de aprobados sale de pocas decisiones y puede cambiar mucho de un trimestre a otro.",
+      "Para refugiados, USCIS sigue decidiendo muy pocos casos por la pausa de noviembre de 2025: 258 decisiones en el trimestre frente a más de 157,000 casos pendientes. El porcentaje de aprobados sale de pocas decisiones y puede cambiar mucho.",
+      "Los números de la oficina de Houston siguen siendo de abril a junio de 2026: todavía no pudimos confirmar los del trimestre de julio a septiembre.",
       "Que haya negaciones no quiere decir que a ti te la nieguen: cada caso depende de sus propios hechos.",
-      "USCIS publica estos números unos meses después de que termina cada trimestre."
+      "USCIS publica estos números unos meses después de que termina cada trimestre (los de julio a septiembre salieron el 16 de diciembre de 2026)."
     ],
     "sources": [
       {
@@ -1633,12 +1659,20 @@
         "url": "https://www.uscis.gov/tools/reports-and-studies/immigration-and-citizenship-data"
       },
       {
-        "name": "Resumen de los datos de USCIS por categoría y oficina (Mandamus Lawyers)",
-        "url": "https://mandamuslawyers.com/i-485-backlog-2026-field-office-data/"
+        "name": "USCIS: archivo de todos los formularios, año fiscal 2026 trimestre 4 (Excel)",
+        "url": "https://www.uscis.gov/sites/default/files/document/data/quarterly_all_forms_fy2026_q4_v1.xlsx"
       },
       {
-        "name": "American Immigration Council: caída de aprobaciones",
-        "url": "https://www.americanimmigrationcouncil.org/blog/uscis-backlog-grows-less-immigration-filings/"
+        "name": "Resumen del I-485 por categoría, trimestre 4 (visa.ooo, inglés)",
+        "url": "https://visa.ooo/forms/i-485/"
+      },
+      {
+        "name": "Ajuste cubano en el trimestre 4 (GSM Global News, inglés)",
+        "url": "https://gsmglobalnews.com/article/d20261222-usciscuban1.html"
+      },
+      {
+        "name": "Oficina de Houston (VisaVerge, inglés)",
+        "url": "https://www.visaverge.com/uscis-field-offices/texas/houston/"
       },
       {
         "name": "AILA: revisión de refugiados y PARRIS",
@@ -1691,7 +1725,7 @@
   ],
   "countryNotes": {
     "VE": {
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "summary": "Para refugiados venezolanos ya admitidos, hoy lo más importante es: USCIS ya no puede detener solicitudes solo por ser de Venezuela, pero puede volver a revisar beneficios ya aprobados; y la salida de Maduro se está usando en los casos de asilo en la corte.",
       "points": [
         "Venezuela está en la lista de países del 'travel ban' de junio de 2025, con restricción parcial de visas.",
@@ -1699,6 +1733,7 @@
         "El 14 de agosto de 2026 una corte de apelaciones permitió que USCIS siga con la 'revisión completa' de beneficios ya aprobados (como asilos o green cards) de personas de esos países que entraron desde el 20 de enero de 2021, mientras decide la apelación.",
         "EE. UU. capturó a Maduro el 3 de enero de 2026. En enero, NPR informó que figuras del chavismo seguían al mando de las fuerzas de seguridad, los ministerios y la mayoría de las alcaldías.",
         "El 4 de septiembre de 2026 la Junta de Apelaciones de Inmigración decidió (Matter of A-E-V-M-) que la salida de Maduro es un cambio en las condiciones del país que los jueces deben considerar en los casos de asilo de venezolanos.",
+        "TPS para venezolanos: el 8 de diciembre de 2026 la corte de apelaciones del Noveno Circuito volvió a decir que el gobierno terminó el TPS de forma ilegal, pero el 11 de diciembre la jueza Elena Kagan de la Corte Suprema pausó esa decisión mientras la Corte estudia el pedido del gobierno. Hasta el 23 de diciembre la Corte no ha decidido. El TPS es aparte del estatus de refugiado: no cambia tu caso de refugiado ni tu I-485.",
         "Para refugiados ya admitidos, la ley solo permite quitar el estatus si USCIS decide que la persona no era refugiada cuando entró a EE. UU. La salida de Maduro, por sí sola, no es una razón para quitarlo.",
         "Guarda pruebas de las amenazas de antes de venir y de que el peligro sigue hoy (mensajes, denuncias, noticias sobre colectivos). Sirven en una re-entrevista y si algún día tuvieras que pedir protección ante un juez."
       ],
@@ -1723,7 +1758,14 @@
         {
           "name": "Regla de terminación del estatus de refugiado (8 CFR 207.9, inglés)",
           "url": "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-207"
+        },
+        {
+          "name": "SCOTUSblog: TPS de Venezuela en la Corte Suprema (inglés)",
+          "url": "https://www.scotusblog.com/2026/12/venezuelan-nationals-ask-supreme-court-to-deny-trump-administrations-request-to-end-their-protec/"
         }
+      ],
+      "pointsEn": [
+        "Venezuelan TPS: on December 8, 2026 the Ninth Circuit again found the government ended TPS unlawfully, but on December 11 Justice Elena Kagan paused that ruling while the Supreme Court considers the government's request. As of December 23 the Court has not ruled. TPS is separate from refugee status and does not change your refugee case or I-485."
       ]
     },
     "CO": {
@@ -1744,6 +1786,45 @@
         {
           "name": "Restricción de visas a 21 personas en Colombia (Rio Times, inglés)",
           "url": "https://www.riotimesonline.com/us-restricts-visas-seven-named-colombians/"
+        }
+      ]
+    },
+    "SO": {
+      "updated": "2026-12-23",
+      "summary": "Para refugiados de Somalia sin green card la situación es grave: el gobierno dice que puede deportarlos por razones de política exterior y puso una fecha límite para que se vayan, pero hay una demanda para frenarlo. Quienes ya tienen green card no están incluidos, según lo informado.",
+      "points": [
+        "Somalia está en la lista del 'travel ban' (proclamaciones 10949 y 10998), con prohibición total de visas.",
+        "El 18 de diciembre de 2026 el secretario de Estado Marco Rubio decidió que los refugiados somalíes sin green card (unas 4,400 personas, según el gobierno) causan graves consecuencias para la política exterior, lo que permite abrir casos de deportación contra ellos.",
+        "El 19 de diciembre CBS News informó que ICE pidió a USCIS listas de estas personas y se prepara para hacer arrestos.",
+        "El 22 de diciembre el secretario de Seguridad Nacional, Markwayne Mullin, dijo en X que tienen hasta el 15 de febrero de 2027 para irse con la app CBP Home (3,000 dólares y pasaje) o enfrentar deportación.",
+        "El 22 de diciembre African Communities Together, Church World Service e International Institute of New England demandaron en la corte federal de Massachusetts para frenar la medida (ACT v. Rubio). La corte todavía no ha decidido.",
+        "Antes de aceptar irte o firmar cualquier papel, habla con un abogado: salir del país puede hacerte perder tu caso de refugiado y tu I-485."
+      ],
+      "summaryEn": "For Somali refugees without a green card the situation is serious: the government says it can deport them on foreign-policy grounds and set a deadline to leave, but a lawsuit seeks to stop it. Green card holders are not included, as reported.",
+      "pointsEn": [
+        "Somalia is on the travel-ban list (Proclamations 10949 and 10998), with a full visa ban.",
+        "On December 18, 2026 Secretary of State Marco Rubio determined that Somali refugees without green cards (about 4,400, per the government) pose serious adverse foreign-policy consequences, allowing removal cases.",
+        "On December 19 CBS News reported that ICE asked USCIS for lists and is preparing arrests.",
+        "On December 22 DHS Secretary Markwayne Mullin posted on X that they have until February 15, 2027 to leave via CBP Home ($3,000 and a flight) or face removal.",
+        "On December 22 African Communities Together, Church World Service and the International Institute of New England sued in federal court in Massachusetts to block the policy (ACT v. Rubio). The court has not ruled yet.",
+        "Before agreeing to leave or signing anything, talk to a lawyer: leaving can end your refugee case and your I-485."
+      ],
+      "sources": [
+        {
+          "name": "IRAP: demanda ACT v. Rubio (inglés)",
+          "url": "https://refugeerights.org/news-resources/act-v-rubio-challenging-the-trump-administrations-policy-targeting-unadjusted-somali-refugees-for-detention-and-removal"
+        },
+        {
+          "name": "AP vía WSLS (inglés)",
+          "url": "https://www.wsls.com/news/politics/2026/12/22/advocates-file-lawsuit-challenging-trump-administrations-plan-to-deport-somali-refugees/"
+        },
+        {
+          "name": "Fox News vía Yahoo: fecha límite (inglés)",
+          "url": "https://www.yahoo.com/news/us/articles/dhs-secretary-mullin-sets-self-204842622.html"
+        },
+        {
+          "name": "CBS News (inglés)",
+          "url": "https://www.cbsnews.com/news/ice-prepares-for-nationwide-arrests-somali-refugees-following-rubio-directive/"
         }
       ]
     }
