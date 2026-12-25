@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "items": [
     {
       "id": "2026-12-18-somali-refugees-rubio-determination",
@@ -670,7 +670,7 @@
         "Refugiados a quienes USCIS les negó el I-485 o que ya están en corte de inmigración."
       ],
       "whatDoesNotChange": [
-        "La decisión del juez en Jean A. v. Mullin (4 de diciembre de 2026) que anuló la política de detener refugiados solo por no tener green card sigue vigente; no se ha informado de una apelación.",
+        "La decisión del juez en Jean A. v. Mullin (4 de diciembre de 2026) que anuló la política de detener refugiados solo por no tener green card sigue vigente; el gobierno la apeló el 15 de diciembre, pero la corte de apelaciones no la ha suspendido.",
         "Tener estatus de refugiado sin green card no te pone automáticamente en corte de inmigración.",
         "Sigues pudiendo pedir la green card con el formulario I-485, y tienes derecho a un abogado (pagado por ti o gratuito) en la corte."
       ],
@@ -930,8 +930,8 @@
       "level": "good",
       "category": "court",
       "title": "Un juez anuló la política que permitía detener a refugiados sin green card",
-      "summary": "El 4 de diciembre de 2026, el juez federal Richard G. Stearns (Massachusetts) anuló la política de ICE y USCIS de febrero de 2026 que permitía arrestar y detener a refugiados que llevaban más de un año en el país sin residencia permanente. El caso se llama Jean A. v. Mullin (3:26-cv-30031). El juez también lo convirtió en demanda colectiva, así que la protección es para todo el país.",
-      "whatItMeans": "No tener todavía la green card, por sí solo, ya no es una razón válida para que te detengan bajo esa política. El juez dijo que la Ley de Refugiados de 1980 nunca se había entendido como permiso para detener a un refugiado mientras espera su residencia. Según la organización IRAP, más de 180,000 refugiados podrían beneficiarse.",
+      "summary": "El 4 de diciembre de 2026, el juez federal Richard G. Stearns (Massachusetts) anuló la política de ICE y USCIS de febrero de 2026 que permitía arrestar y detener a refugiados que llevaban más de un año en el país sin residencia permanente. El caso se llama Jean A. v. Mullin (3:26-cv-30031) y es una demanda colectiva, así que la protección es para todo el país. El gobierno apeló: el 15 de diciembre de 2026 el Tribunal de Apelaciones del Primer Circuito registró la apelación (caso 26-2411) y el 16 de diciembre el gobierno pidió que el caso avance más rápido. Hasta ahora no se ha informado de una orden que suspenda la decisión del juez.",
+      "whatItMeans": "Mientras la decisión siga vigente, no tener todavía la green card, por sí solo, no es una razón válida para que te detengan bajo esa política. El juez dijo que la Ley de Refugiados de 1980 nunca se había entendido como permiso para detener a un refugiado mientras espera su residencia. Según IRAP, más de 180,000 refugiados podrían beneficiarse. La apelación no cambia nada por ahora: la decisión sigue en pie salvo que la corte de apelaciones (o la Corte Suprema) la pause o la cambie más adelante.",
       "whoIsAffected": [
         "Refugiados admitidos legalmente por el programa de refugiados (principales o derivados).",
         "Que llevan más de un año en Estados Unidos sin green card.",
@@ -942,18 +942,23 @@
         "Sigues teniendo la obligación de pedir la residencia (I-485) después de un año.",
         "ICE puede detener a alguien por otras razones legales distintas a esta política.",
         "USCIS puede seguir citando a entrevistas y haciendo revisiones.",
-        "El gobierno puede apelar ante el Tribunal de Apelaciones del Primer Circuito."
+        "Presentar la apelación no suspende la decisión: sigue vigente mientras no haya otra orden."
       ],
       "whatToDo": [
         "Ve a todas tus citas de USCIS e ICE.",
         "Si aún no has presentado el I-485 y ya pasó un año, habla con un abogado o una organización de ayuda legal.",
         "Si tú o un familiar refugiado es detenido por no tener green card, escribe a refugeedetentioncase@refugeerights.org (IRAP).",
-        "Lleva contigo copia de tu I-94 y del recibo de tu I-485."
+        "Lleva contigo copia de tu I-94 y del recibo de tu I-485.",
+        "Revisa esta app: si la corte de apelaciones pausa la decisión, lo diremos aquí."
       ],
       "sources": [
         {
           "name": "Sentencia del tribunal (PDF)",
           "url": "https://cases.justia.com/federal/district-courts/massachusetts/madce/3%3A2026cv30031/296756/102/0.pdf"
+        },
+        {
+          "name": "Apelación en el Primer Circuito, caso 26-2411 (expediente)",
+          "url": "https://dockets.justia.com/docket/circuit-courts/ca1/26-2411"
         },
         {
           "name": "IRAP",
@@ -965,18 +970,19 @@
         }
       ],
       "titleEn": "Judge strikes down policy that allowed detaining refugees without a green card",
-      "summaryEn": "On December 4, 2026, U.S. District Judge Richard G. Stearns (Massachusetts) vacated the February 2026 ICE/USCIS policy that allowed arresting and detaining refugees who had been in the U.S. over a year without permanent residence. The case is Jean A. v. Mullin (3:26-cv-30031) and was certified as a nationwide class action.",
-      "whatItMeansEn": "Not having a green card yet is no longer, by itself, a valid reason to detain you under that policy. IRAP estimates more than 180,000 refugees could benefit.",
+      "summaryEn": "On December 4, 2026, U.S. District Judge Richard G. Stearns (Massachusetts) vacated the February 2026 ICE/USCIS policy that allowed arresting and detaining refugees who had been in the U.S. over a year without permanent residence. The case is Jean A. v. Mullin (3:26-cv-30031), a nationwide class action. The government appealed: the First Circuit docketed the appeal on December 15, 2026 (No. 26-2411), and on December 16 the government asked to expedite briefing and argument. No order pausing the ruling has been reported so far.",
+      "whatItMeansEn": "While the ruling stands, not having a green card yet is not, by itself, a valid reason to detain you under that policy. IRAP estimates more than 180,000 refugees could benefit. The appeal changes nothing for now: the ruling stays in place unless the appeals court (or the Supreme Court) pauses or changes it later.",
       "whatDoesNotChangeEn": [
         "It does not approve green cards or set deadlines for USCIS.",
         "Refugees must still apply for permanent residence after one year.",
         "ICE can still detain people on other legal grounds.",
-        "The government can appeal to the First Circuit."
+        "Filing the appeal does not pause the ruling: it stays in effect unless another order says otherwise."
       ],
       "whatToDoEn": [
         "Attend every USCIS and ICE appointment.",
         "If detained only for lacking a green card, contact IRAP at refugeedetentioncase@refugeerights.org.",
-        "Carry copies of your I-94 and your I-485 receipt."
+        "Carry copies of your I-94 and your I-485 receipt.",
+        "Check this app: if the appeals court pauses the ruling, we will say so here."
       ],
       "impact": [
         {
@@ -984,29 +990,42 @@
             "noit_open"
           ],
           "action": "urgent",
-          "text": "Tienes abierto un aviso para quitarte el estatus de refugiado. Lo primero es responderlo a tiempo con ayuda de un abogado: búscalo hoy.",
-          "textEn": "You have an open notice to end your refugee status. Answering it on time with a lawyer comes first: get help today."
+          "text": "Tienes abierto un aviso para quitarte el estatus de refugiado. Lo primero es responderlo a tiempo con ayuda de un abogado: búscalo hoy. Esta decisión de la corte no detiene ese aviso.",
+          "textEn": "You have an open notice to end your refugee status. Answering it on time with a lawyer comes first: get help today. This ruling does not stop that notice."
         },
         {
           "whenAny": [
             "in_court",
+            "i485_denied",
             "crime"
           ],
           "action": "lawyer",
-          "text": "Esta decisión no te protege si estás en corte de inmigración o tienes antecedentes: ICE puede usar esas otras razones. Habla con tu abogado.",
-          "textEn": "This ruling doesn't cover court cases or criminal records. Talk to your lawyer."
+          "text": "Esta decisión solo trata de detener a alguien por no tener green card. Si estás en corte de inmigración, te negaron el I-485 o tienes antecedentes, ICE puede usar esas otras razones. Habla con tu abogado sobre tu caso.",
+          "textEn": "This ruling only covers detention for lacking a green card. If you are in immigration court, your I-485 was denied, or you have a record, ICE can rely on those other grounds. Talk to your lawyer."
         },
         {
           "whenAll": [
             "refugee",
-            "i485_filed"
+            "i485_pending"
           ],
           "whenNone": [
             "green_card"
           ],
           "action": "calm",
-          "text": "Es una buena noticia para ti: eres refugiado sin green card y con el I-485 presentado, que es justo el grupo que protege esta decisión. Hoy no te pueden detener solo por no tener green card. Lleva tu I-94 y el recibo de tu I-485 y sigue esperando.",
-          "textEn": "Good news for you: as a refugee without a green card and with the I-485 filed, you are in the group this ruling protects."
+          "text": "Tu I-485 está pendiente y eres refugiado sin green card, que es justo el grupo que protege esta decisión. El gobierno la apeló el 15 de diciembre, pero sigue vigente: hoy esa política no se puede usar para detenerte solo por no tener green card. Lleva tu I-94 y el recibo de tu I-485 y sigue esperando tu caso.",
+          "textEn": "Your I-485 is pending and you are a refugee without a green card, the group this ruling protects. The government appealed on December 15, but the ruling is still in effect: that policy can't be used today to detain you only for lacking a green card. Carry your I-94 and I-485 receipt."
+        },
+        {
+          "whenAll": [
+            "refugee"
+          ],
+          "whenNone": [
+            "green_card",
+            "i485_filed"
+          ],
+          "action": "lawyer",
+          "text": "La decisión te protege de ser detenido solo por no tener green card, pero si ya pasó un año y no has presentado el I-485, eso puede traerte problemas. Habla con un abogado para presentarlo pronto.",
+          "textEn": "The ruling protects you from detention only for lacking a green card, but if a year has passed and you haven't filed the I-485, that can cause problems. Talk to a lawyer about filing soon."
         },
         {
           "whenAll": [
@@ -1531,10 +1550,10 @@
     }
   ],
   "detention": {
-    "updated": "2026-12-24",
+    "updated": "2026-12-25",
     "policyStatus": "vacated",
     "headline": "Hoy una corte frena la detención de refugiados solo por no tener green card",
-    "explanation": "El 4 de diciembre de 2026 un juez federal anuló en todo el país la política de ICE y USCIS (del 18 de febrero de 2026) que mandaba detener a los refugiados con más de un año en EE. UU. sin residencia permanente (caso Jean A. v. Mullin). Ya desde el 23 de marzo de 2026 la misma corte la tenía suspendida. Hasta el 24 de diciembre de 2026 no se ha informado de una apelación. El gobierno puede apelar; si una corte de apelaciones suspende la decisión, esta pantalla lo dirá. ICE todavía puede detener a una persona por otras razones. Aparte, el 11 de diciembre de 2026 el Fiscal General decidió (caso Matter of V-I-) que a un refugiado sin green card que termine en corte de inmigración se le pueden aplicar más motivos de deportación; esa decisión no trata sobre esta política de detención. Además, el 18 de diciembre de 2026 el Departamento de Estado decidió que los refugiados de Somalia con más de un año sin green card pueden ser puestos en proceso de deportación por razones de política exterior; eso es un motivo distinto y no cambia la decisión del juez sobre esta política. El 19 de diciembre se informó que ICE se prepara para arrestar a refugiados somalíes sin green card; el 22 de diciembre el secretario de Seguridad Nacional les puso como fecha límite el 15 de febrero de 2027 para irse por su cuenta, ese mismo día organizaciones demandaron en Massachusetts (ACT v. Rubio), y el 23 de diciembre el juez Myong Joun pausó esa medida hasta el 8 de enero de 2027 mientras decide si la pausa debe durar más.",
+    "explanation": "El 4 de diciembre de 2026 un juez federal anuló en todo el país la política de ICE y USCIS (del 18 de febrero de 2026) que mandaba detener a los refugiados con más de un año en EE. UU. sin residencia permanente (caso Jean A. v. Mullin). Ya desde el 23 de marzo de 2026 la misma corte la tenía suspendida. El gobierno apeló: el 15 de diciembre de 2026 el Tribunal de Apelaciones del Primer Circuito registró la apelación (caso 26-2411) y el gobierno pidió que se decida rápido. Apelar no pausa la decisión: sigue vigente mientras la corte de apelaciones no diga otra cosa. Si esa corte la suspende, esta pantalla lo dirá. ICE todavía puede detener a una persona por otras razones. Aparte, el 11 de diciembre de 2026 el Fiscal General decidió (caso Matter of V-I-) que a un refugiado sin green card que termine en corte de inmigración se le pueden aplicar más motivos de deportación; esa decisión no trata sobre esta política de detención. Además, el 18 de diciembre de 2026 el Departamento de Estado decidió que los refugiados de Somalia con más de un año sin green card pueden ser puestos en proceso de deportación por razones de política exterior; eso es un motivo distinto y no cambia la decisión del juez sobre esta política. El 19 de diciembre se informó que ICE se prepara para arrestar a refugiados somalíes sin green card; el 22 de diciembre el secretario de Seguridad Nacional les puso como fecha límite el 15 de febrero de 2027 para irse por su cuenta, ese mismo día organizaciones demandaron en Massachusetts (ACT v. Rubio), y el 23 de diciembre el juez Myong Joun pausó esa medida hasta el 8 de enero de 2027 mientras decide si la pausa debe durar más.",
     "otherGrounds": [
       "Un arresto, cargo o condena por un delito (en EE. UU. o en otro país).",
       "Estar en corte de inmigración (proceso de deportación) o tener una orden de deportación.",
@@ -1549,6 +1568,10 @@
       {
         "name": "Sentencia Jean A. v. Mullin (PDF)",
         "url": "https://cases.justia.com/federal/district-courts/massachusetts/madce/3%3A2026cv30031/296756/102/0.pdf"
+      },
+      {
+        "name": "Apelación en el Primer Circuito, caso 26-2411 (expediente)",
+        "url": "https://dockets.justia.com/docket/circuit-courts/ca1/26-2411"
       },
       {
         "name": "IRAP: qué hacer si te detiene ICE (inglés)",
