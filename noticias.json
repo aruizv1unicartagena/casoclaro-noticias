@@ -1,6 +1,95 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "items": [
+    {
+      "id": "2026-12-24-ice-detainee-locator",
+      "date": "2026-12-24",
+      "level": "info",
+      "category": "court",
+      "title": "Una jueza ordenó a ICE volver a mostrar dónde tiene a ciertos detenidos",
+      "summary": "El 24 de diciembre de 2026 la jueza federal Allison D. Burroughs (Massachusetts) pausó una política de ICE, aplicada desde septiembre, que sacaba del buscador público de detenidos (Online Detainee Locator) a las personas con orden final de deportación. El caso se llama Greater Boston Legal Services v. Mullin. Mientras sigue el juicio, ICE debe volver a incluirlas en el buscador y decir dónde están cuando se lo pregunten.",
+      "whatItMeans": "Si un familiar es detenido y ya tiene orden final de deportación, su familia y su abogado deberían poder encontrarlo otra vez en el buscador de ICE. Saber dónde está una persona es clave para que un abogado pueda ayudarla. La orden es temporal y el gobierno puede pedir que se cambie.",
+      "whoIsAffected": [
+        "Personas detenidas por ICE que tienen una orden final de deportación.",
+        "Sus familias y abogados, que necesitan saber dónde están."
+      ],
+      "whatDoesNotChange": [
+        "No cambia quién puede ser detenido ni las órdenes de deportación.",
+        "No cambia el estatus de refugiado ni los casos de I-485.",
+        "La decisión no es final: el juicio sigue."
+      ],
+      "whatToDo": [
+        "Si un familiar fue detenido, búscalo en locator.ice.gov con su número A o su nombre, país y fecha de nacimiento.",
+        "Si no aparece, pide ayuda a un abogado o a una organización de ayuda legal de inmediato.",
+        "Ten guardado el número A y los datos de tu abogado para tu familia, por si algún día los necesitan."
+      ],
+      "sources": [
+        {
+          "name": "ACLU de Massachusetts: comunicado (inglés)",
+          "url": "https://www.aclum.org/press-releases/federal-court-orders-ice-to-stop-hiding-the-location-of-detained-people/"
+        },
+        {
+          "name": "AP vía KTAR (inglés)",
+          "url": "https://ktar.com/national-news/a-judge-orders-ice-to-restore-detainee-locations-after-immigrants-disappeared-from-online-tracker"
+        },
+        {
+          "name": "NILC: comunicado (inglés)",
+          "url": "https://www.nilc.org/press/federal-court-orders-ice-to-stop-hiding-the-location-of-detained-people/"
+        }
+      ],
+      "titleEn": "Judge orders ICE to again show where certain detainees are held",
+      "summaryEn": "On December 24, 2026, U.S. District Judge Allison D. Burroughs (D. Mass.) paused an ICE policy, in place since September, that removed people with final removal orders from the Online Detainee Locator. In Greater Boston Legal Services v. Mullin, ICE must list them again and disclose their location on request while the case continues.",
+      "impact": [
+        {
+          "whenAny": [
+            "noit_open"
+          ],
+          "action": "urgent",
+          "text": "Tienes abierto un aviso para quitarte el estatus de refugiado (NOIT). Lo primero es responderlo a tiempo con ayuda de un abogado: búscalo hoy.",
+          "textEn": "You have an open notice to end your refugee status (NOIT). Answering it on time with a lawyer comes first: get help today."
+        },
+        {
+          "whenAny": [
+            "in_court",
+            "crime"
+          ],
+          "action": "lawyer",
+          "text": "Estás en corte de inmigración o tienes un antecedente penal. Esta orden ayuda a que tu familia te encuentre si te detienen, pero no te protege de una detención. Habla con tu abogado y deja a tu familia tu número A y el contacto de tu abogado.",
+          "textEn": "You are in immigration court or have a criminal record. This order helps your family find you if detained, but doesn't protect you from detention. Talk to your lawyer and leave your A-number and lawyer's contact with your family."
+        },
+        {
+          "whenAny": [
+            "i485_denied"
+          ],
+          "action": "lawyer",
+          "text": "Te negaron el I-485. Esta orden no cambia tu caso, pero si algún día te detienen, tu familia podrá buscarte mejor. Habla con tu abogado sobre tus opciones y deja tus datos a tu familia.",
+          "textEn": "Your I-485 was denied. This order doesn't change your case, but helps your family find you if you're ever detained. Talk to your lawyer about your options."
+        },
+        {
+          "whenAll": [
+            "i485_pending"
+          ],
+          "whenNone": [
+            "in_court",
+            "crime",
+            "noit_open"
+          ],
+          "action": "calm",
+          "text": "Tu I-485 está pendiente y no estás en corte. Esta noticia no cambia tu caso: trata de personas detenidas con orden final de deportación. Como precaución, deja a tu familia tu número A y el contacto de un abogado.",
+          "textEn": "Your I-485 is pending and you're not in court. This doesn't change your case; it's about detainees with final removal orders. As a precaution, leave your A-number and a lawyer's contact with your family."
+        },
+        {
+          "whenAny": [
+            "refugee",
+            "green_card",
+            "asylee"
+          ],
+          "action": "calm",
+          "text": "Esta orden no cambia tu estatus. Es útil saber que, si un familiar es detenido, puedes buscarlo en el buscador de ICE.",
+          "textEn": "This order doesn't change your status. If a relative is detained, you can look them up in ICE's locator."
+        }
+      ]
+    },
     {
       "id": "2026-12-18-somali-refugees-rubio-determination",
       "date": "2026-12-23",
@@ -136,6 +225,87 @@
       ],
       "countries": [
         "SO"
+      ]
+    },
+    {
+      "id": "2026-12-21-irs-refundable-credits-qualified-aliens",
+      "date": "2026-12-21",
+      "level": "info",
+      "category": "law",
+      "title": "Nueva regla de impuestos: los refugiados siguen pudiendo recibir los créditos reembolsables",
+      "summary": "El 21 de diciembre de 2026 el Tesoro y el IRS publicaron una regla final que limita la parte reembolsable (el dinero que te devuelven) de cuatro créditos de impuestos: el crédito por ingreso del trabajo (EITC), el crédito por hijos, el crédito de estudios American Opportunity y el crédito por adopción. Solo podrán recibirla ciudadanos, nacionales y 'extranjeros calificados'. El IRS dice expresamente que los refugiados, los asilados y los residentes permanentes son extranjeros calificados. Se aplica desde el año fiscal 2026 (las declaraciones que se presentan en 2027).",
+      "whatItMeans": "Si eres refugiado, asilado o tienes green card, puedes seguir recibiendo la devolución de estos créditos si cumples los demás requisitos. Quienes solo tienen TPS, DACA u otros permisos que no son 'calificados' pueden perder la parte reembolsable. En la declaración habrá que afirmar, bajo pena de perjurio, que se cumple el requisito. En una declaración conjunta basta con que uno de los esposos califique. Organizaciones dicen que la regla puede ser demandada.",
+      "whoIsAffected": [
+        "Personas que piden el EITC, el crédito por hijos, el American Opportunity o el crédito por adopción en la declaración de 2026.",
+        "Familias donde nadie es ciudadano, residente, refugiado, asilado u otro extranjero calificado (por ejemplo, solo con TPS)."
+      ],
+      "whatDoesNotChange": [
+        "Los refugiados, asilados y residentes permanentes siguen calificando.",
+        "No cambia el estatus de refugiado ni el caso de I-485.",
+        "La parte del crédito que reduce el impuesto que debes sigue disponible para todos los que cumplan los requisitos del crédito."
+      ],
+      "whatToDo": [
+        "Al preparar tu declaración de 2026, dile a quien la prepara que eres refugiado (o asilado) y ten a mano tu I-94 o tu documento de estatus.",
+        "No firmes que calificas si no estás seguro: pregunta primero a un preparador de confianza o a un programa gratuito como VITA.",
+        "Si un familiar solo tiene TPS u otro permiso, consulta cómo le afecta antes de presentar."
+      ],
+      "sources": [
+        {
+          "name": "IRS IR-2026-153 (inglés)",
+          "url": "https://content.govdelivery.com/accounts/USIRS/bulletins/43740d9"
+        },
+        {
+          "name": "CBPP: análisis de la regla (inglés)",
+          "url": "https://www.cbpp.org/research/federal-tax/trump-administration-posts-final-rule-taking-away-tax-credits-from-many"
+        },
+        {
+          "name": "CPA Practice Advisor (inglés)",
+          "url": "https://www.cpapracticeadvisor.com/2026/12/23/irs-issues-final-rules-prohibiting-refundable-tax-credits-for-certain-immigrants/196672/"
+        }
+      ],
+      "titleEn": "New tax rule: refugees can still get refundable credits",
+      "summaryEn": "On December 21, 2026, Treasury and the IRS issued final rules limiting the refunded portion of the EITC, child tax credit, American Opportunity credit and adoption credit to citizens, nationals and 'qualified aliens', starting with tax year 2026. The IRS expressly lists refugees, asylees and lawful permanent residents as qualified aliens. Filers must declare eligibility under penalty of perjury; on joint returns one spouse qualifying is enough.",
+      "impact": [
+        {
+          "whenAny": [
+            "noit_open"
+          ],
+          "action": "urgent",
+          "text": "Tienes abierto un aviso para quitarte el estatus de refugiado (NOIT). Lo primero es responderlo a tiempo con ayuda de un abogado: búscalo hoy.",
+          "textEn": "You have an open notice to end your refugee status (NOIT). Answering it on time with a lawyer comes first: get help today."
+        },
+        {
+          "whenAll": [
+            "i485_pending"
+          ],
+          "whenNone": [
+            "in_court",
+            "crime",
+            "noit_open"
+          ],
+          "action": "calm",
+          "text": "Tu I-485 está pendiente y sigues siendo refugiado: según el IRS, los refugiados califican para la devolución de estos créditos. Esta regla no cambia tu caso. Al hacer tus impuestos de 2026, ten a mano tu I-94.",
+          "textEn": "Your I-485 is pending and you are still a refugee: the IRS says refugees qualify for the refunded portion of these credits. This doesn't change your case. Have your I-94 handy when filing your 2026 taxes."
+        },
+        {
+          "whenAny": [
+            "in_court",
+            "i485_denied"
+          ],
+          "action": "check",
+          "text": "Estás en corte o te negaron el I-485. Mientras sigas teniendo estatus de refugiado, calificas según el IRS. Si no estás seguro de tu estatus, pregunta a tu abogado antes de firmar que calificas.",
+          "textEn": "You are in court or your I-485 was denied. While you still hold refugee status, the IRS says you qualify. If unsure of your status, ask your lawyer before declaring eligibility."
+        },
+        {
+          "whenAny": [
+            "refugee",
+            "asylee",
+            "green_card"
+          ],
+          "action": "calm",
+          "text": "Refugiados, asilados y residentes permanentes siguen calificando para la devolución de estos créditos. Si un familiar solo tiene TPS u otro permiso, revisa cómo le afecta.",
+          "textEn": "Refugees, asylees and permanent residents still qualify. If a relative only has TPS or another permit, check how it affects them."
+        }
       ]
     },
     {
@@ -1817,11 +1987,12 @@
       ]
     },
     "CO": {
-      "updated": "2026-12-22",
+      "updated": "2026-12-26",
       "summary": "Hoy no hay medidas de EE. UU. dirigidas a refugiados colombianos por su nacionalidad. Lo que te afecta son las reglas generales para todos los refugiados y, si eres derivado, el caso de la persona principal.",
       "points": [
         "Colombia no está en las listas del 'travel ban' (proclamaciones 10949 y 10998) ni estuvo en la congelación de solicitudes de USCIS por nacionalidad.",
         "En enero de 2025 EE. UU. anunció sanciones de visas por una disputa sobre vuelos de deportación, y Colombia terminó aceptando los vuelos. En octubre de 2026 restringió las visas de 21 personas señaladas en Colombia. Ninguna de esas medidas es contra refugiados.",
+        "El 11 de diciembre de 2026 DHS terminó otra vez los programas de permiso de reunificación familiar (FRP), que incluían a colombianos, con un plazo de transición de 60 días tras el aviso. Esto es para personas con ese permiso (parole), no para refugiados; quienes ya presentaron a tiempo su I-485 quedan exceptuados según lo informado.",
         "Las reglas que sí te tocan son las de todos los refugiados: la pausa de green cards de noviembre de 2025, las re-entrevistas y la decisión de la corte que frena las detenciones solo por no tener green card.",
         "Si eres derivado de una persona de otro país (por ejemplo Venezuela), las medidas para ese país pueden tocar el caso de ella, y tu estatus depende de ese caso."
       ],
@@ -1834,7 +2005,18 @@
         {
           "name": "Restricción de visas a 21 personas en Colombia (Rio Times, inglés)",
           "url": "https://www.riotimesonline.com/us-restricts-visas-seven-named-colombians/"
+        },
+        {
+          "name": "USCIS: fin de los programas FRP (inglés)",
+          "url": "https://content.govdelivery.com/accounts/USDHSCIS/bulletins/435f068"
+        },
+        {
+          "name": "AILA: aviso 91 FR 81505 (inglés)",
+          "url": "https://www.aila.org/library/dhs-91-fr-81505-12-11-26"
         }
+      ],
+      "pointsEn": [
+        "On December 11, 2026 DHS again terminated the Family Reunification Parole (FRP) programs, which included Colombians, with a 60-day transition after notice. It applies to FRP parolees, not refugees; people who timely filed an I-485 are reportedly excepted."
       ]
     },
     "SO": {
